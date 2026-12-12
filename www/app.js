@@ -65,7 +65,7 @@ function quizView(){
   <span class="mu" style="margin-left:auto">${S.i+1} of ${S.items.length}${it.retry?' &middot; try again':''}</span></div>
   <div class="bar"><i style="width:${100*S.i/S.items.length}%"></i></div>
   <article class="q"><span class="pill">${esc(q.tt)}</span><h2>${fmt(q.q)}</h2>${opts}
-  ${done?`<div class="expl"><b>${ok?'Correct':'Correct answer: '+fmt(q.o[0])}</b><br>${fmt(q.e)}</div>`:''}</article>
+  ${done?`<div class="expl"><b>${ok?'Correct':'Correct answer: '+fmt(q.o[0])}</b><br>${fmt(q.e)}<br><a href="#/topic/${q.topic}">Read the topic notes</a></div>`:''}</article>
   <button class="btn pri" data-act="next" ${done?'':'disabled'}>${last?'Finish':'Next'}</button>`;
 }
 

@@ -1,0 +1,65 @@
+{
+  "title": "Primary health care and health systems",
+  "verified": "Draft, December 2026. Kenyan laws and policy names change often, so confirm against your class notes and current MOH documents.",
+  "source": "WHO primary health care declarations and Kenya MOH policy documents, from memory of published material.",
+  "notes": [
+    {"h": "Primary health care (PHC)", "body": [
+      "**Alma-Ata Declaration, 1978:** defined PHC as essential health care made universally accessible, at a cost the community and country can afford. The goal was Health for All.",
+      "**Astana Declaration, 2018:** renewed the commitment to PHC and universal health coverage.",
+      "**Principles:** equity, community participation, intersectoral collaboration, appropriate technology and a focus on prevention and promotion.",
+      "**Elements of PHC (Alma-Ata):** health education, food and nutrition, safe water and sanitation, maternal and child health including family planning, immunization, control of local endemic diseases, treatment of common diseases and injuries, and essential drugs.",
+      "PHC is the first level of contact between the community and the health system."
+    ]},
+    {"h": "Kenya health system", "body": [
+      "**Kenya Essential Package for Health (KEPH) levels:** Level 1 community, Level 2 dispensary, Level 3 health centre, Level 4 sub-county hospital, Level 5 county referral hospital, Level 6 national referral hospital.",
+      "**Devolution:** under the 2010 Constitution, county governments run county health services. The national government makes policy, sets standards and runs national referral hospitals.",
+      "**Referral:** move clients upward when needed with a referral note. Feedback comes back down to the lower level.",
+      "**Kenya Health Policy 2014 to 2030:** sets the direction toward the highest attainable standard of health.",
+      "**Recent reforms:** the Primary Health Care Act 2023 (primary care networks) and the Social Health Insurance Act 2023 (Social Health Authority replaced NHIF). Check the current implementation details."
+    ]},
+    {"h": "Community health services", "body": [
+      "**Community health unit (CHU):** about 1,000 households or 5,000 people.",
+      "**Community health promoter (CHP):** a trained community member who covers about 100 households. Does household visits, health education, referral, defaulter tracing and simple case management such as ORS and zinc.",
+      "**Community health assistant (CHA):** a trained worker who supervises CHPs and links the community to the facility.",
+      "Community health services are Level 1 of KEPH.",
+      "Community participation: involve leaders, hold dialogue days and action days."
+    ]},
+    {"h": "Health education and promotion", "body": [
+      "**Health promotion (Ottawa Charter, 1986):** the process of enabling people to increase control over and improve their health.",
+      "**Five action areas:** build healthy public policy, create supportive environments, strengthen community action, develop personal skills and reorient health services.",
+      "**Health Belief Model:** perceived susceptibility, severity, benefits, barriers, cues to action and self-efficacy.",
+      "**Stages of change:** pre-contemplation, contemplation, preparation, action and maintenance.",
+      "**Methods:** individual counselling, group discussions, demonstrations, role play and talks. Use simple language and visual aids.",
+      "Good communication is two-way. Listen, check understanding and give feedback."
+    ]},
+    {"h": "Community diagnosis and home visits", "body": [
+      "**Community diagnosis steps:** community entry, data collection, data analysis, priority setting, planning, implementation and evaluation.",
+      "**Data sources:** household surveys, facility records, focus group discussions, observation and key informants.",
+      "**Home visit principles:** plan the visit, get consent and respect privacy, use standard precautions and the nursing bag technique, record findings and follow up.",
+      "Use participatory approaches such as transect walks, community mapping and ranking of problems."
+    ]},
+    {"h": "School and occupational health", "body": [
+      "**School health:** immunization, deworming, vision and hearing checks, water and sanitation, health education and a safe environment.",
+      "**Occupational health:** prevent injuries and disease at work, provide protective equipment and report accidents.",
+      "**Universal health coverage (UHC):** everyone can access quality services without financial hardship."
+    ]}
+  ],
+  "questions": [
+    {"q": "The Declaration of Alma-Ata on primary health care was adopted in:", "o": ["1978", "1948", "1986", "2000"], "e": "The Ottawa Charter on health promotion followed in 1986. The Astana Declaration was in 2018."},
+    {"q": "Which of the following is NOT a principle of primary health care?", "o": ["Priority for hospital-based curative services", "Equity in access to care", "Community participation", "Intersectoral collaboration"], "e": "PHC stresses equity, participation, collaboration, appropriate technology and prevention and promotion."},
+    {"q": "In KEPH, which level of care is the health centre?", "o": ["Level 3", "Level 2", "Level 4", "Level 1"], "e": "Level 1 community, 2 dispensary, 3 health centre, 4 sub-county hospital, 5 county referral and 6 national referral."},
+    {"q": "A community health unit serves approximately:", "o": ["5,000 people (about 1,000 households)", "500 people", "20,000 people", "50,000 people"], "e": "A CHP covers about 100 households."},
+    {"q": "Which is a function of a community health promoter?", "o": ["Household visits for health promotion and referral", "Prescribing antibiotics for pneumonia", "Conducting caesarean sections", "Licensing health facilities"], "e": "CHPs educate, mobilise, trace defaulters and refer."},
+    {"q": "Under the 2010 Constitution, county health facilities are mainly managed by:", "o": ["County governments", "The national government", "The Nursing Council of Kenya", "KEMRI"], "e": "The national government handles policy, standards and national referral hospitals."},
+    {"q": "Which body replaced the NHIF as Kenya's public health insurer in 2024?", "o": ["Social Health Authority", "Kenya Revenue Authority", "Kenya Medical Supplies Authority", "County governments"], "e": "The Social Health Insurance Act 2023 created the Social Health Authority."},
+    {"q": "Health promotion is best defined as:", "o": ["Enabling people to increase control over and improve their health", "Treating disease in the community", "Giving vaccines only", "Distributing drugs"], "e": "It goes beyond health education to include policy, environment and community action."},
+    {"q": "Which is an action area of the Ottawa Charter?", "o": ["Strengthen community action", "Build more hospitals only", "Ban all sugar", "Replace nurses with machines"], "e": "The five areas also include building healthy public policy, creating supportive environments, developing personal skills and reorienting health services."},
+    {"q": "In the Health Belief Model, perceived susceptibility refers to:", "o": ["A person's belief that they could get the condition", "The cost of treatment", "A cue to action", "Confidence in doing it"], "e": "Other parts include perceived severity, benefits, barriers, cues to action and self-efficacy."},
+    {"q": "In the stages of change, the stage after contemplation is:", "o": ["Preparation", "Maintenance", "Action", "Pre-contemplation"], "e": "The order is pre-contemplation, contemplation, preparation, action and maintenance."},
+    {"q": "Which is the first step of community diagnosis?", "o": ["Community entry", "Evaluation", "Implementation", "Report writing"], "e": "Then data collection, analysis, priority setting, planning, implementation and evaluation."},
+    {"q": "Universal health coverage means:", "o": ["Everyone can access quality services without financial hardship", "Free drugs for civil servants", "All hospitals are national", "Only emergency care is covered"], "e": "It covers promotion, prevention, treatment, rehabilitation and palliation."},
+    {"q": "A referral is complete when:", "o": ["The receiving facility sends feedback to the referring facility", "The patient is sent away", "The patient pays", "The ambulance leaves"], "e": "Feedback closes the loop and improves continuity of care."},
+    {"q": "Which method is best for teaching a mother how to prepare ORS?", "o": ["Demonstration with return demonstration", "A written pamphlet only", "A radio talk only", "A lecture to a large crowd"], "e": "People learn practical skills best by seeing and doing."},
+    {"q": "School health services typically include:", "o": ["Deworming, immunization and health education", "Only treatment of injuries", "Only feeding programmes", "Occupational safety audits"], "e": "Also vision and hearing checks, water and sanitation."}
+  ]
+}

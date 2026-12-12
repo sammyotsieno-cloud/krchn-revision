@@ -1,0 +1,78 @@
+{
+  "title": "Communicable diseases (TB, HIV, malaria)",
+  "verified": "Draft, December 2026. Confirm regimens and schedules against current Kenya MOH TB, HIV and malaria guidelines.",
+  "source": "Kenya MOH national guidance on TB, HIV and malaria and WHO recommendations, from memory of published material.",
+  "notes": [
+    {"h": "Tuberculosis: diagnosis and treatment", "body": [
+      "**Spread:** airborne droplets from a person with pulmonary TB.",
+      "**Symptoms:** cough for 2 weeks or more, fever, night sweats, weight loss. Screen everyone at every visit, especially people living with HIV and contacts.",
+      "**Diagnosis:** Xpert MTB/RIF (GeneXpert) is the preferred first test and also detects rifampicin resistance. Smear microscopy, chest X-ray and culture are supporting tests.",
+      "**Regimen for new drug-susceptible TB in adults:** 2RHZE then 4RH (rifampicin, isoniazid, pyrazinamide, ethambutol for 2 months, then rifampicin and isoniazid for 4 months).",
+      "**DOT:** treatment is observed by a health worker or trained treatment supporter to improve adherence.",
+      "**Drug-resistant TB:** rifampicin resistance on Xpert means refer for second-line treatment.",
+      "**Prevention:** BCG at birth, contact tracing, TB preventive treatment for eligible contacts and people living with HIV, cough hygiene and good ventilation."
+    ]},
+    {"h": "TB drug side effects", "body": [
+      "**Rifampicin:** orange-red urine, tears and sweat. Interacts with many drugs. Can cause hepatitis.",
+      "**Isoniazid:** peripheral neuropathy (give pyridoxine, vitamin B6) and hepatitis.",
+      "**Pyrazinamide:** hepatitis and joint pains from raised uric acid.",
+      "**Ethambutol:** optic neuritis. Ask about changes in colour vision or blurred vision.",
+      "**Streptomycin:** ototoxicity and nephrotoxicity.",
+      "Stop and refer when there is jaundice, severe vomiting or a severe rash."
+    ]},
+    {"h": "HIV: testing and treatment", "body": [
+      "**Spread:** unprotected sex, blood and blood products, sharing needles, and mother to child in pregnancy, delivery and breastfeeding.",
+      "**Testing:** HIV testing services use rapid tests with pre-test information, consent, confidentiality, post-test counselling and linkage to care.",
+      "**Treat all:** start ART for everyone with HIV, regardless of CD4 count.",
+      "**Preferred first-line:** TLD (tenofovir + lamivudine + dolutegravir).",
+      "**Monitoring:** viral load is the preferred test for treatment response. Reinforce adherence counselling if it is not suppressed.",
+      "**Opportunistic infection prevention:** cotrimoxazole prophylaxis, TB screening and TB preventive treatment.",
+      "**Post-exposure prophylaxis (PEP):** start as soon as possible, ideally within 2 hours and not later than 72 hours, for 28 days.",
+      "**PrEP** is offered to people at substantial risk of HIV."
+    ]},
+    {"h": "Preventing mother-to-child transmission (PMTCT)", "body": [
+      "Test every pregnant woman at the first ANC contact and again later as per guidelines.",
+      "Start lifelong ART immediately for every pregnant or breastfeeding woman with HIV.",
+      "**Safe delivery:** avoid unnecessary procedures such as artificial rupture of membranes, and use standard precautions.",
+      "**Infant prophylaxis:** nevirapine daily for 6 weeks for low-risk babies. High-risk babies need longer, dual prophylaxis. Follow the national guideline.",
+      "**Cotrimoxazole** from 6 weeks of age for all HIV-exposed infants.",
+      "**Early infant diagnosis:** DNA PCR at 6 weeks, repeated as per schedule, with a final antibody test at 18 months or after breastfeeding stops.",
+      "**Infant feeding:** exclusive breastfeeding for 6 months with maternal ART and good adherence."
+    ]},
+    {"h": "Malaria", "body": [
+      "**Spread:** bite of an infected female Anopheles mosquito. Can also be transmitted through blood or from mother to child.",
+      "**Kenya's malaria zones:** lake endemic, coast endemic, highland epidemic-prone, seasonal transmission and low-risk areas.",
+      "**Diagnosis:** RDT or microscopy before treatment in every suspected case.",
+      "**Uncomplicated malaria:** artemether-lumefantrine (AL), 6 doses over 3 days with a fatty meal or milk.",
+      "**Severe malaria:** IV artesunate, then a full course of AL when the patient can take oral drugs.",
+      "**Prevention:** sleep under a long-lasting insecticide-treated net, indoor residual spraying, source reduction, and IPTp-SP in pregnancy.",
+      "Malaria in pregnancy raises the risk of anaemia, miscarriage, low birth weight and maternal death."
+    ]},
+    {"h": "Cholera, measles and STIs", "body": [
+      "**Cholera:** profuse rice-water diarrhoea and rapid dehydration. Priority is rehydration with ORS or IV fluids. Notify immediately and enforce hygiene and safe water.",
+      "**Measles:** fever, cough, red eyes, rash and Koplik spots. Give vitamin A, treat complications and isolate. Notify immediately.",
+      "**Syphilis:** early syphilis is treated with benzathine penicillin G 2.4 million units IM once. Screen every pregnant woman.",
+      "**Syndromic management** of STIs uses flowcharts. Treat partners, counsel on condoms and offer HIV testing."
+    ]}
+  ],
+  "questions": [
+    {"q": "The standard regimen for new drug-susceptible TB in adults is:", "o": ["2RHZE / 4RH", "6 months of rifampicin alone", "2RH / 4HZ", "9 months of isoniazid"], "e": "Rifampicin, isoniazid, pyrazinamide and ethambutol for 2 months, then rifampicin and isoniazid for 4 months."},
+    {"q": "Which TB drug causes orange-red discolouration of urine and tears?", "o": ["Rifampicin", "Isoniazid", "Ethambutol", "Pyrazinamide"], "e": "Warn patients so they do not think it is blood. It is harmless."},
+    {"q": "Pyridoxine (vitamin B6) is given with isoniazid to prevent:", "o": ["Peripheral neuropathy", "Optic neuritis", "Hepatitis", "Ototoxicity"], "e": "Isoniazid causes peripheral neuropathy, especially in malnourished people and people living with HIV."},
+    {"q": "Optic neuritis is the characteristic side effect of:", "o": ["Ethambutol", "Rifampicin", "Streptomycin", "Pyrazinamide"], "e": "Ask about changes in colour vision or blurred vision."},
+    {"q": "The preferred first diagnostic test for TB in Kenya is:", "o": ["Xpert MTB/RIF (GeneXpert)", "Sputum smear microscopy only", "Mantoux test", "Chest X-ray only"], "e": "Xpert detects TB and rifampicin resistance in about two hours."},
+    {"q": "Directly observed therapy (DOT) in TB means:", "o": ["A health worker or trained supporter watches the patient swallow the drugs", "The patient collects drugs monthly", "The drugs are injected", "The patient is isolated in hospital"], "e": "DOT improves adherence and reduces the risk of drug resistance."},
+    {"q": "First-line treatment for uncomplicated malaria is:", "o": ["Artemether-lumefantrine (AL)", "Quinine", "Chloroquine", "Sulfadoxine-pyrimethamine"], "e": "AL is given as 6 doses over 3 days with a fatty meal or milk."},
+    {"q": "The drug of choice for severe malaria is:", "o": ["Intravenous artesunate", "Oral AL", "Oral quinine", "Chloroquine"], "e": "Follow with a full course of AL once the patient can take oral drugs."},
+    {"q": "Which is the best household measure to prevent malaria?", "o": ["Sleeping under a long-lasting insecticide-treated net", "Taking paracetamol", "Boiling all water", "Using a bed sheet"], "e": "Combine with indoor residual spraying, clearing stagnant water and IPTp in pregnancy."},
+    {"q": "The preferred first-line ART for most adults in Kenya is:", "o": ["Tenofovir + lamivudine + dolutegravir (TLD)", "Zidovudine + nevirapine only", "Efavirenz alone", "Stavudine-based regimens"], "e": "Kenya follows treat all: start ART for everyone with HIV regardless of CD4."},
+    {"q": "Early infant diagnosis of HIV in an exposed baby uses:", "o": ["DNA PCR at about 6 weeks", "Rapid antibody test at birth", "CD4 count", "ELISA at 3 months"], "e": "Antibody tests are unreliable before 18 months because of maternal antibodies."},
+    {"q": "HIV-exposed infants should start cotrimoxazole prophylaxis from:", "o": ["6 weeks of age", "Birth", "9 months", "18 months"], "e": "Continue until HIV infection is excluded after breastfeeding stops."},
+    {"q": "Post-exposure prophylaxis after a needle-stick injury should start:", "o": ["As soon as possible, ideally within 2 hours and not later than 72 hours, for 28 days", "Within 7 days for 7 days", "After blood results", "Only if the source is symptomatic"], "e": "First wash with soap and water. Do not squeeze or scrub. Report and document the incident."},
+    {"q": "The recommended infant prophylaxis for a low-risk HIV-exposed baby is:", "o": ["Nevirapine daily for 6 weeks", "Cotrimoxazole at birth", "Nothing", "Isoniazid for 6 months"], "e": "High-risk infants get longer, dual prophylaxis according to national guidelines."},
+    {"q": "Which advice is correct for an HIV-positive mother on ART with good adherence?", "o": ["Exclusive breastfeeding for 6 months", "Never breastfeed", "Mixed feeding from birth", "Stop breastfeeding at 6 weeks"], "e": "Mixed feeding carries the highest transmission risk."},
+    {"q": "Koplik spots are characteristic of:", "o": ["Measles", "Rubella", "Chickenpox", "Scarlet fever"], "e": "Give vitamin A to every child with measles. Measles is immediately notifiable."},
+    {"q": "Rice-water stools and rapid dehydration suggest:", "o": ["Cholera", "Dysentery", "Typhoid", "Giardiasis"], "e": "The priority is rehydration. Report immediately and enforce hygiene and water safety."},
+    {"q": "Early syphilis is treated with:", "o": ["Benzathine penicillin 2.4 million units IM once", "Oral ciprofloxacin", "Metronidazole", "Oral amoxicillin for 3 days"], "e": "Screen every pregnant woman and treat partners."}
+  ]
+}

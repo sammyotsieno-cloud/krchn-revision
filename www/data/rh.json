@@ -1,0 +1,77 @@
+{
+  "title": "Reproductive health and family planning",
+  "verified": "Draft, December 2026. Confirm against the current Kenya national family planning guidelines and your class notes.",
+  "source": "Kenya MOH family planning and gender-based violence guidance and WHO medical eligibility criteria, from memory of published material.",
+  "notes": [
+    {"h": "Family planning methods", "body": [
+      "**Long-acting reversible methods (most effective):** implants and IUDs.",
+      "**Jadelle** (2 rods): 5 years. **Implanon NXT** (1 rod): 3 years. **Copper IUD (Cu-T380A):** up to 10 years.",
+      "**DMPA injection:** every 3 months (13 weeks). A grace period of up to 4 weeks late is allowed.",
+      "**Combined oral contraceptives (COC):** one pill daily. **Progestogen-only pills:** safe for breastfeeding women.",
+      "**Condoms:** male and female condoms give dual protection against pregnancy and STIs including HIV.",
+      "**Natural methods:** LAM, Standard Days Method, basal body temperature and cervical mucus.",
+      "**Permanent methods:** tubal ligation and vasectomy.",
+      "**LAM** needs all three: under 6 months postpartum, exclusive breastfeeding and amenorrhoea.",
+      "**Standard Days Method:** for cycles of 26 to 32 days, avoid unprotected sex on days 8 to 19."
+    ]},
+    {"h": "Eligibility and contraindications", "body": [
+      "**Avoid combined oral contraceptives in:** breastfeeding in the first 6 months, migraine with aura, smokers aged 35 or over, hypertension, past DVT or stroke, active liver disease, breast cancer.",
+      "**Avoid IUDs in:** pregnancy, pelvic inflammatory disease, unexplained vaginal bleeding, cervical or endometrial cancer.",
+      "**DMPA:** common side effects are menstrual changes and delayed return to fertility.",
+      "Exclude pregnancy before starting any method. Use the national checklist.",
+      "Women living with HIV can use most methods. Counsel on condoms for dual protection."
+    ]},
+    {"h": "Emergency contraception", "body": [
+      "**Levonorgestrel 1.5 mg** as a single dose, taken as soon as possible and ideally within 72 hours of unprotected sex. It may work up to 120 hours but becomes less effective.",
+      "**Copper IUD:** can be inserted within 5 days. It is the most effective emergency method.",
+      "Emergency contraception does not terminate an established pregnancy.",
+      "Counsel on ongoing contraception and STI protection."
+    ]},
+    {"h": "Counselling and client rights", "body": [
+      "**GATHER:** Greet, Ask about needs, Tell about methods, Help the client choose, Explain how to use, Return visit.",
+      "Respect privacy and confidentiality, and informed and voluntary choice.",
+      "Give information on side effects, danger signs and when to return.",
+      "Adolescents can access services in youth-friendly settings.",
+      "Never impose a method and never require spouse consent as a condition."
+    ]},
+    {"h": "Gender-based violence and post-rape care", "body": [
+      "Provide a safe, private and non-judgemental service. Get the survivor's consent for every step.",
+      "**PEP for HIV:** start within 72 hours.",
+      "**Emergency contraception:** as soon as possible, within 120 hours.",
+      "**Also give:** presumptive treatment for STIs, hepatitis B vaccine, tetanus protection, wound care and counselling.",
+      "Complete the national post-rape care form and the police P3 form. Preserve evidence and document findings accurately.",
+      "**FGM** is prohibited in Kenya under the Prohibition of Female Genital Mutilation Act, 2011."
+    ]},
+    {"h": "Cervical and breast cancer", "body": [
+      "**Cervical cancer screening:** VIA (visual inspection with acetic acid) is a low-resource option. HPV testing and cytology are other options. Women aged 25 to 49 are the main target. Women living with HIV need more frequent screening.",
+      "**Treatment of pre-cancer:** cryotherapy or LEEP depending on the lesion.",
+      "**HPV vaccine:** given to girls around age 10. Confirm the current age group and number of doses.",
+      "**Breast awareness:** teach monthly self-examination a few days after the period ends. Refer any lump, nipple discharge or skin change for assessment."
+    ]},
+    {"h": "Adolescent sexual and reproductive health", "body": [
+      "Provide youth-friendly services with privacy, respect and confidentiality.",
+      "Comprehensive sexuality education, delaying sexual debut and condom use.",
+      "Prevent teenage pregnancy and unsafe abortion. Provide post-abortion care.",
+      "Screen for GBV, STIs and HIV and link to care.",
+      "Involve parents, teachers and community leaders where appropriate."
+    ]}
+  ],
+  "questions": [
+    {"q": "Jadelle (two-rod implant) is effective for:", "o": ["5 years", "3 years", "10 years", "1 year"], "e": "Implanon NXT lasts 3 years. The copper IUD lasts up to 10 years."},
+    {"q": "The Cu-T380A intrauterine device is effective for up to:", "o": ["10 years", "3 years", "5 years", "1 year"], "e": "It can be removed at any time if the woman wants to conceive."},
+    {"q": "DMPA-IM is repeated every:", "o": ["3 months (13 weeks)", "1 month", "6 months", "1 year"], "e": "A grace period of up to 4 weeks late is allowed."},
+    {"q": "Which criteria define the Lactational Amenorrhoea Method (LAM)?", "o": ["Under 6 months postpartum, exclusively breastfeeding and amenorrhoeic", "Under 12 months, any feeding", "Over 6 months, on demand", "Anyone who is breastfeeding"], "e": "LAM is about 98% effective if all three criteria are met. Plan the next method early."},
+    {"q": "Which client should NOT use combined oral contraceptives?", "o": ["A woman with migraine with aura", "A woman with regular periods", "A healthy 25-year-old", "A woman with mild acne"], "e": "Other contraindications include smoking at 35 or over, hypertension, past DVT and active liver disease."},
+    {"q": "Levonorgestrel emergency contraception is best taken within:", "o": ["72 hours of unprotected sex", "24 hours", "7 days", "14 days"], "e": "The dose is 1.5 mg once. It may work up to 120 hours but is less effective with delay."},
+    {"q": "The most effective method of emergency contraception is:", "o": ["Copper IUD inserted within 5 days", "Levonorgestrel after 5 days", "Condom after sex", "Calendar method"], "e": "The copper IUD can also be left in as ongoing contraception."},
+    {"q": "Using the Standard Days Method, a woman with 26 to 32 day cycles avoids unprotected sex on days:", "o": ["8 to 19", "1 to 7", "20 to 30", "14 only"], "e": "CycleBeads help clients keep track. It is not suitable for irregular cycles."},
+    {"q": "The G in the GATHER counselling approach stands for:", "o": ["Greet", "Give", "Guide", "Gather"], "e": "Greet, Ask, Tell, Help, Explain, Return."},
+    {"q": "After sexual assault, HIV PEP should start within:", "o": ["72 hours", "7 days", "14 days", "28 days"], "e": "Also give emergency contraception, STI treatment, hepatitis B vaccine, tetanus protection and counselling."},
+    {"q": "A low-resource screening test for pre-cancerous cervical lesions is:", "o": ["Visual inspection with acetic acid (VIA)", "Mammography", "Colposcopy as first-line screening", "Ultrasound"], "e": "Treat positive lesions with cryotherapy or LEEP where eligible."},
+    {"q": "Female genital mutilation is prohibited in Kenya under:", "o": ["The Prohibition of Female Genital Mutilation Act, 2011", "The Public Health Act only", "No law", "Customary law"], "e": "Nurses must counsel, manage complications sensitively and report. They must not perform it."},
+    {"q": "Why are condoms recommended as dual protection?", "o": ["They prevent both pregnancy and STIs including HIV", "They cure STIs", "They only prevent pregnancy", "They treat infertility"], "e": "Promote correct and consistent use alongside other methods."},
+    {"q": "A woman who uses DMPA should be told that a common side effect is:", "o": ["Menstrual changes and delayed return to fertility", "Weight loss and hair gain", "Immediate return to fertility", "High fever"], "e": "Counsel before the first injection to improve continuation."},
+    {"q": "Which statement about adolescent services is correct?", "o": ["They should be private, respectful and youth-friendly", "Parental consent is always required", "Contraception is not offered", "Only married girls attend"], "e": "Confidentiality and non-judgemental attitudes improve uptake."},
+    {"q": "Before starting any contraceptive method, the nurse must:", "o": ["Reasonably exclude pregnancy", "Do a Pap smear", "Take a blood sugar", "Request an HIV test as a condition"], "e": "Use the pregnancy checklist. HIV testing should be offered but never be a condition."}
+  ]
+}

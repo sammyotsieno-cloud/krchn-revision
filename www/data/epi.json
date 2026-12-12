@@ -1,0 +1,76 @@
+{
+  "title": "Epidemiology and surveillance",
+  "verified": "Draft, December 2026. Confirm definitions against your class notes and the current Kenya IDSR guidelines.",
+  "source": "Standard epidemiology and biostatistics texts and Kenya MOH IDSR guidance, from memory of published material.",
+  "notes": [
+    {"h": "Core measures", "body": [
+      "**Incidence:** new cases in a defined time and population. Incidence = new cases / population at risk x 1000 (or other multiplier).",
+      "**Prevalence:** all existing cases (new and old) at a point or over a period. Prevalence is roughly incidence x average duration.",
+      "**Crude birth rate:** live births per 1000 population per year.",
+      "**Maternal mortality ratio:** maternal deaths per **100,000 live births**.",
+      "**Infant mortality rate:** deaths under 1 year per **1,000 live births**. **Neonatal:** deaths in the first 28 days per 1,000 live births. **Under-5 mortality:** per 1,000 live births.",
+      "**Perinatal mortality:** stillbirths plus deaths in the first 7 days per 1,000 total births.",
+      "**Case fatality rate:** deaths among cases / total cases x 100.",
+      "**Attack rate:** number ill / number exposed during an outbreak."
+    ]},
+    {"h": "Disease transmission", "body": [
+      "**Epidemiological triad:** agent, host and environment.",
+      "**Chain of infection:** agent, reservoir, portal of exit, mode of transmission, portal of entry, susceptible host.",
+      "**Modes:** direct (contact, droplets, mother to child) and indirect (vehicle such as water or food, vectors such as mosquitoes, airborne).",
+      "**Incubation period:** time from exposure to the first symptoms.",
+      "**Isolation** separates sick people. **Quarantine** restricts the movement of healthy people who were exposed.",
+      "**Carriers** spread infection without symptoms.",
+      "**Herd immunity:** when enough people are immune that transmission is interrupted."
+    ]},
+    {"h": "Levels of prevention", "body": [
+      "**Primary:** prevent disease before it occurs. Examples: immunization, health education, safe water.",
+      "**Secondary:** early detection and prompt treatment. Examples: screening for cervical cancer, hypertension screening.",
+      "**Tertiary:** limit disability and rehabilitate. Examples: physiotherapy after stroke, foot care in diabetes."
+    ]},
+    {"h": "Study designs", "body": [
+      "**Descriptive:** describe by person, place and time. Includes case reports and cross-sectional surveys.",
+      "**Cross-sectional:** snapshot at one point in time. Measures prevalence.",
+      "**Case-control:** compares people with disease (cases) and without (controls). Measures the **odds ratio**.",
+      "**Cohort:** follows exposed and unexposed groups over time. Measures **relative risk** and incidence.",
+      "**Randomised controlled trial:** participants randomly assigned to intervention or control. Strongest evidence for treatments."
+    ]},
+    {"h": "Screening and diagnostic tests", "body": [
+      "**Sensitivity:** proportion of people WITH disease who test positive. A sensitive test has few false negatives.",
+      "**Specificity:** proportion of people WITHOUT disease who test negative. A specific test has few false positives.",
+      "**Positive predictive value:** proportion of positive tests that are true positives. It rises with disease prevalence.",
+      "A good screening test is acceptable, safe, cheap, sensitive and specific, for a disease that is important and treatable early."
+    ]},
+    {"h": "Outbreak investigation and surveillance", "body": [
+      "**Steps:** verify the diagnosis, confirm that an outbreak exists, define a case, find and count cases, describe by time, place and person, develop hypotheses, test them, implement control measures, communicate and write a report.",
+      "**IDSR (Integrated Disease Surveillance and Response):** the national system for detecting and responding to priority diseases.",
+      "**Immediately notifiable:** acute flaccid paralysis (polio), measles, cholera, viral haemorrhagic fevers, anthrax, plague and others on the list. Report immediately by the fastest means.",
+      "**Reporting:** facilities send data through the national health information system (KHIS, DHIS2). Report zero cases when there are none.",
+      "Use an epidemic curve to show cases over time. It helps to identify the type of outbreak."
+    ]},
+    {"h": "Biostatistics basics", "body": [
+      "**Mean** is the average. It is affected by extreme values. **Median** is the middle value and is better for skewed data. **Mode** is the most frequent value.",
+      "**Range** and **standard deviation** describe spread.",
+      "**Sampling:** simple random, systematic, stratified (groups first), cluster (groups chosen at random) and convenience.",
+      "**Presenting data:** bar chart for categories, histogram for continuous data, line graph for trends over time, pie chart for proportions."
+    ]}
+  ],
+  "questions": [
+    {"q": "A village of 2,000 people has 50 new cases of measles in a month. The incidence per 1,000 is:", "o": ["25", "2.5", "50", "250"], "e": "50 / 2,000 x 1,000 = 25 per 1,000."},
+    {"q": "A town of 10,000 people has 200 people with hypertension on a survey day. The point prevalence is:", "o": ["2%", "20%", "0.2%", "200 per 100,000"], "e": "200 / 10,000 = 0.02 = 2%. This counts all existing cases."},
+    {"q": "Prevalence is approximately equal to:", "o": ["Incidence multiplied by average duration of disease", "Incidence divided by duration", "New cases only", "Deaths divided by cases"], "e": "Long-lasting diseases such as HIV have high prevalence even when incidence is modest."},
+    {"q": "The maternal mortality ratio is expressed per:", "o": ["100,000 live births", "1,000 live births", "10,000 women", "1,000 women of reproductive age"], "e": "Infant mortality is per 1,000 live births."},
+    {"q": "There were 12 maternal deaths and 6,000 live births in a district. The maternal mortality ratio is:", "o": ["200 per 100,000 live births", "20 per 100,000", "2 per 1,000", "12 per 1,000"], "e": "12 / 6,000 x 100,000 = 200."},
+    {"q": "Ten of 100 people with a disease die. The case fatality rate is:", "o": ["10%", "1%", "100%", "0.1%"], "e": "Deaths among cases divided by cases, times 100."},
+    {"q": "The neonatal period is defined as:", "o": ["The first 28 days of life", "The first 7 days of life", "The first 42 days of life", "The first year of life"], "e": "Early neonatal is days 0 to 6. Late neonatal is days 7 to 27."},
+    {"q": "The epidemiological triad consists of:", "o": ["Agent, host and environment", "Person, place and time", "Incidence, prevalence and mortality", "Primary, secondary and tertiary prevention"], "e": "Person, place and time describe descriptive epidemiology."},
+    {"q": "Isolation differs from quarantine because isolation:", "o": ["Separates people who are sick", "Restricts healthy exposed people", "Is only for animals", "Is a vaccination method"], "e": "Quarantine restricts the movement of people who were exposed but are not yet ill."},
+    {"q": "Screening women for cervical pre-cancer with VIA is an example of:", "o": ["Secondary prevention", "Primary prevention", "Tertiary prevention", "Primordial prevention"], "e": "Primary prevents disease. Secondary detects it early. Tertiary limits disability."},
+    {"q": "A case-control study measures:", "o": ["The odds ratio", "Incidence", "Relative risk", "Prevalence only"], "e": "A cohort study measures relative risk."},
+    {"q": "Sensitivity of a screening test is its ability to:", "o": ["Correctly identify people who have the disease", "Correctly identify people without the disease", "Predict who will recover", "Measure how common the disease is"], "e": "Specificity is the ability to correctly identify people without the disease."},
+    {"q": "What is the FIRST step in investigating a suspected outbreak?", "o": ["Verify the diagnosis and confirm that an outbreak exists", "Start mass treatment", "Close schools", "Write the final report"], "e": "Then define a case, count cases, describe by time, place and person, and form hypotheses."},
+    {"q": "Which condition must be reported IMMEDIATELY under IDSR?", "o": ["Acute flaccid paralysis", "Dental caries", "Mild malnutrition", "Common cold"], "e": "Immediately notifiable conditions include AFP, measles, cholera, viral haemorrhagic fevers, anthrax and plague."},
+    {"q": "Which measure of central tendency is most affected by extreme values?", "o": ["Mean", "Median", "Mode", "Standard deviation"], "e": "The median is preferred for skewed data."},
+    {"q": "Sampling in which the population is first divided into groups and a sample is taken from each is called:", "o": ["Stratified sampling", "Simple random sampling", "Convenience sampling", "Cluster sampling"], "e": "In cluster sampling, whole groups are chosen at random."},
+    {"q": "Perinatal mortality includes:", "o": ["Stillbirths and deaths in the first 7 days of life", "Deaths in the first 28 days only", "Deaths under 5 years", "Maternal deaths"], "e": "It is expressed per 1,000 total births."}
+  ]
+}
