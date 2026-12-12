@@ -1,0 +1,71 @@
+{
+  "title": "Immunization (KEPI) and cold chain",
+  "verified": "Draft, December 2026. Confirm against the latest MOH KEPI schedule and your class notes.",
+  "source": "Kenya Expanded Programme on Immunization (MOH) guidance, from memory of published schedules. Newer additions (second IPV dose, HPV, typhoid, malaria vaccine) must be checked in the current schedule.",
+  "notes": [
+    {"h": "Routine schedule", "body": [
+      "**Birth:** BCG and OPV 0.",
+      "**6 weeks:** OPV 1, Pentavalent 1, PCV10 dose 1, Rotavirus 1.",
+      "**10 weeks:** OPV 2, Pentavalent 2, PCV10 dose 2, Rotavirus 2.",
+      "**14 weeks:** OPV 3, Pentavalent 3, PCV10 dose 3, IPV.",
+      "**6 months:** Vitamin A starts (a supplement, not a vaccine). Repeat every 6 months to 5 years.",
+      "**9 months:** Measles-rubella (MR) dose 1. Yellow fever where it is offered.",
+      "**18 months:** MR dose 2.",
+      "**Pentavalent protects against 5 diseases:** diphtheria, pertussis, tetanus, hepatitis B and Hib."
+    ]},
+    {"h": "Doses and routes", "body": [
+      "**BCG:** 0.05 ml intradermal, right upper arm (under 12 months).",
+      "**OPV and Rotavirus:** oral.",
+      "**Pentavalent, PCV10, IPV:** intramuscular, outer (anterolateral) mid-thigh in infants.",
+      "**MR:** subcutaneous, upper arm.",
+      "When giving two injections in the same limb, keep them at least 2.5 cm apart.",
+      "Use a new auto-disable syringe for every injection."
+    ]},
+    {"h": "Cold chain", "body": [
+      "Store vaccines at **+2 C to +8 C** in the fridge. Do not use the freezer compartment for vaccines at facility level.",
+      "**Freeze-sensitive (never freeze):** Pentavalent, PCV, Hepatitis B, IPV, Td/TT. Check suspected freezing with the shake test.",
+      "**Heat-sensitive:** OPV is most sensitive, then BCG, MR and Rotavirus.",
+      "Check the fridge temperature twice a day and record it, including weekends.",
+      "Use ice packs and a vaccine carrier for outreach. Keep the lid closed and out of direct sun."
+    ]},
+    {"h": "Vaccine vial monitor (VVM) and opened vials", "body": [
+      "VVM: **discard** when the inner square is the same colour as, or darker than, the outer circle.",
+      "Freeze-dried vaccines (BCG, MR): discard **6 hours** after reconstitution or at the end of the session, whichever comes first.",
+      "Opened vials of some liquid vaccines may be reused for up to 28 days only if the multi-dose vial policy conditions are met (kept cold, VVM acceptable, not expired, no contamination).",
+      "Use the oldest expiry date first (first expiry, first out)."
+    ]},
+    {"h": "Contraindications and missed doses", "body": [
+      "**True contraindication:** severe allergic reaction (anaphylaxis) to a previous dose or a vaccine component.",
+      "**Not contraindications:** mild fever, mild diarrhoea, cough or cold, malnutrition, HIV exposure, prematurity.",
+      "A child who is late should be vaccinated at the next visit. **Never restart the schedule.** Continue from the last dose given.",
+      "Rotavirus has age limits. WHO advises the first dose before 15 weeks and the last dose before 32 weeks."
+    ]},
+    {"h": "Adverse events following immunization (AEFI)", "body": [
+      "Common and mild: fever, pain or swelling at the injection site, irritability.",
+      "**BCG:** a papule forms, may ulcerate, then heals as a scar over several weeks. Abscess or enlarged axillary glands need review.",
+      "**Anaphylaxis:** give adrenaline IM, call for help, keep the airway open.",
+      "Report serious AEFI to the sub-county immunization officer using the AEFI reporting form."
+    ]},
+    {"h": "Community and records", "body": [
+      "Record every dose on the Mother-Child booklet and the facility register.",
+      "Defaulter tracing with community health promoters improves coverage.",
+      "Link immunization with growth monitoring and vitamin A at every visit to avoid missed opportunities."
+    ]}
+  ],
+  "questions": [
+    {"q": "BCG vaccine is given by which route and site in infants?", "o": ["Intradermal, right upper arm", "Intramuscular, thigh", "Subcutaneous, left arm", "Oral"], "e": "BCG 0.05 ml is given intradermally over the right upper arm. A scar forms over several weeks."},
+    {"q": "At which ages is pentavalent vaccine given in Kenya?", "o": ["6, 10 and 14 weeks", "Birth, 6 weeks and 9 months", "9 and 18 months", "3, 5 and 7 months"], "e": "Pentavalent, OPV 1 to 3 and PCV10 are given at 6, 10 and 14 weeks."},
+    {"q": "Which diseases does pentavalent vaccine protect against?", "o": ["Diphtheria, pertussis, tetanus, hepatitis B and Hib", "Polio, measles, rubella, mumps and tetanus", "TB, polio, tetanus, hepatitis A and rotavirus", "Measles, rubella, diphtheria, typhoid and cholera"], "e": "Penta means five: DPT plus hepatitis B plus Hib."},
+    {"q": "Rotavirus vaccine in Kenya is given at:", "o": ["6 and 10 weeks", "6, 10 and 14 weeks", "Birth", "9 months"], "e": "Two oral doses. Rotavirus vaccine has upper age limits so do not delay."},
+    {"q": "IPV is given at what age in the routine schedule?", "o": ["14 weeks", "Birth", "6 weeks", "9 months"], "e": "One IPV dose at 14 weeks alongside the third dose of OPV, pentavalent and PCV10. Check the latest schedule for any additional dose."},
+    {"q": "The second dose of measles-rubella vaccine is given at:", "o": ["18 months", "9 months", "12 months", "5 years"], "e": "MR1 at 9 months, MR2 at 18 months."},
+    {"q": "Which of the following is a TRUE contraindication to vaccination?", "o": ["Anaphylaxis after a previous dose", "Mild diarrhoea", "Low-grade fever", "Malnutrition"], "e": "Minor illness, malnutrition and HIV exposure do not prevent vaccination. A severe allergic reaction to a previous dose does."},
+    {"q": "A child comes at 4 months having missed the 14-week visit but has had 2 doses of pentavalent. What do you do?", "o": ["Give the third dose now and continue the schedule", "Restart the pentavalent series", "Wait until 9 months", "Give two doses today"], "e": "Never restart the schedule. Continue from the last dose given."},
+    {"q": "Which vaccine is damaged by FREEZING?", "o": ["Pentavalent", "BCG", "Oral polio vaccine", "Measles-rubella (powder)"], "e": "Adsorbed vaccines such as pentavalent, hepatitis B, PCV and Td are freeze-sensitive. Use the shake test to check."},
+    {"q": "The recommended temperature range for a vaccine fridge is:", "o": ["+2 C to +8 C", "0 C to +4 C", "-15 C to -25 C", "+8 C to +15 C"], "e": "Keep vaccines between +2 and +8 C and record the temperature twice daily."},
+    {"q": "A reconstituted vial of BCG or MR vaccine must be discarded after:", "o": ["6 hours or at the end of the session", "24 hours", "3 days", "7 days"], "e": "Freeze-dried vaccines lose potency quickly and can become contaminated after reconstitution."},
+    {"q": "When must a vaccine be discarded according to the vaccine vial monitor (VVM)?", "o": ["When the inner square is the same colour as or darker than the outer circle", "When the inner square is lighter than the circle", "Only after the expiry date", "When the vial feels cold"], "e": "The VVM records cumulative heat exposure and darkens with heat."},
+    {"q": "Vitamin A given at 6 months is:", "o": ["A supplement, not a vaccine", "A live vaccine", "An inactivated vaccine", "A toxoid"], "e": "Vitamin A supplementation is repeated every 6 months until 5 years of age."},
+    {"q": "Two injections are given in the same thigh. What is the minimum distance between the sites?", "o": ["2.5 cm", "0.5 cm", "1 cm", "10 cm"], "e": "Separate sites by at least 2.5 cm so local reactions do not overlap."}
+  ]
+}
