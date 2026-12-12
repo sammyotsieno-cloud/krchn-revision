@@ -4,73 +4,118 @@
  "source": "Kenya MOH national guidance on TB, HIV and malaria and WHO recommendations, from memory of published material.",
  "notes": [
   {
-   "h": "Tuberculosis: diagnosis and treatment",
+   "h": "How to think about communicable diseases",
+   "why": [
+    "Every infection follows the **chain of infection**: an **agent** (germ), a **reservoir** (where it lives), a **portal of exit**, a **mode of transmission**, a **portal of entry** and a **susceptible host**. Your job as a nurse is to break any one link. Vaccines protect the host, isolation cuts the route, sanitation removes the reservoir, and treatment removes the agent.",
+    "Know the **incubation period** (time from infection to symptoms) because it tells you how long to follow contacts, and the **period of communicability** because it tells you how long to isolate. Many diseases are **notifiable** in Kenya, meaning you must report suspected cases to the sub-county disease surveillance coordinator without waiting for confirmation. Examples include cholera, measles, meningitis, acute flaccid paralysis (polio), plague, viral haemorrhagic fevers, anthrax and neonatal tetanus.",
+    "When an outbreak is suspected: **confirm the diagnosis, notify, isolate and treat cases, trace contacts, collect specimens, and educate the community**."
+   ],
    "body": [
-    "**Spread:** airborne droplets from a person with pulmonary TB.",
-    "**Symptoms:** cough for 2 weeks or more, fever, night sweats, weight loss. Screen everyone at every visit, especially people living with HIV and contacts.",
-    "**Diagnosis:** Xpert MTB/RIF (GeneXpert) is the preferred first test and also detects rifampicin resistance. Smear microscopy, chest X-ray and culture are supporting tests.",
-    "**Regimen for new drug-susceptible TB in adults:** 2RHZE then 4RH (rifampicin, isoniazid, pyrazinamide, ethambutol for 2 months, then rifampicin and isoniazid for 4 months).",
-    "**DOT:** treatment is observed by a health worker or trained treatment supporter to improve adherence.",
-    "**Drug-resistant TB:** rifampicin resistance on Xpert means refer for second-line treatment.",
-    "**Prevention:** BCG at birth, contact tracing, TB preventive treatment for eligible contacts and people living with HIV, cough hygiene and good ventilation."
-   ]
+    "**Chain of infection:** agent, reservoir, portal of exit, transmission, portal of entry, susceptible host.",
+    "**Break the chain** at its weakest link.",
+    "**Notify** suspected notifiable diseases at once.",
+    "**Outbreak steps:** confirm, notify, isolate and treat, trace contacts, specimens, community education."
+   ],
+   "trap": "Notify on suspicion. Do not wait for the laboratory to confirm."
   },
   {
-   "h": "TB drug side effects",
+   "h": "Tuberculosis",
+   "why": [
+    "TB is caused by **Mycobacterium tuberculosis**, which spreads through the air when a person with lung TB coughs. It grows slowly, which is why treatment must be long and why combining several drugs is essential: one drug alone breeds resistance.",
+    "Suspect TB in anyone with **cough for 2 weeks or more**, fever, night sweats, weight loss or contact with a case. Diagnose with **GeneXpert MTB/RIF** (the first test, which also shows rifampicin resistance), sputum smear microscopy or culture, and a chest X-ray where available. Treat with **DOTS**, where a treatment supporter watches the patient swallow the tablets. The standard regimen for drug-sensitive TB in adults is **2 months of rifampicin, isoniazid, pyrazinamide and ethambutol (2RHZE), then 4 months of rifampicin and isoniazid (4RH)**.",
+    "Teach the **side effects**: rifampicin turns urine and tears orange and can harm the liver; isoniazid can cause **peripheral neuropathy** (give pyridoxine, vitamin B6); pyrazinamide can cause joint pain and liver injury; ethambutol can cause **optic neuritis** (check vision, red-green colour); streptomycin can damage hearing and balance. Every patient with TB should have an **HIV test**, and people living with HIV need **TB screening** at every visit. **Children under 5 and people with HIV in contact** with a case get **TB preventive therapy**, and the **BCG** vaccine at birth protects children against severe forms."
+   ],
    "body": [
-    "**Rifampicin:** orange-red urine, tears and sweat. Interacts with many drugs. Can cause hepatitis.",
-    "**Isoniazid:** peripheral neuropathy (give pyridoxine, vitamin B6) and hepatitis.",
-    "**Pyrazinamide:** hepatitis and joint pains from raised uric acid.",
-    "**Ethambutol:** optic neuritis. Ask about changes in colour vision or blurred vision.",
-    "**Streptomycin:** ototoxicity and nephrotoxicity.",
-    "Stop and refer when there is jaundice, severe vomiting or a severe rash."
-   ]
+    "**Suspect:** cough 2 weeks or more, fever, night sweats, weight loss.",
+    "**First test:** GeneXpert MTB/RIF.",
+    "**Adult regimen:** 2RHZE then 4RH, under DOTS.",
+    "**Side effects:** rifampicin orange urine and hepatitis; isoniazid neuropathy (give B6); pyrazinamide hepatitis and joint pain; ethambutol optic neuritis; streptomycin hearing loss.",
+    "**Test every TB patient for HIV.** Screen every HIV patient for TB.",
+    "**Prevention:** BCG at birth, contact tracing, preventive therapy for eligible contacts, ventilation, cough etiquette."
+   ],
+   "case": "A man on treatment for 3 weeks says his urine has turned orange. Reassure him: this is the expected effect of rifampicin. Warn him about yellow eyes, vomiting and abdominal pain, which mean liver injury.",
+   "trap": "Never stop treatment because the patient feels better after 2 months. The relapse risk is high."
   },
   {
-   "h": "HIV: testing and treatment",
+   "h": "HIV and AIDS",
+   "why": [
+    "HIV attacks CD4 T-cells, the coordinators of the immune system. As CD4 cells fall, the body can no longer control infections that are harmless in healthy people (opportunistic infections such as TB, cryptococcal meningitis and candidiasis). Antiretroviral therapy (ART) stops the virus multiplying, so CD4 recovers and the person stays well. Kenya follows **test and treat**: start ART for everyone diagnosed, regardless of CD4 count. The usual first-line regimen is **TLD** (tenofovir, lamivudine, dolutegravir) once daily.",
+    "**Adherence** is the key to success. Skipped doses let the virus grow and become resistant. Success is checked with the **viral load**, and in Kenya a result below **200 copies/ml** is viral suppression (check the current guideline). People with a suppressed viral load **do not transmit HIV sexually (U=U, undetectable equals untransmittable)**.",
+    "**Prevention of mother-to-child transmission (PMTCT):** test every pregnant woman, start ART immediately if positive, deliver safely, give the baby **nevirapine from birth** (for at least 6 weeks, and longer in high-risk situations), do an **HIV DNA PCR test at 6 weeks**, give **cotrimoxazole prophylaxis from 6 weeks** until HIV is excluded, and support exclusive breastfeeding for 6 months. **Post-exposure prophylaxis (PEP)** after needle-stick or sexual exposure should start **within 72 hours (the sooner the better)** and last **28 days**. **Pre-exposure prophylaxis (PrEP)** is offered to people at substantial risk of infection."
+   ],
    "body": [
-    "**Spread:** unprotected sex, blood and blood products, sharing needles, and mother to child in pregnancy, delivery and breastfeeding.",
-    "**Testing:** HIV testing services use rapid tests with pre-test information, consent, confidentiality, post-test counselling and linkage to care.",
-    "**Treat all:** start ART for everyone with HIV, regardless of CD4 count.",
-    "**Preferred first-line:** TLD (tenofovir + lamivudine + dolutegravir).",
-    "**Monitoring:** viral load is the preferred test for treatment response. Reinforce adherence counselling if it is not suppressed.",
-    "**Opportunistic infection prevention:** cotrimoxazole prophylaxis, TB screening and TB preventive treatment.",
-    "**Post-exposure prophylaxis (PEP):** start as soon as possible, ideally within 2 hours and not later than 72 hours, for 28 days.",
-    "**PrEP** is offered to people at substantial risk of HIV."
-   ]
+    "**Test and treat:** ART for all who test positive.",
+    "**First line:** TLD once daily (tenofovir, lamivudine, dolutegravir).",
+    "**Viral suppression:** below 200 copies/ml. U=U.",
+    "**PMTCT:** maternal ART, infant nevirapine from birth, PCR at 6 weeks, cotrimoxazole from 6 weeks.",
+    "**PEP:** start within 72 hours, 28 days. **PrEP:** for people at substantial risk.",
+    "**Cotrimoxazole prophylaxis** prevents pneumonia and other infections in HIV-exposed infants and people with low CD4."
+   ],
+   "case": "A nurse has a needle-stick injury from an HIV-positive patient 4 hours ago. Wash with soap and water, report, test, and start PEP now. Do not wait for results. Continue for 28 days and retest later.",
+   "trap": "PEP works best started as soon as possible and has no benefit after 72 hours."
   },
   {
-   "h": "Preventing mother-to-child transmission (PMTCT)",
+   "h": "Malaria in adults and pregnancy",
+   "why": [
+    "Malaria is caused by Plasmodium parasites carried by female Anopheles mosquitoes that bite at night. Pregnant women are at higher risk because the placenta is attractive to the parasite, leading to anaemia, miscarriage, low birth weight and stillbirth. First prevention is a **long-lasting insecticidal net**. **Intermittent preventive treatment in pregnancy (IPTp) with sulfadoxine-pyrimethamine (SP)** is given from **13 weeks** (second trimester), at each antenatal visit at least **one month apart**, for at least 3 doses. SP is not given with cotrimoxazole prophylaxis in HIV-positive women, because the two interact badly.",
+    "Diagnose with an **RDT or microscopy** before treating. Uncomplicated malaria is treated with artemether-lumefantrine. **Severe malaria** (impaired consciousness, convulsions, severe anaemia, jaundice, respiratory distress, shock, hypoglycaemia) is a medical emergency and needs injectable artesunate and referral. In **severe malaria always check the blood glucose**, because hypoglycaemia is common and fatal."
+   ],
    "body": [
-    "Test every pregnant woman at the first ANC contact and again later as per guidelines.",
-    "Start lifelong ART immediately for every pregnant or breastfeeding woman with HIV.",
-    "**Safe delivery:** avoid unnecessary procedures such as artificial rupture of membranes, and use standard precautions.",
-    "**Infant prophylaxis:** nevirapine daily for 6 weeks for low-risk babies. High-risk babies need longer, dual prophylaxis. Follow the national guideline.",
-    "**Cotrimoxazole** from 6 weeks of age for all HIV-exposed infants.",
-    "**Early infant diagnosis:** DNA PCR at 6 weeks, repeated as per schedule, with a final antibody test at 18 months or after breastfeeding stops.",
-    "**Infant feeding:** exclusive breastfeeding for 6 months with maternal ART and good adherence."
-   ]
+    "**Vector:** female Anopheles, biting at night.",
+    "**Pregnancy risks:** anaemia, miscarriage, low birth weight, stillbirth.",
+    "**IPTp-SP:** from 13 weeks, doses at least 1 month apart, at least 3 doses.",
+    "**Net:** sleeping under an insecticide-treated net every night.",
+    "**Severe malaria:** artesunate, check glucose, refer."
+   ],
+   "trap": "IPTp starts after the first trimester (from 13 weeks), not at the first antenatal visit if she is earlier."
   },
   {
-   "h": "Malaria",
+   "h": "Cholera, typhoid and dysentery",
+   "why": [
+    "These are faecal-oral diseases, each with a typical picture. **Cholera** causes sudden, profuse, painless **rice-water stool** and vomiting, so a patient can lose litres within hours and die of dehydration. The nurse's priority is **fluid replacement**: ORS for mild or moderate cases and **IV Ringer's lactate for severe dehydration**, with an antibiotic (for example doxycycline) for severe cases. Notify at once, isolate, disinfect, and promote handwashing and safe water. Oral cholera vaccine is used in outbreaks.",
+    "**Typhoid** (Salmonella Typhi) is a slow disease: a **step-wise rising fever**, headache, abdominal pain, constipation or diarrhoea, and in the second to third week possible **intestinal bleeding or perforation**. Diagnose with **blood culture** (the Widal test is unreliable). Treat with an effective antibiotic such as azithromycin or ceftriaxone per guideline, and watch for complications.",
+    "**Dysentery** means diarrhoea with visible blood, usually from **Shigella** or amoeba. Treat with an appropriate antibiotic and rehydration. Remember that **handwashing with soap** and **safe latrines** are the cheapest ways to prevent all three."
+   ],
    "body": [
-    "**Spread:** bite of an infected female Anopheles mosquito. Can also be transmitted through blood or from mother to child.",
-    "**Kenya's malaria zones:** lake endemic, coast endemic, highland epidemic-prone, seasonal transmission and low-risk areas.",
-    "**Diagnosis:** RDT or microscopy before treatment in every suspected case.",
-    "**Uncomplicated malaria:** artemether-lumefantrine (AL), 6 doses over 3 days with a fatty meal or milk.",
-    "**Severe malaria:** IV artesunate, then a full course of AL when the patient can take oral drugs.",
-    "**Prevention:** sleep under a long-lasting insecticide-treated net, indoor residual spraying, source reduction, and IPTp-SP in pregnancy.",
-    "Malaria in pregnancy raises the risk of anaemia, miscarriage, low birth weight and maternal death."
-   ]
+    "**Cholera:** rice-water stools, rapid dehydration. IV Ringer's lactate for severe cases. Notify.",
+    "**Typhoid:** step-wise fever, constipation, week 2 to 3 complications (bleeding, perforation). Blood culture.",
+    "**Dysentery:** bloody diarrhoea. Antibiotic plus rehydration.",
+    "**Prevention:** safe water, latrines, handwashing, food hygiene."
+   ],
+   "case": "A man brings a request: he has passed 10 watery stools since morning and is weak and thirsty. If the stool looks like rice water and there is an outbreak, treat as cholera: start rehydration immediately and notify.",
+   "trap": "In cholera, fluids save lives faster than antibiotics. Never delay rehydration."
   },
   {
-   "h": "Cholera, measles and STIs",
+   "h": "Meningitis, measles and tetanus",
+   "why": [
+    "**Meningococcal meningitis** causes sudden high fever, severe headache, **neck stiffness**, photophobia, vomiting and sometimes a **non-blanching purple rash**. In infants look for a **bulging fontanelle**, irritability and poor feeding. It spreads by droplets, so use droplet precautions. Treat immediately with **IV ceftriaxone** (do not wait for lumbar puncture results) and give prophylaxis to close contacts. Complications include deafness, brain damage and death.",
+    "**Measles** is highly infectious through air. Koplik spots appear before the rash, which starts behind the ears and spreads down. Isolate the child, give **vitamin A for two days**, treat complications and vaccinate contacts.",
+    "**Tetanus** comes from the spores of **Clostridium tetani** in soil entering wounds. The toxin acts on nerves, causing **lockjaw (trismus)**, a fixed smile (**risus sardonicus**), muscle spasms and an arched back (**opisthotonos**). Treat with **tetanus immunoglobulin**, metronidazole, wound cleaning and sedation in a **quiet, dark room**. Prevent with **tetanus toxoid vaccination** and clean cord care. **Neonatal tetanus** is prevented by immunising mothers in pregnancy and by clean delivery."
+   ],
    "body": [
-    "**Cholera:** profuse rice-water diarrhoea and rapid dehydration. Priority is rehydration with ORS or IV fluids. Notify immediately and enforce hygiene and safe water.",
-    "**Measles:** fever, cough, red eyes, rash and Koplik spots. Give vitamin A, treat complications and isolate. Notify immediately.",
-    "**Syphilis:** early syphilis is treated with benzathine penicillin G 2.4 million units IM once. Screen every pregnant woman.",
-    "**Syndromic management** of STIs uses flowcharts. Treat partners, counsel on condoms and offer HIV testing."
-   ]
+    "**Meningitis:** fever, headache, neck stiffness, photophobia, purple rash. Bulging fontanelle in infants. IV ceftriaxone urgently.",
+    "**Droplet precautions** and contact prophylaxis for meningococcus.",
+    "**Measles:** Koplik spots, rash from behind the ears, vitamin A 2 days, isolate.",
+    "**Tetanus:** trismus, risus sardonicus, opisthotonos. Immunoglobulin, metronidazole, quiet dark room.",
+    "**Neonatal tetanus** is prevented by maternal immunisation and clean cord care."
+   ],
+   "trap": "For suspected bacterial meningitis, treatment starts at once. Do not wait for the lumbar puncture."
+  },
+  {
+   "h": "Sexually transmitted infections and hepatitis",
+   "why": [
+    "Many STIs cause no symptoms, especially in women, so they spread silently and can lead to infertility, ectopic pregnancy, stillbirth and newborn infections. In most health facilities **syndromic management** is used: treat the syndrome (urethral discharge, vaginal discharge, genital ulcer, lower abdominal pain) with drugs that cover the common causes, without waiting for laboratory tests. Always add **partner treatment, condoms, counselling and HIV testing**.",
+    "**Urethral discharge** is treated for both **gonorrhoea and chlamydia**. **Genital ulcer disease** is treated for **syphilis and herpes** (and sometimes chancroid). **Early syphilis** is treated with **benzathine penicillin 2.4 million units IM as a single dose**. Pregnant women are screened for syphilis at the first antenatal visit because untreated syphilis causes stillbirth and congenital syphilis.",
+    "**Hepatitis B** is spread by blood, sex and from mother to baby. It is **50 to 100 times more infectious than HIV** after a needle-stick. Prevent it with the **hepatitis B vaccine** (given in the pentavalent vaccine for infants and to health workers). **Hepatitis A** is spread faecal-orally."
+   ],
+   "body": [
+    "**Syndromic management:** treat the syndrome, add partner treatment, condoms, HIV test.",
+    "**Urethral discharge:** cover gonorrhoea and chlamydia.",
+    "**Genital ulcer:** cover syphilis and herpes.",
+    "**Early syphilis:** benzathine penicillin 2.4 MU IM once. Screen every pregnant woman.",
+    "**Hepatitis B:** blood, sex, mother-to-child. Vaccinate infants and health workers."
+   ],
+   "trap": "Treat the partner. Treating only the patient leads to reinfection."
   }
  ],
  "questions": [
@@ -253,6 +298,196 @@
     "Oral amoxicillin for 3 days"
    ],
    "e": "Screen every pregnant woman and treat partners."
+  },
+  {
+   "q": "Which test is recommended first for diagnosing pulmonary TB in Kenya?",
+   "o": [
+    "GeneXpert MTB/RIF",
+    "Mantoux test",
+    "Widal test",
+    "Complete blood count"
+   ],
+   "e": "It detects TB and rifampicin resistance in about two hours."
+  },
+  {
+   "q": "The standard regimen for new drug-sensitive TB in adults is:",
+   "o": [
+    "2RHZE then 4RH",
+    "6 months of rifampicin alone",
+    "2 weeks of isoniazid",
+    "12 months of streptomycin"
+   ],
+   "e": "R rifampicin, H isoniazid, Z pyrazinamide, E ethambutol."
+  },
+  {
+   "q": "Which TB drug causes peripheral neuropathy, prevented by pyridoxine?",
+   "o": [
+    "Isoniazid",
+    "Rifampicin",
+    "Ethambutol",
+    "Pyrazinamide"
+   ],
+   "e": "Ethambutol causes optic neuritis. Rifampicin makes urine orange."
+  },
+  {
+   "q": "Orange discolouration of urine in a patient on TB treatment is due to:",
+   "o": [
+    "Rifampicin",
+    "Isoniazid",
+    "Pyrazinamide",
+    "Ethambutol"
+   ],
+   "e": "It is harmless, but explain it beforehand."
+  },
+  {
+   "q": "Every patient diagnosed with TB should be offered:",
+   "o": [
+    "An HIV test",
+    "A hepatitis A vaccine",
+    "A blood transfusion",
+    "Splenectomy"
+   ],
+   "e": "TB and HIV are closely linked."
+  },
+  {
+   "q": "The first-line ART regimen commonly used in Kenya is:",
+   "o": [
+    "TLD (tenofovir, lamivudine, dolutegravir)",
+    "Zidovudine alone",
+    "Nevirapine alone",
+    "Cotrimoxazole"
+   ],
+   "e": "Take once daily."
+  },
+  {
+   "q": "The 'test and treat' policy means:",
+   "o": [
+    "Start ART for everyone diagnosed with HIV regardless of CD4 count",
+    "Treat only when CD4 is below 200",
+    "Treat only pregnant women",
+    "Treat after 5 years"
+   ],
+   "e": "Early treatment keeps the immune system strong and prevents transmission."
+  },
+  {
+   "q": "Post-exposure prophylaxis for HIV should begin within:",
+   "o": [
+    "72 hours",
+    "7 days",
+    "14 days",
+    "1 month"
+   ],
+   "e": "Earlier is better, and treatment lasts 28 days."
+  },
+  {
+   "q": "HIV DNA PCR for an HIV-exposed infant is first done at:",
+   "o": [
+    "6 weeks",
+    "Birth only",
+    "18 months only",
+    "3 years"
+   ],
+   "e": "Cotrimoxazole prophylaxis also begins at 6 weeks."
+  },
+  {
+   "q": "U=U means:",
+   "o": [
+    "Undetectable viral load equals untransmittable sexually",
+    "Unknown equals unsafe",
+    "Unprotected equals unlikely",
+    "Under 200 equals uninfected"
+   ],
+   "e": "It depends on staying on ART with a suppressed viral load."
+  },
+  {
+   "q": "IPTp with sulfadoxine-pyrimethamine is started from:",
+   "o": [
+    "13 weeks of gestation",
+    "The first antenatal visit at any age of pregnancy",
+    "28 weeks only",
+    "After delivery"
+   ],
+   "e": "Doses are given at least one month apart, at least three in total."
+  },
+  {
+   "q": "A patient with severe malaria should always have which test checked?",
+   "o": [
+    "Blood glucose",
+    "Serum cholesterol",
+    "Stool occult blood",
+    "Sputum smear"
+   ],
+   "e": "Hypoglycaemia is common and can be fatal in severe malaria."
+  },
+  {
+   "q": "The stool typical of cholera is:",
+   "o": [
+    "Profuse, watery 'rice-water' stool",
+    "Bloody mucoid stool",
+    "Black tarry stool",
+    "Pale fatty stool"
+   ],
+   "e": "Rehydration is the priority."
+  },
+  {
+   "q": "A key complication of typhoid in the second to third week is:",
+   "o": [
+    "Intestinal perforation or bleeding",
+    "Hearing loss",
+    "Hypertension",
+    "Cataract"
+   ],
+   "e": "Blood culture is the reliable diagnostic test."
+  },
+  {
+   "q": "Which sign is typical of meningitis?",
+   "o": [
+    "Neck stiffness",
+    "Pitting oedema",
+    "Wheeze",
+    "Jaundice"
+   ],
+   "e": "In infants look for a bulging fontanelle."
+  },
+  {
+   "q": "Suspected bacterial meningitis should be treated:",
+   "o": [
+    "Immediately with IV ceftriaxone",
+    "After the lumbar puncture result",
+    "After 48 hours of observation",
+    "With paracetamol only"
+   ],
+   "e": "Delay increases the risk of death or disability."
+  },
+  {
+   "q": "Which features suggest tetanus?",
+   "o": [
+    "Trismus, risus sardonicus and opisthotonos",
+    "Rice-water stools",
+    "Koplik spots",
+    "Bulging fontanelle"
+   ],
+   "e": "Keep the patient in a quiet, dark room."
+  },
+  {
+   "q": "Syndromic management of urethral discharge covers:",
+   "o": [
+    "Gonorrhoea and chlamydia",
+    "Syphilis and herpes",
+    "Trichomonas only",
+    "Candida only"
+   ],
+   "e": "Genital ulcers are treated for syphilis and herpes."
+  },
+  {
+   "q": "After a needle-stick, the infection with the highest risk of transmission is:",
+   "o": [
+    "Hepatitis B",
+    "HIV",
+    "Hepatitis A",
+    "Malaria"
+   ],
+   "e": "Vaccinate every health worker against hepatitis B."
   }
  ],
  "pairs": [

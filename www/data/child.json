@@ -4,76 +4,108 @@
  "source": "WHO and Kenya MOH Integrated Management of Childhood Illness (IMCI) guidance and national nutrition guidance, from memory of published material.",
  "notes": [
   {
-   "h": "Growth and development",
+   "h": "Assessing the sick child: the IMCI approach",
+   "why": [
+    "Integrated Management of Childhood Illness (IMCI) is built on a simple fact: the same few conditions (pneumonia, diarrhoea, malaria, measles and malnutrition) cause most child deaths, and they often occur together. So instead of treating one complaint, you assess the **whole child** with a fixed routine: **ask, look, classify, treat, counsel**.",
+    "Always start by checking the **general danger signs**: **unable to drink or breastfeed, vomits everything, convulsions (now or earlier in this illness), lethargic or unconscious**. Any one of these means the child is very sick and needs urgent referral after pre-referral treatment. Then ask about the four main symptoms: cough or difficult breathing, diarrhoea, fever, ear problem. Check nutrition and anaemia, and immunisation status.",
+    "Classification uses colours so decisions are quick: **pink (red)** needs urgent referral, **yellow** needs treatment at the facility or home with careful advice, **green** needs home care. Each child leaves with a clear plan for **when to return immediately**: unable to drink, becoming sicker, developing fever or blood in the stool."
+   ],
    "body": [
-    "**Weight:** doubles by about 5 months and triples by 12 months.",
-    "Plot weight on the growth chart in the Mother-Child booklet. A **flat or falling curve** means growth faltering even if the child is above the lowest line.",
-    "**Milestones:** social smile at 6 to 8 weeks, head control at 3 to 4 months, sits without support at about 6 months, walks alone by about 12 to 15 months. No independent walking by 18 months needs referral.",
-    "Check hearing, vision, speech and play at each visit."
-   ]
+    "**General danger signs:** unable to drink or breastfeed, vomits everything, convulsions, lethargic or unconscious.",
+    "**Main symptoms:** cough or difficult breathing, diarrhoea, fever, ear problem.",
+    "**Colour classification:** pink = urgent referral, yellow = treat, green = home care.",
+    "**Always check:** nutrition, anaemia, immunisation, vitamin A and deworming status.",
+    "**Counsel the caregiver** and teach when to return at once."
+   ],
+   "case": "A 2-year-old with fever cannot drink. Danger sign present. Give a first dose of the right pre-referral treatment, keep warm and refer urgently.",
+   "trap": "The presence of any single general danger sign is enough to classify as severe. You do not need two."
   },
   {
-   "h": "IMCI assessment",
+   "h": "Pneumonia and respiratory infection",
+   "why": [
+    "Pneumonia fills the lung's air sacs with fluid and pus. The child breathes faster to make up for the lost surface, which is why **fast breathing is the best simple sign** of pneumonia. The thresholds depend on age because small babies normally breathe faster: **under 2 months: 60 or more per minute; 2 to 11 months: 50 or more; 1 to 5 years: 40 or more**. Count for a full minute while the child is calm.",
+    "If there is fast breathing only, this is **pneumonia** treated with oral **amoxicillin** (dispersible tablets) at home for 5 days, with advice to return if worse. Under current WHO guidance, **chest indrawing** without danger signs is also treated with oral amoxicillin, with close follow-up. **Severe pneumonia** means a general danger sign or **stridor in a calm child**, or oxygen saturation below 90%: give oxygen, injectable antibiotics and refer. A child with a cough and no fast breathing has a cold or cough, treated with a safe soothing remedy and fluids.",
+    "The prevention of pneumonia rests on **vaccination** (pneumococcal conjugate and Hib in the Kenya schedule, and measles), exclusive breastfeeding, good nutrition, vitamin A, handwashing and reducing indoor smoke."
+   ],
    "body": [
-    "**Ask and check for general danger signs:** unable to drink or breastfeed, vomits everything, convulsions, lethargic or unconscious. Any danger sign means urgent referral after the first dose of treatment.",
-    "Then assess cough or difficult breathing, diarrhoea, fever, ear problems, malnutrition and anaemia, and check immunization and vitamin A status.",
-    "**Fast breathing:** under 2 months 60 or more per minute. 2 to 11 months 50 or more. 12 months to 5 years 40 or more.",
-    "**Pneumonia:** cough plus fast breathing. Treat with oral amoxicillin for 5 days and review in 3 days.",
-    "**Severe pneumonia or very severe disease:** chest indrawing with danger signs, stridor or cyanosis. Give first dose of treatment and refer urgently."
-   ]
+    "**Fast breathing:** under 2 months 60 or more; 2 to 11 months 50 or more; 1 to 5 years 40 or more per minute.",
+    "**Pneumonia:** fast breathing or chest indrawing. Oral amoxicillin for 5 days.",
+    "**Severe pneumonia:** danger sign, stridor in a calm child or SpO2 below 90%. Oxygen, injectable antibiotic, refer.",
+    "**Counting rule:** count a full minute, child calm and quiet.",
+    "**Prevention:** PCV, Hib, measles vaccine, breastfeeding, reduce indoor smoke."
+   ],
+   "case": "A 9-month-old has a cough and counts 54 breaths per minute with no danger signs. This is pneumonia (50 or more). Give amoxicillin dispersible tablets for 5 days and review in 3 days.",
+   "trap": "The threshold for a 9-month-old is 50, not 40. Always use the child's age band."
   },
   {
-   "h": "Diarrhoea",
+   "h": "Diarrhoea and dehydration",
+   "why": [
+    "Diarrhoea kills by **dehydration**, the loss of water and salts. The key is to replace fluids early and keep feeding. To judge the level, examine the child: **no dehydration** (alert, drinks normally, eyes not sunken, skin pinch returns quickly), **some dehydration** (restless or irritable, **sunken eyes**, **drinks eagerly**, skin pinch goes back slowly), **severe dehydration** (lethargic or unconscious, sunken eyes, **not able to drink or drinks poorly**, skin pinch goes back **very slowly**, over 2 seconds).",
+    "Treatment follows three plans. **Plan A (no dehydration):** give extra fluids at home after each loose stool (under 2 years 50 to 100 ml; 2 to 10 years 100 to 200 ml), continue feeding and give **zinc**. **Plan B (some dehydration):** give **ORS 75 ml per kg over 4 hours** in the clinic, then reassess. **Plan C (severe dehydration):** give **IV Ringer's lactate 100 ml per kg**: for infants under 12 months, 30 ml/kg in the first hour then 70 ml/kg over 5 hours; for older children, 30 ml/kg in 30 minutes then 70 ml/kg over 2.5 hours. Reassess often, and if the child can drink, add ORS.",
+    "**Zinc** shortens the illness and prevents the next episode: **10 mg daily for 10 to 14 days if under 6 months, 20 mg daily if 6 months or older**. Antibiotics are not needed for watery diarrhoea. They are given only for **dysentery (blood in the stool)**, suspected cholera or other specific causes. **Persistent diarrhoea** (14 days or more) needs nutrition support and referral if the child is dehydrated or malnourished."
+   ],
    "body": [
-    "**Plan A (no dehydration):** extra fluids, continue feeding, give zinc, and advise on danger signs.",
-    "**Plan B (some dehydration):** ORS **75 ml/kg over 4 hours**. Reassess. Continue breastfeeding.",
-    "**Plan C (severe dehydration):** IV Ringer's lactate 100 ml/kg. Infants under 12 months: 30 ml/kg in 1 hour then 70 ml/kg in 5 hours. Older children: 30 ml/kg in 30 minutes then 70 ml/kg in 2.5 hours.",
-    "**Zinc:** 20 mg daily for 10 to 14 days (10 mg for infants under 6 months).",
-    "**Blood in stool (dysentery):** give an antibiotic effective for Shigella as per national guidelines.",
-    "**Signs of dehydration:** sunken eyes, skin pinch that goes back slowly, drinks eagerly (some) or is lethargic and unable to drink (severe)."
-   ]
+    "**Some dehydration:** restless or irritable, sunken eyes, drinks eagerly, skin pinch slow.",
+    "**Severe dehydration:** lethargic or unconscious, drinks poorly, skin pinch very slow (over 2 seconds).",
+    "**Plan A:** home fluids and zinc. **Plan B:** ORS 75 ml/kg over 4 hours. **Plan C:** IV Ringer's lactate 100 ml/kg.",
+    "**Zinc:** under 6 months 10 mg, 6 months or older 20 mg, daily for 10 to 14 days.",
+    "**Antibiotics:** only for dysentery or suspected cholera.",
+    "**Keep feeding** and keep breastfeeding."
+   ],
+   "case": "A 10-month-old weighing 8 kg is lethargic with sunken eyes and cannot drink. This is severe dehydration. Give IV Ringer's lactate: 30 ml/kg (240 ml) over 1 hour, then 70 ml/kg (560 ml) over 5 hours, and reassess every 1 to 2 hours.",
+   "trap": "Eager drinking is a sign of SOME dehydration. Inability to drink means SEVERE dehydration."
   },
   {
-   "h": "Fever and malaria",
+   "h": "Fever, malaria and measles in children",
+   "why": [
+    "In a malaria-endemic area every child with fever is suspected to have malaria until a **rapid diagnostic test (RDT) or microscopy** shows otherwise. But fever has other causes, such as measles, pneumonia, meningitis and ear infection, so look for them too. **Stiff neck** and a bulging fontanelle suggest meningitis.",
+    "**Uncomplicated malaria** is treated with **artemether-lumefantrine (AL)**, a fixed-dose combination given **twice a day for 3 days (6 doses)** with fatty food or milk, dosed by weight. **Severe malaria** (convulsions, unconsciousness, prostration, severe anaemia, inability to feed) is treated with **injectable artesunate** (given at 0, 12 and 24 hours) and referral, then a full AL course. Prevent malaria with **long-lasting insecticide-treated nets** and prompt treatment.",
+    "**Measles** begins with fever, cough, runny nose and red eyes, then a **red rash that starts behind the ears and on the face and spreads downwards**, with **Koplik spots** inside the mouth. Complications are pneumonia, diarrhoea, ear infection, eye damage and malnutrition. Treat with **vitamin A on two consecutive days** and supportive care, and isolate the child. Prevent with the two-dose measles vaccine."
+   ],
    "body": [
-    "Test any child with fever for malaria with an RDT or microscopy in a malaria area.",
-    "**Uncomplicated malaria:** artemether-lumefantrine for 3 days (6 doses), dosed by weight band.",
-    "**Severe malaria:** IV artesunate, then complete a full AL course when the child can swallow.",
-    "**Measles:** fever, rash, red eyes and cough. Give vitamin A, treat complications and isolate.",
-    "**Meningitis signs:** neck stiffness, bulging fontanelle, convulsions. Give first dose of antibiotic and refer."
-   ]
+    "**Test before treating:** RDT or microscopy for every fever in endemic areas.",
+    "**AL:** 6 doses over 3 days, with fatty food.",
+    "**Severe malaria:** injectable artesunate at 0, 12 and 24 hours, then AL. Refer.",
+    "**Measles:** Koplik spots, rash behind the ears spreading down. Vitamin A for 2 days. Isolate.",
+    "**Meningitis signs:** stiff neck, bulging fontanelle, convulsions, lethargy."
+   ],
+   "case": "A 3-year-old with fever, cough, red eyes and a rash that started behind the ears: this is measles. Give vitamin A today and tomorrow, treat complications, advise on feeding and isolate.",
+   "trap": "A positive malaria test does not exclude other causes of fever in the same child. Keep looking."
   },
   {
    "h": "Malnutrition",
+   "why": [
+    "A child becomes malnourished when intake does not meet needs, often with repeated infection. Malnutrition lowers immunity, so infections get worse and in turn worsen malnutrition, a vicious circle. **Measure to classify**: **MUAC** (mid-upper arm circumference) in children 6 to 59 months: **below 11.5 cm = severe acute malnutrition (SAM)**, **11.5 to 12.5 cm = moderate acute malnutrition (MAM)**, above 12.5 cm normal. Other signs of SAM are **weight-for-height below -3 standard deviations** and **bilateral pitting oedema**.",
+    "**Marasmus** is severe wasting with visible ribs and a wizened face (mainly energy deficiency). **Kwashiorkor** shows **pitting oedema**, thin hair, skin changes, an enlarged fatty liver and an apathetic child (the combination of protein deficiency and infection).",
+    "A child with SAM who has appetite and no complications is treated at home with **ready-to-use therapeutic food (RUTF)**, an antibiotic (amoxicillin) and follow-up. A child with **complications** (no appetite, danger signs, severe oedema, severe anaemia, dehydration) is admitted for **stabilisation with F-75**, then **rehabilitation with F-100 or RUTF**. In the first hours, treat the **hypoglycaemia** (feed or give glucose), **hypothermia** (warm the child), **dehydration** (careful oral rehydration with ReSoMal, avoid IV fluids unless shocked) and infection."
+   ],
    "body": [
-    "**Severe acute malnutrition (SAM):** MUAC below 11.5 cm (6 to 59 months), weight-for-height below -3 z-scores, or bilateral pitting oedema.",
-    "**Moderate acute malnutrition (MAM):** MUAC 11.5 to 12.5 cm.",
-    "**Kwashiorkor:** bilateral pitting oedema, skin and hair changes, irritability. **Marasmus:** severe wasting without oedema.",
-    "**SAM with appetite and no complications:** outpatient care with ready-to-use therapeutic food (RUTF) and routine amoxicillin.",
-    "**SAM with complications or poor appetite:** inpatient care. Use F-75 in the stabilisation phase, then F-100 during rehabilitation.",
-    "Treat hypoglycaemia and hypothermia first. Avoid IV fluids unless in shock, because of the risk of heart failure."
-   ]
+    "**MUAC (6 to 59 months):** below 11.5 cm SAM, 11.5 to 12.5 cm MAM, above 12.5 cm normal.",
+    "**SAM also:** weight-for-height below -3 SD, or bilateral pitting oedema.",
+    "**Kwashiorkor:** pitting oedema. **Marasmus:** severe wasting.",
+    "**Without complications:** RUTF and amoxicillin at home. **With complications:** admit, F-75 then F-100.",
+    "**Early priorities:** hypoglycaemia, hypothermia, dehydration, infection.",
+    "**Careful with fluids:** the malnourished heart fails easily."
+   ],
+   "case": "A 14-month-old has MUAC of 11 cm, good appetite and no danger signs. This is uncomplicated SAM. Start RUTF, give amoxicillin, counsel the mother and review weekly.",
+   "trap": "Oedema of both feet means SAM whatever the weight."
   },
   {
-   "h": "Infant and young child feeding",
+   "h": "Growth, development and nutrition",
+   "why": [
+    "A healthy child grows along a curve. A single weight tells you little. What matters is the **direction of the line** on the growth chart (child health card). A flat or falling line, even within the normal range, is an early warning. A child's **birth weight doubles by about 5 months and triples by 1 year**.",
+    "**Milestones** show brain development. Typical ages: **social smile by 6 to 8 weeks, holds head steady by 3 to 4 months, sits without support by about 6 months, crawls by 8 to 10 months, walks alone by 12 to 15 months, says a few words by 12 months and two-word phrases by 2 years**. Delay in several areas needs referral.",
+    "**Feeding:** exclusive breastfeeding for 6 months, **complementary foods from 6 months** with continued breastfeeding to 2 years or more. Food should be thick, varied (staple, legume, vitamin A-rich fruit and vegetables, animal protein) and given 2 to 3 times a day at 6 to 8 months, 3 to 4 times at 9 to 23 months. **Vitamin A** supplements every 6 months from 6 to 59 months (100,000 IU at 6 to 11 months, 200,000 IU from 12 months), and **deworming** with albendazole from 12 months."
+   ],
    "body": [
-    "**Exclusive breastfeeding to 6 months.** Start complementary foods at 6 months and continue breastfeeding to 2 years or beyond.",
-    "Give thick, energy-dense foods in increasing amounts and variety, with meals and snacks several times daily.",
-    "**Vitamin A:** 100,000 IU for ages 6 to 11 months, then 200,000 IU every 6 months from 12 to 59 months.",
-    "**Deworming:** albendazole every 6 months from 12 months. Give 200 mg at 12 to 23 months and 400 mg from 24 months.",
-    "**Iron and micronutrients:** promote iron-rich foods and give supplements where indicated.",
-    "Responsive feeding and clean hands, utensils and food reduce infection."
-   ]
-  },
-  {
-   "h": "Common conditions and child protection",
-   "body": [
-    "**Anaemia:** palmar pallor. Check for malaria, hookworm and poor diet.",
-    "**Convulsions in a child:** check blood sugar, temperature and malaria, protect the airway and give anticonvulsant as per protocol.",
-    "**Worm infestation:** poor growth, abdominal swelling, anaemia. Deworm and promote hygiene.",
-    "Know the rights of the child: survival, development, protection and participation. Report suspected abuse to the child protection officer or police.",
-    "Counsel caregivers on hand washing, safe water, immunization and when to return."
-   ]
+    "**Birth weight doubles** at about 5 months and **triples** at 1 year.",
+    "**Milestones:** smile 6 to 8 weeks, sits about 6 months, walks 12 to 15 months, first words about 12 months.",
+    "**Complementary feeding** starts at 6 months. Breastfeed to 2 years or more.",
+    "**Vitamin A:** every 6 months from 6 to 59 months. **Deworm** from 12 months.",
+    "**Growth chart:** follow the trend, not one point."
+   ],
+   "case": "A mother says her 8-month-old cannot sit alone. Sitting without support is expected by about 6 months, so this is a delay. Check other milestones, assess for causes and refer if several are delayed.",
+   "trap": "A single normal weight does not guarantee growth. A flat line over two visits is the warning."
   }
  ],
  "questions": [
@@ -246,6 +278,176 @@
     "Slightly reduced appetite"
    ],
    "e": "Suspect meningitis. Give the first dose of antibiotic before referral."
+  },
+  {
+   "q": "Which of the following is a general danger sign in IMCI?",
+   "o": [
+    "Convulsions",
+    "Runny nose",
+    "Mild cough",
+    "Watery stool without dehydration"
+   ],
+   "e": "The four are: unable to drink or breastfeed, vomits everything, convulsions, lethargic or unconscious."
+  },
+  {
+   "q": "Fast breathing in a child aged 9 months is a rate of:",
+   "o": [
+    "50 or more per minute",
+    "40 or more per minute",
+    "60 or more per minute",
+    "30 or more per minute"
+   ],
+   "e": "Thresholds: under 2 months 60, 2 to 11 months 50, 1 to 5 years 40."
+  },
+  {
+   "q": "Fast breathing in a child aged 3 years is:",
+   "o": [
+    "40 or more per minute",
+    "50 or more per minute",
+    "60 or more per minute",
+    "25 or more per minute"
+   ],
+   "e": "Count for a full minute with the child calm."
+  },
+  {
+   "q": "The first-line treatment for pneumonia in a child is:",
+   "o": [
+    "Oral amoxicillin for 5 days",
+    "Cough syrup",
+    "Ciprofloxacin",
+    "Vitamin A only"
+   ],
+   "e": "Severe pneumonia needs oxygen, injectable antibiotics and referral."
+  },
+  {
+   "q": "A child is restless, has sunken eyes and drinks eagerly. This is:",
+   "o": [
+    "Some dehydration",
+    "No dehydration",
+    "Severe dehydration",
+    "Dysentery"
+   ],
+   "e": "Treat with Plan B: ORS 75 ml per kg over 4 hours."
+  },
+  {
+   "q": "Plan B for diarrhoea uses ORS at:",
+   "o": [
+    "75 ml per kg over 4 hours",
+    "100 ml per kg over 1 hour",
+    "10 ml per kg in 24 hours",
+    "50 ml per feed"
+   ],
+   "e": "Reassess after 4 hours."
+  },
+  {
+   "q": "The daily zinc dose for a child aged 8 months with diarrhoea is:",
+   "o": [
+    "20 mg for 10 to 14 days",
+    "10 mg for 3 days",
+    "50 mg for 5 days",
+    "None"
+   ],
+   "e": "Under 6 months give 10 mg. Zinc shortens diarrhoea and protects against the next episode."
+  },
+  {
+   "q": "Which diarrhoea needs an antibiotic?",
+   "o": [
+    "Dysentery (blood in the stool)",
+    "Watery diarrhoea with no dehydration",
+    "Diarrhoea after weaning",
+    "Diarrhoea for 2 days"
+   ],
+   "e": "Most watery diarrhoea is viral. Antibiotics do not help."
+  },
+  {
+   "q": "Artemether-lumefantrine for uncomplicated malaria is given:",
+   "o": [
+    "Twice daily for 3 days (6 doses)",
+    "Once daily for 1 day",
+    "Three times daily for 7 days",
+    "Single dose only"
+   ],
+   "e": "Give with fatty food or milk."
+  },
+  {
+   "q": "Severe malaria in a child is treated first with:",
+   "o": [
+    "Injectable artesunate",
+    "Oral paracetamol only",
+    "Albendazole",
+    "Oral AL only"
+   ],
+   "e": "Then a full course of oral AL once the child can take it. Refer."
+  },
+  {
+   "q": "Which sign is characteristic of measles inside the mouth?",
+   "o": [
+    "Koplik spots",
+    "Strawberry tongue",
+    "Oral thrush",
+    "Pharyngeal membrane"
+   ],
+   "e": "Give vitamin A on two consecutive days."
+  },
+  {
+   "q": "In a child aged 6 to 59 months, a MUAC below 11.5 cm indicates:",
+   "o": [
+    "Severe acute malnutrition",
+    "Moderate malnutrition",
+    "Normal nutrition",
+    "Overweight"
+   ],
+   "e": "11.5 to 12.5 cm is moderate acute malnutrition."
+  },
+  {
+   "q": "Which finding indicates kwashiorkor?",
+   "o": [
+    "Bilateral pitting oedema",
+    "Visible ribs only",
+    "A big appetite",
+    "A normal weight-for-height"
+   ],
+   "e": "Marasmus is severe wasting without oedema."
+  },
+  {
+   "q": "RUTF is used for:",
+   "o": [
+    "Uncomplicated severe acute malnutrition at home",
+    "Treating severe dehydration",
+    "Preventing malaria",
+    "Replacing breast milk in the first 6 months"
+   ],
+   "e": "Children with complications are admitted for F-75 first."
+  },
+  {
+   "q": "A child's birth weight is expected to triple by:",
+   "o": [
+    "1 year",
+    "3 months",
+    "6 months",
+    "3 years"
+   ],
+   "e": "It doubles by about 5 months."
+  },
+  {
+   "q": "By what age should most children sit without support?",
+   "o": [
+    "About 6 months",
+    "About 2 months",
+    "About 12 months",
+    "About 18 months"
+   ],
+   "e": "Walking alone is expected by 12 to 15 months."
+  },
+  {
+   "q": "Vitamin A supplementation for children is given:",
+   "o": [
+    "Every 6 months from 6 to 59 months",
+    "Once at birth only",
+    "Every week",
+    "Only to those with night blindness"
+   ],
+   "e": "It reduces deaths from measles and diarrhoea."
   }
  ],
  "pairs": [

@@ -4,84 +4,126 @@
  "source": "WHO postnatal and newborn care recommendations and Kenya MOH guidance, from memory of published material.",
  "notes": [
   {
-   "h": "Normal puerperium",
+   "h": "The puerperium: how the body recovers",
+   "why": [
+    "The puerperium is the six weeks after birth when the body returns to its non-pregnant state. The key event is **involution**: the uterus weighs about 1 kg after delivery and shrinks to about 60 to 100 g by six weeks. It does this by contracting firmly, which squeezes shut the blood vessels at the placental site, and by breaking down surplus muscle tissue. This is why a firm, contracted uterus means safety and a soft, boggy uterus means danger of bleeding.",
+    "Because involution is predictable, you can use it as a ruler. Right after birth the **fundus is at or just below the umbilicus**. It falls about **1 cm (one finger breadth) each day** and is no longer felt above the pubic bone by about **day 10 to 14**. A fundus that stays high, is soft or is tender suggests **subinvolution**, caused by retained placental tissue, infection, a full bladder or fibroids.",
+    "The uterus sheds its lining as **lochia**. It changes colour as the wound heals: **rubra** (red, days 1 to 3), **serosa** (pink-brown, days 4 to 10), **alba** (yellow-white, up to 4 to 6 weeks). Normal lochia smells like normal menstrual blood. A foul smell, a return to bright red bleeding or large clots points to infection or retained tissue."
+   ],
    "body": [
-    "The puerperium lasts about 6 weeks after delivery.",
-    "**Involution:** the fundus is at about the umbilicus after birth and descends roughly 1 cm per day. It is not palpable abdominally by about day 10 to 14.",
-    "**Lochia:** rubra (red) days 1 to 4, serosa (pink-brown) days 5 to 9, alba (cream) up to 6 weeks. Foul smell or heavy bleeding is abnormal.",
-    "Encourage early mobilisation, passing urine within 6 hours, a balanced diet and perineal care.",
-    "**Postnatal visits (WHO):** within 24 hours, then day 3, then day 7 to 14, then at 6 weeks. Check the Kenyan schedule used in your facility."
-   ]
+    "**Fundus:** at the umbilicus after birth, falls about 1 cm per day, not palpable by day 10 to 14.",
+    "**Lochia:** rubra days 1 to 3, serosa days 4 to 10, alba up to 4 to 6 weeks.",
+    "**Offensive lochia** means infection. **Persistent red lochia** suggests retained tissue or subinvolution.",
+    "**Afterpains** are uterine contractions, stronger in multiparous women and during breastfeeding. Give simple analgesia.",
+    "**Cervix** closes over the first few days. The uterus is back to its normal size by about 6 weeks."
+   ],
+   "case": "On day 4 a woman reports fresh red bleeding and a fundus still near the umbilicus. This is not the expected pattern of pinkish lochia and a fundus that has dropped. Suspect retained products or infection: examine, check temperature and refer.",
+   "trap": "A palpable fundus at the umbilicus on day 1 is normal. The same finding on day 7 is not."
   },
   {
-   "h": "Postnatal complications",
+   "h": "The postnatal visits and what to check each time",
+   "why": [
+    "The first hours are the most dangerous because most maternal deaths from bleeding happen within 24 hours. A woman who delivers in a facility should stay for **at least 24 hours**. During the first 2 hours, check **BP, pulse, uterine tone, bleeding and bladder every 15 minutes**, then less often if all is well.",
+    "After discharge, the WHO schedule has contacts at **24 hours, day 3, day 7 to 14 and week 6**. Each one has a purpose: early visits catch bleeding, sepsis and eclampsia, later visits support breastfeeding, family planning and mental health. Check Kenya's current MOH schedule in your notes, since the number of visits is sometimes stated slightly differently.",
+    "A simple head-to-toe checklist is **BUBBLE-HE**: **B**reasts, **U**terus, **B**ladder, **B**owels, **L**ochia, **E**pisiotomy or perineum, **H**omans sign (calf), **E**motions. Always also check temperature, BP, pulse, and ask about headache and vision (postnatal pre-eclampsia can still occur)."
+   ],
    "body": [
-    "**Puerperal sepsis:** fever, foul lochia and a tender uterus. Give IV antibiotics and fluids and look for retained products.",
-    "**Secondary PPH:** bleeding after 24 hours, often from retained tissue or infection.",
-    "**Mastitis:** red, painful breast with fever. Continue breastfeeding, give analgesia and antibiotics, and apply warmth before feeds.",
-    "**Thromboembolism:** unilateral leg swelling or pain, or sudden chest pain and breathlessness. An emergency.",
-    "**Postnatal depression:** baby blues settle within about 2 weeks. Low mood lasting longer, or thoughts of self-harm, need assessment and referral.",
-    "Postnatal pre-eclampsia and eclampsia can still occur in the first days. Check BP and ask about headache."
-   ]
+    "**Stay in facility:** at least 24 hours after birth.",
+    "**First 2 hours:** observe every 15 minutes (BP, pulse, fundus, bleeding, bladder).",
+    "**WHO contacts:** 24 hours, day 3, day 7 to 14, week 6.",
+    "**BUBBLE-HE:** Breasts, Uterus, Bladder, Bowels, Lochia, Episiotomy, Homans sign, Emotions.",
+    "**Teach danger signs** at every contact (see below)."
+   ],
+   "case": "A mother goes home at 24 hours. At the day 3 visit she is feverish, has a tender uterus and foul lochia. Take vitals, examine, start treatment or refer for suspected puerperal sepsis.",
+   "trap": "Ask about the baby as well. A postnatal visit is for two patients."
   },
   {
-   "h": "Immediate newborn care",
+   "h": "Postpartum haemorrhage and other maternal emergencies",
+   "why": [
+    "**Primary postpartum haemorrhage (PPH)** is blood loss of **500 ml or more within 24 hours** of vaginal birth (1000 ml for caesarean). **Secondary PPH** is abnormal bleeding from **24 hours to 6 weeks**. The causes are remembered as the **four Ts**: **Tone** (uterus not contracting, the commonest cause), **Tissue** (retained placenta or fragments), **Trauma** (tears, ruptured uterus) and **Thrombin** (clotting problems).",
+    "The first response is to treat the commonest cause: **rub up a contraction by massaging the fundus, empty the bladder, give oxytocin 10 IU IM or IV**, start IV fluids and call for help. Further steps include tranexamic acid 1 g IV within 3 hours of birth, bimanual compression, checking the placenta and the birth canal, and referral. The best protection is **active management of the third stage** (oxytocin within one minute of birth, controlled cord traction and uterine massage).",
+    "Other emergencies to recognise after birth are **eclampsia** (headache, visual blurring, high BP, then fits), **thromboembolism** (a swollen, painful calf, or sudden chest pain and breathlessness) and **urinary retention** (unable to pass urine, a full bladder that keeps the uterus soft)."
+   ],
    "body": [
-    "Dry the baby, place skin-to-skin with the mother and cover both. Keep the room warm.",
-    "**Delayed cord clamping:** wait 1 to 3 minutes if the baby does not need resuscitation.",
-    "**Breastfeed within the first hour.**",
-    "**Vitamin K:** 1 mg IM to every newborn.",
-    "Give eye care and BCG and OPV 0 at birth.",
-    "Keep the cord clean and dry. Follow your national guidance on chlorhexidine for cord care.",
-    "Weigh the baby, check temperature and record everything in the Mother-Child booklet."
-   ]
+    "**Primary PPH:** 500 ml or more in the first 24 hours (1000 ml after caesarean). **Secondary PPH:** 24 hours to 6 weeks.",
+    "**Four Ts:** Tone, Tissue, Trauma, Thrombin. Tone is commonest.",
+    "**First steps:** call for help, massage the fundus, empty the bladder, oxytocin, IV fluids, tranexamic acid.",
+    "**Prevention:** active management of the third stage of labour.",
+    "**DVT signs:** swollen, painful, warm calf. **Pulmonary embolism:** sudden breathlessness and chest pain.",
+    "**Postnatal eclampsia** can occur up to about 6 weeks after delivery."
+   ],
+   "case": "One hour after birth a woman has heavy bleeding and a soft, high fundus. Massage the fundus until it is firm, check the bladder is empty, give oxytocin, start IV fluids and escalate.",
+   "trap": "A boggy uterus is treated by massage and oxytocin first. Do not delay to look for the other Ts until you have tried to contract the uterus."
   },
   {
-   "h": "Apgar and resuscitation",
+   "h": "Puerperal sepsis, mastitis and wound care",
+   "why": [
+    "After birth, the placental site is a large raw wound and the cervix is still open, so bacteria from the vagina or the environment can climb into the uterus. **Puerperal sepsis** is infection of the genital tract after birth. The classic definition is a temperature of **38 C or more on two occasions, 24 hours apart, within the first 10 days** after delivery, with lower abdominal pain, tender uterus and offensive lochia. Common organisms are group A streptococcus, E. coli and anaerobes. Risk factors are prolonged labour, repeated vaginal examinations, retained products, caesarean section and poor hygiene.",
+    "Treatment is **broad-spectrum IV antibiotics** (for example ampicillin, gentamicin and metronidazole), fluids, analgesia, and removal of any retained tissue. Sepsis can progress to shock, so watch BP, pulse and urine output, and refer early. Prevention is hand hygiene, clean delivery and aseptic technique.",
+    "**Perineal wound** care means keeping the area clean and dry, changing pads often and washing from front to back. Watch for pain, swelling, pus or breakdown. **Caesarean wound** care follows the same rules: check for redness, discharge and fever."
+   ],
    "body": [
-    "**Apgar:** Appearance (colour), Pulse, Grimace (reflex), Activity (tone), Respiration. Each scored 0 to 2, at 1 and 5 minutes. A score of 7 to 10 is reassuring.",
-    "Do not delay resuscitation to score.",
-    "**If the baby is not breathing:** dry and stimulate, clear the airway only if needed, then start bag-and-mask ventilation at about **40 breaths per minute** within the first minute (the golden minute).",
-    "If the chest does not rise, reposition the head, check the mask seal and suction as needed.",
-    "If the heart rate stays below 60 despite effective ventilation, add chest compressions and call for help."
-   ]
+    "**Puerperal sepsis:** fever 38 C or more in the first 10 days, tender uterus, offensive lochia.",
+    "**Organisms:** group A streptococcus, E. coli, anaerobes.",
+    "**Treatment:** IV broad-spectrum antibiotics, fluids, remove retained products.",
+    "**Prevention:** clean delivery, hand hygiene, fewer vaginal examinations.",
+    "**Perineal care:** clean, dry, front to back, change pads."
+   ],
+   "trap": "Fever in the first 24 hours is often from dehydration or labour itself. The definition of puerperal sepsis counts fever after that."
   },
   {
-   "h": "Normal newborn values and danger signs",
+   "h": "Breastfeeding in depth",
+   "why": [
+    "Breast milk is made and released by two hormones. **Prolactin** (from the pituitary, triggered by the baby sucking) makes milk. **Oxytocin** causes the **let-down reflex** that squeezes milk out, and also contracts the uterus, which is why breastfeeding reduces bleeding. Frequent, effective suckling therefore builds supply. A mother's worry or pain can block oxytocin, so reassurance and a calm place help.",
+    "Good **attachment** is the most important skill. Signs: the **mouth is wide open, the chin touches the breast, the lower lip is turned out and more areola is visible above the mouth than below**. The baby takes slow, deep sucks and you may hear swallowing. Poor attachment causes sore nipples and poor milk transfer.",
+    "The recommendation is to **start within the first hour**, give **exclusive breastfeeding for 6 months** (no water, porridge or formula), add complementary foods at 6 months and continue to **2 years or more**. A mother with HIV who is on ART and virally suppressed should also breastfeed exclusively for the first 6 months.",
+    "**Problems.** **Engorgement** (full, hard, painful breasts): feed more often and express a little. **Cracked nipples**: correct the attachment, apply a drop of expressed milk. **Mastitis** (a red, hot, painful wedge of breast with fever): **keep breastfeeding or expressing**, give analgesia and an antibiotic effective against Staphylococcus such as flucloxacillin or cloxacillin. **Breast abscess**: needs drainage, and the mother can usually continue feeding from the other breast."
+   ],
    "body": [
-    "**Temperature:** 36.5 to 37.5 C. **Breathing:** 30 to 60 per minute. **Heart rate:** 120 to 160 per minute.",
-    "**Danger signs:** not feeding well, convulsions, fast breathing (60 or more per minute), severe chest indrawing, fever (37.5 C or more) or low temperature (below 35.5 C), no spontaneous movement, jaundice in the first 24 hours.",
-    "**Possible serious bacterial infection:** give first-line antibiotics (ampicillin or benzylpenicillin plus gentamicin) and refer.",
-    "Keep the baby warm during referral with skin-to-skin contact."
-   ]
+    "**Prolactin** makes milk. **Oxytocin** releases it (let-down) and contracts the uterus.",
+    "**Good attachment:** wide mouth, chin on breast, lower lip turned out, more areola above than below.",
+    "**Exclusive breastfeeding:** first 6 months. Continue to 2 years or more.",
+    "**Start within 1 hour.** Feed on demand, day and night.",
+    "**Mastitis:** keep feeding, analgesia, antibiotic (cloxacillin or flucloxacillin).",
+    "**Abscess:** drain. Feed from the other breast."
+   ],
+   "case": "A mother with a red, painful breast and a temperature of 38.5 C stops breastfeeding on that side. Advise her to continue feeding or expressing, give paracetamol and an anti-staphylococcal antibiotic, and review in 48 hours.",
+   "trap": "Mastitis is not a reason to stop breastfeeding. Stopping makes it worse."
   },
   {
-   "h": "Breastfeeding",
+   "h": "Newborn care in the first weeks",
+   "why": [
+    "A newborn has a large surface area, little fat and an immature liver and immune system, so the **big dangers are cold, infection, poor feeding and jaundice**. The basic routine is therefore: **keep warm** (dry the baby, skin-to-skin contact, hat, delay the first bath for at least 24 hours), **feed early**, **keep the cord clean and dry**, give **vitamin K 1 mg IM** to prevent bleeding, **BCG and OPV 0** at birth, and eye care as per policy.",
+    "**Kangaroo mother care (KMC)** means continuous skin-to-skin contact on the mother's chest with exclusive breastfeeding. It is recommended for babies weighing **under 2000 g** and saves lives by keeping them warm and promoting feeding.",
+    "Teach the mother the **danger signs** that mean go to hospital at once: **not feeding well, convulsions, fast breathing (60 or more per minute), severe chest indrawing, fever (37.5 C or more) or low temperature (below 35.5 C), yellow skin in the first 24 hours or yellow palms and soles, and a red or pus-draining umbilicus**. Moving less than normal or being floppy is also a danger sign."
+   ],
    "body": [
-    "**Exclusive breastfeeding** for the first 6 months, then complementary foods with continued breastfeeding to 2 years or beyond.",
-    "**Good attachment:** wide-open mouth, chin touching the breast, lower lip turned outward, more areola above the mouth than below.",
-    "**Problems:** engorgement (feed often, express), cracked nipples (check attachment), mastitis (keep feeding).",
-    "**HIV:** with maternal ART and good adherence, exclusive breastfeeding for 6 months is recommended in Kenya. Give infant prophylaxis as per national guidelines.",
-    "Avoid giving water, glucose or formula to a healthy breastfed baby."
-   ]
+    "**Keep warm:** skin-to-skin, dry, hat, delay bath 24 hours.",
+    "**Vitamin K** 1 mg IM at birth. **BCG and OPV 0** at birth.",
+    "**Cord:** keep clean and dry. Do not apply harmful substances.",
+    "**KMC:** for babies under 2000 g. Skin-to-skin plus exclusive breastfeeding.",
+    "**Danger signs:** poor feeding, convulsions, fast breathing 60 or more, severe chest indrawing, temperature 37.5 C or more or below 35.5 C, early jaundice, pus at the cord, floppy.",
+    "**Normal breathing rate:** 30 to 60 per minute."
+   ],
+   "case": "A 5-day-old baby has yellow palms and soles and is feeding poorly. This is significant jaundice. Refer urgently and keep the baby warm and feeding on the way.",
+   "trap": "Jaundice that appears in the first 24 hours is pathological until proven otherwise. Jaundice on day 3 or 4 is often physiological."
   },
   {
-   "h": "Neonatal conditions",
+   "h": "Postpartum family planning and mental health",
+   "why": [
+    "Fertility can return surprisingly early, so family planning advice starts before discharge. The **lactational amenorrhoea method (LAM)** works as a contraceptive only when **all three** are true: the baby is **under 6 months**, the mother is **fully or almost fully breastfeeding**, and her **periods have not returned**. When any one fails, she needs another method.",
+    "Options: **condoms** at any time. **Progestogen-only methods** (implant, injectable, progestogen-only pills) and **copper IUCD** are suitable for breastfeeding women. An IUCD can be inserted **within 48 hours** of delivery or **after 4 weeks**. **Combined oral contraceptives** are avoided in the first 6 months of breastfeeding because the oestrogen can reduce milk supply.",
+    "About half of mothers have the **baby blues** (tearfulness, mood swings, anxiety from about day 3 to 5), which settles by about **2 weeks** with support. If low mood, loss of interest or anxiety lasts **beyond 2 weeks** or is severe, think **postnatal depression**, which needs assessment (Edinburgh scale or PHQ-9) and treatment. **Puerperal psychosis** (delusions, hallucinations, confusion, risk to the baby) is an emergency needing urgent referral."
+   ],
    "body": [
-    "**Jaundice:** appearing in the first 24 hours is pathological. Think haemolysis (ABO or Rhesus) or sepsis. Physiological jaundice appears after 24 hours and fades by about 2 weeks.",
-    "**Low birth weight:** below 2500 g. **Preterm:** below 37 weeks. Use **kangaroo mother care** (skin-to-skin, exclusive breastfeeding, early discharge with support).",
-    "**Hypothermia:** keep skin-to-skin, wrap, warm room. Check for infection and hypoglycaemia.",
-    "**Birth asphyxia:** failure to breathe at birth. Resuscitate and monitor for convulsions and feeding problems."
-   ]
-  },
-  {
-   "h": "Postpartum family planning",
-   "body": [
-    "**LAM:** under 6 months, exclusive breastfeeding and amenorrhoea. Plan the next method before it ends.",
-    "**Postpartum IUD:** can be inserted within 48 hours of delivery.",
-    "Progestogen-only methods and implants are suitable for breastfeeding women.",
-    "Avoid combined oral contraceptives in breastfeeding women in the first 6 months."
-   ]
+    "**LAM:** baby under 6 months, full breastfeeding, no periods. All three.",
+    "**IUCD:** within 48 hours of delivery or after 4 weeks.",
+    "**Progestogen-only methods** are safe for breastfeeding. **Avoid combined pills** in the first 6 months.",
+    "**Baby blues:** day 3 to 5, gone by 2 weeks. **Postnatal depression:** beyond 2 weeks. **Psychosis:** emergency.",
+    "**Screen:** Edinburgh Postnatal Depression Scale or PHQ-9."
+   ],
+   "case": "A mother 8 weeks after birth is tearful, not sleeping, not bonding and says her baby would be better off without her. This is not baby blues. Assess suicide and infanticide risk, do not leave her alone, involve family and refer.",
+   "trap": "LAM fails the moment a period returns, even if the baby is only 4 months old."
   }
  ],
  "questions": [
@@ -254,6 +296,166 @@
     "Stop breastfeeding at 6 weeks"
    ],
    "e": "Provide infant prophylaxis and continue follow-up per national guidelines."
+  },
+  {
+   "q": "Immediately after delivery the uterine fundus is normally felt:",
+   "o": [
+    "At or just below the umbilicus",
+    "At the xiphisternum",
+    "Above the umbilicus by 5 cm",
+    "At the symphysis pubis"
+   ],
+   "e": "It then falls about 1 cm per day."
+  },
+  {
+   "q": "By which day is the fundus normally no longer palpable above the pubic bone?",
+   "o": [
+    "About day 10 to 14",
+    "Day 2",
+    "Day 3",
+    "Day 30"
+   ],
+   "e": "Failure of this fall is subinvolution."
+  },
+  {
+   "q": "Lochia rubra is normally present during:",
+   "o": [
+    "Days 1 to 3",
+    "Days 10 to 14",
+    "Weeks 4 to 6",
+    "Weeks 8 to 10"
+   ],
+   "e": "Rubra is red, serosa pink-brown (days 4 to 10) and alba yellow-white (up to 4 to 6 weeks)."
+  },
+  {
+   "q": "Which sign most strongly suggests puerperal infection?",
+   "o": [
+    "Offensive lochia with fever and a tender uterus",
+    "Pinkish lochia on day 6",
+    "Afterpains while breastfeeding",
+    "Mild breast fullness on day 3"
+   ],
+   "e": "Foul lochia with fever and uterine tenderness is the classic triad."
+  },
+  {
+   "q": "The most common cause of primary postpartum haemorrhage is:",
+   "o": [
+    "Uterine atony (Tone)",
+    "Retained tissue",
+    "Genital tract trauma",
+    "Clotting disorder"
+   ],
+   "e": "The four Ts are Tone, Tissue, Trauma and Thrombin."
+  },
+  {
+   "q": "Secondary postpartum haemorrhage occurs:",
+   "o": [
+    "From 24 hours up to 6 weeks after delivery",
+    "Within 1 hour of delivery",
+    "Only at caesarean section",
+    "Only after 6 months"
+   ],
+   "e": "Retained products and infection are common causes."
+  },
+  {
+   "q": "The first action for a soft, boggy uterus after birth is to:",
+   "o": [
+    "Massage the fundus and give oxytocin",
+    "Give antibiotics",
+    "Wait and observe",
+    "Apply a perineal pad only"
+   ],
+   "e": "Empty the bladder as well, because a full bladder prevents the uterus from contracting."
+  },
+  {
+   "q": "Which signs show good breastfeeding attachment?",
+   "o": [
+    "Chin touching the breast and more areola visible above the mouth",
+    "Lips pursed and cheeks sucked in",
+    "Only the nipple in the mouth",
+    "Baby's head turned away from the breast"
+   ],
+   "e": "Also wide-open mouth and lower lip turned outward."
+  },
+  {
+   "q": "Which hormone causes the let-down reflex?",
+   "o": [
+    "Oxytocin",
+    "Prolactin",
+    "Oestrogen",
+    "Progesterone"
+   ],
+   "e": "Prolactin makes the milk. Oxytocin pushes it out."
+  },
+  {
+   "q": "A mother with mastitis should be advised to:",
+   "o": [
+    "Continue breastfeeding and take an antibiotic and analgesic",
+    "Stop breastfeeding at once",
+    "Bind the breast tightly",
+    "Apply hot oil"
+   ],
+   "e": "Draining the breast helps healing. Use an anti-staphylococcal antibiotic."
+  },
+  {
+   "q": "For lactational amenorrhoea method to be effective, the baby must be:",
+   "o": [
+    "Under 6 months and fully breastfed with no return of periods",
+    "Under 12 months",
+    "Any age if the mother is exclusively breastfeeding",
+    "Only breastfed at night"
+   ],
+   "e": "All three conditions must be met."
+  },
+  {
+   "q": "An IUCD can be inserted after delivery:",
+   "o": [
+    "Within 48 hours or after 4 weeks",
+    "Only after 1 year",
+    "Only after the first period",
+    "Only at caesarean"
+   ],
+   "e": "Between 48 hours and 4 weeks the risk of expulsion is higher."
+  },
+  {
+   "q": "Postnatal depression is suspected when low mood lasts:",
+   "o": [
+    "Longer than 2 weeks",
+    "1 day",
+    "3 days",
+    "Only on day 4"
+   ],
+   "e": "Baby blues settle within about 2 weeks. Screen with EPDS or PHQ-9."
+  },
+  {
+   "q": "Which newborn finding is a danger sign needing urgent referral?",
+   "o": [
+    "Respiratory rate of 70 per minute",
+    "Respiratory rate of 45 per minute",
+    "Sneezing",
+    "Passing meconium on day 1"
+   ],
+   "e": "Fast breathing is 60 or more per minute."
+  },
+  {
+   "q": "Kangaroo mother care is recommended for babies weighing:",
+   "o": [
+    "Less than 2000 g",
+    "More than 4000 g",
+    "Exactly 3000 g",
+    "Only those on oxygen"
+   ],
+   "e": "It gives warmth and encourages exclusive breastfeeding."
+  },
+  {
+   "q": "Which statement about newborn temperature is correct?",
+   "o": [
+    "Below 35.5 C is a danger sign",
+    "36.5 C to 37.5 C is dangerous",
+    "38 C is ideal",
+    "Temperature does not matter"
+   ],
+   "e": "The normal range is about 36.5 C to 37.5 C."
   }
  ],
  "pairs": [
