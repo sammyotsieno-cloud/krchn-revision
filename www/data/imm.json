@@ -286,5 +286,61 @@
    ],
    "e": "Separate sites by at least 2.5 cm so local reactions do not overlap."
   }
+ ],
+ "pairs": [
+  {
+   "t": "Vaccines and how they are given",
+   "items": [
+    [
+     "BCG",
+     "Intradermal, right upper arm"
+    ],
+    [
+     "Pentavalent",
+     "IM, outer mid-thigh"
+    ],
+    [
+     "Measles-rubella",
+     "Subcutaneous, upper arm"
+    ],
+    [
+     "OPV",
+     "Oral drops"
+    ],
+    [
+     "Rotavirus",
+     "Oral liquid, 2 doses"
+    ]
+   ]
+  },
+  {
+   "t": "Vaccines and the age they are due",
+   "items": [
+    [
+     "BCG",
+     "At birth"
+    ],
+    [
+     "Rotavirus dose 2",
+     "10 weeks"
+    ],
+    [
+     "IPV",
+     "14 weeks"
+    ],
+    [
+     "Vitamin A starts",
+     "6 months"
+    ],
+    [
+     "Measles-rubella dose 1",
+     "9 months"
+    ],
+    [
+     "Measles-rubella dose 2",
+     "18 months"
+    ]
+   ]
+  }
  ]
 }

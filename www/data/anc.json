@@ -325,5 +325,65 @@
    ],
    "e": "It signals imminent uterine rupture. Urgent delivery is needed."
   }
+ ],
+ "pairs": [
+  {
+   "t": "Pregnancy complications and their clue",
+   "items": [
+    [
+     "Placenta praevia",
+     "Painless bright red bleeding"
+    ],
+    [
+     "Abruptio placentae",
+     "Painful bleeding, woody uterus"
+    ],
+    [
+     "Pre-eclampsia",
+     "BP 140/90 or more with protein in urine"
+    ],
+    [
+     "Eclampsia",
+     "Convulsions"
+    ],
+    [
+     "First sign of magnesium toxicity",
+     "Loss of patellar reflexes"
+    ],
+    [
+     "Antidote to magnesium",
+     "Calcium gluconate"
+    ]
+   ]
+  },
+  {
+   "t": "Labour and PPH numbers",
+   "items": [
+    [
+     "Partograph starts at",
+     "4 cm"
+    ],
+    [
+     "Normal fetal heart rate",
+     "110 to 160 per minute"
+    ],
+    [
+     "AMTSL oxytocin",
+     "10 IU IM within 1 minute"
+    ],
+    [
+     "PPH blood loss",
+     "500 ml or more"
+    ],
+    [
+     "Tranexamic acid",
+     "1 g IV within 3 hours"
+    ],
+    [
+     "Anaemia in pregnancy",
+     "Hb below 11 g/dl"
+    ]
+   ]
+  }
  ]
 }

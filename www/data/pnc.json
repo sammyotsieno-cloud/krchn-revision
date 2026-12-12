@@ -1,82 +1,315 @@
 {
-  "title": "Postnatal and newborn care",
-  "verified": "Draft, December 2026. Confirm against current Kenya MOH newborn and postnatal guidelines and your class notes.",
-  "source": "WHO postnatal and newborn care recommendations and Kenya MOH guidance, from memory of published material.",
-  "notes": [
-    {"h": "Normal puerperium", "body": [
-      "The puerperium lasts about 6 weeks after delivery.",
-      "**Involution:** the fundus is at about the umbilicus after birth and descends roughly 1 cm per day. It is not palpable abdominally by about day 10 to 14.",
-      "**Lochia:** rubra (red) days 1 to 4, serosa (pink-brown) days 5 to 9, alba (cream) up to 6 weeks. Foul smell or heavy bleeding is abnormal.",
-      "Encourage early mobilisation, passing urine within 6 hours, a balanced diet and perineal care.",
-      "**Postnatal visits (WHO):** within 24 hours, then day 3, then day 7 to 14, then at 6 weeks. Check the Kenyan schedule used in your facility."
-    ]},
-    {"h": "Postnatal complications", "body": [
-      "**Puerperal sepsis:** fever, foul lochia and a tender uterus. Give IV antibiotics and fluids and look for retained products.",
-      "**Secondary PPH:** bleeding after 24 hours, often from retained tissue or infection.",
-      "**Mastitis:** red, painful breast with fever. Continue breastfeeding, give analgesia and antibiotics, and apply warmth before feeds.",
-      "**Thromboembolism:** unilateral leg swelling or pain, or sudden chest pain and breathlessness. An emergency.",
-      "**Postnatal depression:** baby blues settle within about 2 weeks. Low mood lasting longer, or thoughts of self-harm, need assessment and referral.",
-      "Postnatal pre-eclampsia and eclampsia can still occur in the first days. Check BP and ask about headache."
-    ]},
-    {"h": "Immediate newborn care", "body": [
-      "Dry the baby, place skin-to-skin with the mother and cover both. Keep the room warm.",
-      "**Delayed cord clamping:** wait 1 to 3 minutes if the baby does not need resuscitation.",
-      "**Breastfeed within the first hour.**",
-      "**Vitamin K:** 1 mg IM to every newborn.",
-      "Give eye care and BCG and OPV 0 at birth.",
-      "Keep the cord clean and dry. Follow your national guidance on chlorhexidine for cord care.",
-      "Weigh the baby, check temperature and record everything in the Mother-Child booklet."
-    ]},
-    {"h": "Apgar and resuscitation", "body": [
-      "**Apgar:** Appearance (colour), Pulse, Grimace (reflex), Activity (tone), Respiration. Each scored 0 to 2, at 1 and 5 minutes. A score of 7 to 10 is reassuring.",
-      "Do not delay resuscitation to score.",
-      "**If the baby is not breathing:** dry and stimulate, clear the airway only if needed, then start bag-and-mask ventilation at about **40 breaths per minute** within the first minute (the golden minute).",
-      "If the chest does not rise, reposition the head, check the mask seal and suction as needed.",
-      "If the heart rate stays below 60 despite effective ventilation, add chest compressions and call for help."
-    ]},
-    {"h": "Normal newborn values and danger signs", "body": [
-      "**Temperature:** 36.5 to 37.5 C. **Breathing:** 30 to 60 per minute. **Heart rate:** 120 to 160 per minute.",
-      "**Danger signs:** not feeding well, convulsions, fast breathing (60 or more per minute), severe chest indrawing, fever (37.5 C or more) or low temperature (below 35.5 C), no spontaneous movement, jaundice in the first 24 hours.",
-      "**Possible serious bacterial infection:** give first-line antibiotics (ampicillin or benzylpenicillin plus gentamicin) and refer.",
-      "Keep the baby warm during referral with skin-to-skin contact."
-    ]},
-    {"h": "Breastfeeding", "body": [
-      "**Exclusive breastfeeding** for the first 6 months, then complementary foods with continued breastfeeding to 2 years or beyond.",
-      "**Good attachment:** wide-open mouth, chin touching the breast, lower lip turned outward, more areola above the mouth than below.",
-      "**Problems:** engorgement (feed often, express), cracked nipples (check attachment), mastitis (keep feeding).",
-      "**HIV:** with maternal ART and good adherence, exclusive breastfeeding for 6 months is recommended in Kenya. Give infant prophylaxis as per national guidelines.",
-      "Avoid giving water, glucose or formula to a healthy breastfed baby."
-    ]},
-    {"h": "Neonatal conditions", "body": [
-      "**Jaundice:** appearing in the first 24 hours is pathological. Think haemolysis (ABO or Rhesus) or sepsis. Physiological jaundice appears after 24 hours and fades by about 2 weeks.",
-      "**Low birth weight:** below 2500 g. **Preterm:** below 37 weeks. Use **kangaroo mother care** (skin-to-skin, exclusive breastfeeding, early discharge with support).",
-      "**Hypothermia:** keep skin-to-skin, wrap, warm room. Check for infection and hypoglycaemia.",
-      "**Birth asphyxia:** failure to breathe at birth. Resuscitate and monitor for convulsions and feeding problems."
-    ]},
-    {"h": "Postpartum family planning", "body": [
-      "**LAM:** under 6 months, exclusive breastfeeding and amenorrhoea. Plan the next method before it ends.",
-      "**Postpartum IUD:** can be inserted within 48 hours of delivery.",
-      "Progestogen-only methods and implants are suitable for breastfeeding women.",
-      "Avoid combined oral contraceptives in breastfeeding women in the first 6 months."
-    ]}
-  ],
-  "questions": [
-    {"q": "Lochia rubra normally lasts:", "o": ["About the first 3 to 4 days", "Up to 6 weeks", "The first 24 hours only", "10 to 14 days"], "e": "Rubra days 1 to 4, serosa days 5 to 9, alba up to 6 weeks."},
-    {"q": "After delivery the uterine fundus involutes at about:", "o": ["1 cm per day", "5 cm per day", "1 cm per week", "Not at all before day 10"], "e": "It is no longer palpable abdominally by roughly day 10 to 14."},
-    {"q": "WHO recommends the first postnatal contact for mother and baby:", "o": ["Within 24 hours", "At 1 week", "At 6 weeks only", "At 3 months"], "e": "Then day 3, day 7 to 14 and 6 weeks."},
-    {"q": "The Apgar score is assessed at:", "o": ["1 and 5 minutes", "Birth and 24 hours", "5 and 30 minutes", "1 minute only"], "e": "Five items, each scored 0 to 2. Do not delay resuscitation to score."},
-    {"q": "The normal axillary temperature of a newborn is:", "o": ["36.5 to 37.5 C", "35.0 to 36.0 C", "37.5 to 38.5 C", "34.0 to 35.0 C"], "e": "Below 36.5 C is cold stress. Keep the baby warm."},
-    {"q": "Vitamin K prophylaxis for a term newborn is:", "o": ["1 mg IM at birth", "10 mg orally", "0.1 mg IM", "2 mg IV"], "e": "It prevents haemorrhagic disease of the newborn."},
-    {"q": "Jaundice appearing within the first 24 hours of life is:", "o": ["Pathological and needs urgent assessment", "Physiological and expected", "Normal breast-milk jaundice", "Always harmless"], "e": "Think haemolysis (Rhesus or ABO incompatibility) or sepsis."},
-    {"q": "A newborn is not breathing after drying and stimulation. The next step is:", "o": ["Bag-and-mask ventilation at about 40 breaths per minute", "Give adrenaline", "Start chest compressions", "Give oxygen by mask"], "e": "Ventilate within the first minute. This is the golden minute."},
-    {"q": "Fast breathing in a newborn is a rate of:", "o": ["60 breaths per minute or more", "40 per minute", "50 per minute", "30 per minute"], "e": "For infants 2 to 11 months the cut-off is 50. For 1 to 5 years it is 40."},
-    {"q": "Delayed cord clamping in a baby who does not need resuscitation means waiting:", "o": ["1 to 3 minutes", "Less than 10 seconds", "10 minutes", "Until the cord stops pulsating and turns white after 30 minutes"], "e": "It improves iron stores and reduces anaemia in infancy."},
-    {"q": "Which is a sign of GOOD breastfeeding attachment?", "o": ["Chin touching the breast and lower lip turned outward", "Cheeks sucked in", "More areola visible below the mouth", "Mouth closed over the nipple only"], "e": "Look for a wide-open mouth and slow, deep sucks with swallowing."},
-    {"q": "A breastfeeding mother has a red, painful breast and fever. The correct advice includes:", "o": ["Continue breastfeeding, analgesia and antibiotics", "Stop breastfeeding from that breast", "Bind the breast tightly and stop feeding", "Give only cold compresses and wait"], "e": "Emptying the breast helps recovery. The milk is safe for the baby."},
-    {"q": "Foul-smelling lochia, fever and a tender uterus after delivery suggest:", "o": ["Puerperal sepsis", "Normal involution", "Engorgement", "Mastitis only"], "e": "Give IV antibiotics and fluids, and look for retained products."},
-    {"q": "First-line antibiotics for a newborn with possible serious bacterial infection are:", "o": ["Ampicillin or benzylpenicillin plus gentamicin", "Oral amoxicillin only", "Ciprofloxacin", "Chloramphenicol only"], "e": "Give first dose and refer urgently with the baby warm."},
-    {"q": "Kangaroo mother care includes:", "o": ["Skin-to-skin contact, exclusive breastfeeding and early discharge with support", "Incubator care only", "Formula feeding", "Separating baby from mother"], "e": "It lowers mortality, hypothermia and sepsis in low birth weight babies."},
-    {"q": "A postpartum IUD can be inserted within:", "o": ["48 hours of delivery", "7 days", "3 months", "12 months"], "e": "Otherwise wait until at least 4 weeks postpartum."},
-    {"q": "For an HIV-positive mother on ART with good adherence, the recommended infant feeding in Kenya is:", "o": ["Exclusive breastfeeding for 6 months", "Formula only from birth", "Mixed feeding", "Stop breastfeeding at 6 weeks"], "e": "Provide infant prophylaxis and continue follow-up per national guidelines."}
-  ]
+ "title": "Postnatal and newborn care",
+ "verified": "Draft, December 2026. Confirm against current Kenya MOH newborn and postnatal guidelines and your class notes.",
+ "source": "WHO postnatal and newborn care recommendations and Kenya MOH guidance, from memory of published material.",
+ "notes": [
+  {
+   "h": "Normal puerperium",
+   "body": [
+    "The puerperium lasts about 6 weeks after delivery.",
+    "**Involution:** the fundus is at about the umbilicus after birth and descends roughly 1 cm per day. It is not palpable abdominally by about day 10 to 14.",
+    "**Lochia:** rubra (red) days 1 to 4, serosa (pink-brown) days 5 to 9, alba (cream) up to 6 weeks. Foul smell or heavy bleeding is abnormal.",
+    "Encourage early mobilisation, passing urine within 6 hours, a balanced diet and perineal care.",
+    "**Postnatal visits (WHO):** within 24 hours, then day 3, then day 7 to 14, then at 6 weeks. Check the Kenyan schedule used in your facility."
+   ]
+  },
+  {
+   "h": "Postnatal complications",
+   "body": [
+    "**Puerperal sepsis:** fever, foul lochia and a tender uterus. Give IV antibiotics and fluids and look for retained products.",
+    "**Secondary PPH:** bleeding after 24 hours, often from retained tissue or infection.",
+    "**Mastitis:** red, painful breast with fever. Continue breastfeeding, give analgesia and antibiotics, and apply warmth before feeds.",
+    "**Thromboembolism:** unilateral leg swelling or pain, or sudden chest pain and breathlessness. An emergency.",
+    "**Postnatal depression:** baby blues settle within about 2 weeks. Low mood lasting longer, or thoughts of self-harm, need assessment and referral.",
+    "Postnatal pre-eclampsia and eclampsia can still occur in the first days. Check BP and ask about headache."
+   ]
+  },
+  {
+   "h": "Immediate newborn care",
+   "body": [
+    "Dry the baby, place skin-to-skin with the mother and cover both. Keep the room warm.",
+    "**Delayed cord clamping:** wait 1 to 3 minutes if the baby does not need resuscitation.",
+    "**Breastfeed within the first hour.**",
+    "**Vitamin K:** 1 mg IM to every newborn.",
+    "Give eye care and BCG and OPV 0 at birth.",
+    "Keep the cord clean and dry. Follow your national guidance on chlorhexidine for cord care.",
+    "Weigh the baby, check temperature and record everything in the Mother-Child booklet."
+   ]
+  },
+  {
+   "h": "Apgar and resuscitation",
+   "body": [
+    "**Apgar:** Appearance (colour), Pulse, Grimace (reflex), Activity (tone), Respiration. Each scored 0 to 2, at 1 and 5 minutes. A score of 7 to 10 is reassuring.",
+    "Do not delay resuscitation to score.",
+    "**If the baby is not breathing:** dry and stimulate, clear the airway only if needed, then start bag-and-mask ventilation at about **40 breaths per minute** within the first minute (the golden minute).",
+    "If the chest does not rise, reposition the head, check the mask seal and suction as needed.",
+    "If the heart rate stays below 60 despite effective ventilation, add chest compressions and call for help."
+   ]
+  },
+  {
+   "h": "Normal newborn values and danger signs",
+   "body": [
+    "**Temperature:** 36.5 to 37.5 C. **Breathing:** 30 to 60 per minute. **Heart rate:** 120 to 160 per minute.",
+    "**Danger signs:** not feeding well, convulsions, fast breathing (60 or more per minute), severe chest indrawing, fever (37.5 C or more) or low temperature (below 35.5 C), no spontaneous movement, jaundice in the first 24 hours.",
+    "**Possible serious bacterial infection:** give first-line antibiotics (ampicillin or benzylpenicillin plus gentamicin) and refer.",
+    "Keep the baby warm during referral with skin-to-skin contact."
+   ]
+  },
+  {
+   "h": "Breastfeeding",
+   "body": [
+    "**Exclusive breastfeeding** for the first 6 months, then complementary foods with continued breastfeeding to 2 years or beyond.",
+    "**Good attachment:** wide-open mouth, chin touching the breast, lower lip turned outward, more areola above the mouth than below.",
+    "**Problems:** engorgement (feed often, express), cracked nipples (check attachment), mastitis (keep feeding).",
+    "**HIV:** with maternal ART and good adherence, exclusive breastfeeding for 6 months is recommended in Kenya. Give infant prophylaxis as per national guidelines.",
+    "Avoid giving water, glucose or formula to a healthy breastfed baby."
+   ]
+  },
+  {
+   "h": "Neonatal conditions",
+   "body": [
+    "**Jaundice:** appearing in the first 24 hours is pathological. Think haemolysis (ABO or Rhesus) or sepsis. Physiological jaundice appears after 24 hours and fades by about 2 weeks.",
+    "**Low birth weight:** below 2500 g. **Preterm:** below 37 weeks. Use **kangaroo mother care** (skin-to-skin, exclusive breastfeeding, early discharge with support).",
+    "**Hypothermia:** keep skin-to-skin, wrap, warm room. Check for infection and hypoglycaemia.",
+    "**Birth asphyxia:** failure to breathe at birth. Resuscitate and monitor for convulsions and feeding problems."
+   ]
+  },
+  {
+   "h": "Postpartum family planning",
+   "body": [
+    "**LAM:** under 6 months, exclusive breastfeeding and amenorrhoea. Plan the next method before it ends.",
+    "**Postpartum IUD:** can be inserted within 48 hours of delivery.",
+    "Progestogen-only methods and implants are suitable for breastfeeding women.",
+    "Avoid combined oral contraceptives in breastfeeding women in the first 6 months."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Lochia rubra normally lasts:",
+   "o": [
+    "About the first 3 to 4 days",
+    "Up to 6 weeks",
+    "The first 24 hours only",
+    "10 to 14 days"
+   ],
+   "e": "Rubra days 1 to 4, serosa days 5 to 9, alba up to 6 weeks."
+  },
+  {
+   "q": "After delivery the uterine fundus involutes at about:",
+   "o": [
+    "1 cm per day",
+    "5 cm per day",
+    "1 cm per week",
+    "Not at all before day 10"
+   ],
+   "e": "It is no longer palpable abdominally by roughly day 10 to 14."
+  },
+  {
+   "q": "WHO recommends the first postnatal contact for mother and baby:",
+   "o": [
+    "Within 24 hours",
+    "At 1 week",
+    "At 6 weeks only",
+    "At 3 months"
+   ],
+   "e": "Then day 3, day 7 to 14 and 6 weeks."
+  },
+  {
+   "q": "The Apgar score is assessed at:",
+   "o": [
+    "1 and 5 minutes",
+    "Birth and 24 hours",
+    "5 and 30 minutes",
+    "1 minute only"
+   ],
+   "e": "Five items, each scored 0 to 2. Do not delay resuscitation to score."
+  },
+  {
+   "q": "The normal axillary temperature of a newborn is:",
+   "o": [
+    "36.5 to 37.5 C",
+    "35.0 to 36.0 C",
+    "37.5 to 38.5 C",
+    "34.0 to 35.0 C"
+   ],
+   "e": "Below 36.5 C is cold stress. Keep the baby warm."
+  },
+  {
+   "q": "Vitamin K prophylaxis for a term newborn is:",
+   "o": [
+    "1 mg IM at birth",
+    "10 mg orally",
+    "0.1 mg IM",
+    "2 mg IV"
+   ],
+   "e": "It prevents haemorrhagic disease of the newborn."
+  },
+  {
+   "q": "Jaundice appearing within the first 24 hours of life is:",
+   "o": [
+    "Pathological and needs urgent assessment",
+    "Physiological and expected",
+    "Normal breast-milk jaundice",
+    "Always harmless"
+   ],
+   "e": "Think haemolysis (Rhesus or ABO incompatibility) or sepsis."
+  },
+  {
+   "q": "A newborn is not breathing after drying and stimulation. The next step is:",
+   "o": [
+    "Bag-and-mask ventilation at about 40 breaths per minute",
+    "Give adrenaline",
+    "Start chest compressions",
+    "Give oxygen by mask"
+   ],
+   "e": "Ventilate within the first minute. This is the golden minute."
+  },
+  {
+   "q": "Fast breathing in a newborn is a rate of:",
+   "o": [
+    "60 breaths per minute or more",
+    "40 per minute",
+    "50 per minute",
+    "30 per minute"
+   ],
+   "e": "For infants 2 to 11 months the cut-off is 50. For 1 to 5 years it is 40."
+  },
+  {
+   "q": "Delayed cord clamping in a baby who does not need resuscitation means waiting:",
+   "o": [
+    "1 to 3 minutes",
+    "Less than 10 seconds",
+    "10 minutes",
+    "Until the cord stops pulsating and turns white after 30 minutes"
+   ],
+   "e": "It improves iron stores and reduces anaemia in infancy."
+  },
+  {
+   "q": "Which is a sign of GOOD breastfeeding attachment?",
+   "o": [
+    "Chin touching the breast and lower lip turned outward",
+    "Cheeks sucked in",
+    "More areola visible below the mouth",
+    "Mouth closed over the nipple only"
+   ],
+   "e": "Look for a wide-open mouth and slow, deep sucks with swallowing."
+  },
+  {
+   "q": "A breastfeeding mother has a red, painful breast and fever. The correct advice includes:",
+   "o": [
+    "Continue breastfeeding, analgesia and antibiotics",
+    "Stop breastfeeding from that breast",
+    "Bind the breast tightly and stop feeding",
+    "Give only cold compresses and wait"
+   ],
+   "e": "Emptying the breast helps recovery. The milk is safe for the baby."
+  },
+  {
+   "q": "Foul-smelling lochia, fever and a tender uterus after delivery suggest:",
+   "o": [
+    "Puerperal sepsis",
+    "Normal involution",
+    "Engorgement",
+    "Mastitis only"
+   ],
+   "e": "Give IV antibiotics and fluids, and look for retained products."
+  },
+  {
+   "q": "First-line antibiotics for a newborn with possible serious bacterial infection are:",
+   "o": [
+    "Ampicillin or benzylpenicillin plus gentamicin",
+    "Oral amoxicillin only",
+    "Ciprofloxacin",
+    "Chloramphenicol only"
+   ],
+   "e": "Give first dose and refer urgently with the baby warm."
+  },
+  {
+   "q": "Kangaroo mother care includes:",
+   "o": [
+    "Skin-to-skin contact, exclusive breastfeeding and early discharge with support",
+    "Incubator care only",
+    "Formula feeding",
+    "Separating baby from mother"
+   ],
+   "e": "It lowers mortality, hypothermia and sepsis in low birth weight babies."
+  },
+  {
+   "q": "A postpartum IUD can be inserted within:",
+   "o": [
+    "48 hours of delivery",
+    "7 days",
+    "3 months",
+    "12 months"
+   ],
+   "e": "Otherwise wait until at least 4 weeks postpartum."
+  },
+  {
+   "q": "For an HIV-positive mother on ART with good adherence, the recommended infant feeding in Kenya is:",
+   "o": [
+    "Exclusive breastfeeding for 6 months",
+    "Formula only from birth",
+    "Mixed feeding",
+    "Stop breastfeeding at 6 weeks"
+   ],
+   "e": "Provide infant prophylaxis and continue follow-up per national guidelines."
+  }
+ ],
+ "pairs": [
+  {
+   "t": "Lochia and newborn values",
+   "items": [
+    [
+     "Lochia rubra",
+     "Days 1 to 4"
+    ],
+    [
+     "Lochia serosa",
+     "Days 5 to 9"
+    ],
+    [
+     "Lochia alba",
+     "Up to 6 weeks"
+    ],
+    [
+     "Normal newborn temperature",
+     "36.5 to 37.5 C"
+    ],
+    [
+     "Vitamin K for a newborn",
+     "1 mg IM"
+    ],
+    [
+     "Fast breathing in a newborn",
+     "60 per minute or more"
+    ]
+   ]
+  },
+  {
+   "t": "Newborn care essentials",
+   "items": [
+    [
+     "Jaundice in the first 24 hours",
+     "Pathological"
+    ],
+    [
+     "Exclusive breastfeeding",
+     "First 6 months"
+    ],
+    [
+     "Postpartum IUD insertion",
+     "Within 48 hours"
+    ],
+    [
+     "Delayed cord clamping",
+     "1 to 3 minutes"
+    ],
+    [
+     "Apgar score is taken at",
+     "1 and 5 minutes"
+    ]
+   ]
+  }
+ ]
 }
