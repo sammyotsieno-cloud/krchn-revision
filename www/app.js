@@ -45,7 +45,7 @@ function home(){
 function topicView(t){
   app.innerHTML=`<a href="#/">&larr; Topics</a><header><h1>${esc(t.title)}</h1>
   <p class="note">Last checked ${esc(t.verified)}. Source: ${esc(t.source)}</p></header>`
-  +t.notes.map((n,i)=>`<details ${i===0?'open':''}><summary>${esc(n.h)}</summary><ul>${n.body.map(x=>`<li>${fmt(x)}</li>`).join('')}</ul></details>`).join('')
+  +t.notes.map(noteHTML).join('')
   +`<button class="btn pri" data-act="tq" data-t="${t.id}">Quiz this topic<small>${t.questions.length} questions</small></button>`;
 }
 
