@@ -1,0 +1,86 @@
+{
+  "title": "Antenatal care, labour and delivery",
+  "verified": "Draft, December 2026. Confirm against current Kenya MOH maternal guidelines and your class notes.",
+  "source": "WHO antenatal care and labour recommendations and Kenya MOH maternal health guidance, from memory of published material.",
+  "notes": [
+    {"h": "Antenatal care (ANC) basics", "body": [
+      "WHO recommends **8 ANC contacts**: the first in the first 12 weeks, then about 20, 26, 30, 34, 36, 38 and 40 weeks. Older Kenyan materials teach 4 focused ANC visits. Know both.",
+      "**At every visit:** history, BP, weight, urine for protein, fundal height, fetal heart rate, fetal movements, counselling on danger signs and a birth plan.",
+      "**Tests:** Hb, blood group and Rhesus, HIV, syphilis, urinalysis, and malaria testing where indicated.",
+      "**Iron and folic acid:** daily iron (30 to 60 mg elemental) with folic acid 400 mcg. Anaemia in pregnancy is Hb below 11 g/dl.",
+      "**IPTp-SP:** start from 13 weeks, doses at least one month apart, at least 3 doses, given as directly observed therapy.",
+      "**Tetanus protection:** complete the Td series. A full course of 5 doses gives lifelong protection.",
+      "Give an insecticide-treated net and counsel on nutrition, rest, hygiene and delivery at a health facility."
+    ]},
+    {"h": "Dating and assessment", "body": [
+      "**Naegele's rule:** LMP plus 9 months plus 7 days. Example: LMP 10 March gives EDD 17 December.",
+      "**Gravida** = all pregnancies including the current one. **Para** = births after 28 weeks. Abortions are written after a plus sign. Example: 2 term births and 1 miscarriage now pregnant = G4 P2+1.",
+      "**Fundal height:** about 20 weeks at the umbilicus. Between 24 and 36 weeks, centimetres roughly equal weeks.",
+      "**Leopold's grips:** 1st fundal (what fills the fundus), 2nd lateral (back and limbs), 3rd pelvic (presenting part), 4th pelvic with the examiner facing the feet (engagement).",
+      "**Normal fetal heart rate:** 110 to 160 beats per minute."
+    ]},
+    {"h": "Danger signs in pregnancy", "body": [
+      "Vaginal bleeding.",
+      "Severe headache, blurred vision, convulsions or loss of consciousness.",
+      "Severe abdominal pain, or swelling of face and hands.",
+      "Reduced or absent fetal movements.",
+      "Fever, or leaking of fluid before labour.",
+      "Tell every woman to go to a facility at once if any of these appear."
+    ]},
+    {"h": "Hypertensive disorders", "body": [
+      "**Pre-eclampsia:** BP 140/90 or more after 20 weeks with proteinuria. **Severe:** BP 160/110 or more, severe headache, visual disturbance, epigastric pain or oliguria.",
+      "**Eclampsia:** convulsions in a woman with pre-eclampsia.",
+      "**Magnesium sulphate:** loading dose 4 g IV (20% solution) given slowly plus 10 g IM (5 g in each buttock). Maintenance 5 g IM every 4 hours, alternating buttocks. Continue for 24 hours after birth or the last convulsion.",
+      "**Before each repeat dose check:** respiratory rate at least 16 per minute, patellar reflexes present, urine output at least 30 ml per hour.",
+      "**Earliest sign of toxicity:** loss of patellar reflexes. Antidote: calcium gluconate 10% 1 g IV slowly.",
+      "Severe hypertension: labetalol, hydralazine or nifedipine. Deliver once the mother is stable."
+    ]},
+    {"h": "Bleeding in pregnancy", "body": [
+      "**Placenta praevia:** painless, bright red bleeding. Soft uterus. **No vaginal examination** until praevia is excluded.",
+      "**Abruptio placentae:** painful, dark bleeding. Hard, tender, woody uterus. Fetal distress or death is common. Linked to hypertension and trauma.",
+      "**Ectopic pregnancy:** early pregnancy with lower abdominal pain, vaginal bleeding and shoulder-tip pain. A ruptured ectopic needs urgent resuscitation and surgery.",
+      "For any antepartum haemorrhage: IV access, fluids, check Hb and blood group, monitor vitals and fetal heart, and refer."
+    ]},
+    {"h": "Stages of labour and the partograph", "body": [
+      "**First stage:** onset of regular contractions to full dilatation (10 cm). **Second:** full dilatation to birth. **Third:** birth to delivery of the placenta. **Fourth:** the first hours after delivery.",
+      "**Partograph:** start plotting at **4 cm**. The alert line rises 1 cm per hour. The action line is 4 hours to its right.",
+      "Record fetal heart rate and contractions every 30 minutes. Cervical dilatation is assessed every 4 hours unless there is a reason to examine sooner.",
+      "Good active labour has at least 3 contractions in 10 minutes, each lasting more than 40 seconds.",
+      "Crossing the action line means prolonged labour. Assess, correct the cause and refer or deliver."
+    ]},
+    {"h": "Third stage and postpartum haemorrhage (PPH)", "body": [
+      "**Active management of the third stage (AMTSL):** oxytocin 10 IU IM within 1 minute of birth, controlled cord traction, then uterine massage after the placenta is delivered.",
+      "**PPH:** blood loss of 500 ml or more after vaginal birth. Severe PPH is 1000 ml or more.",
+      "**Four Ts of causes:** Tone (uterine atony, the most common), Tissue (retained placenta or products), Trauma (tears, rupture), Thrombin (clotting disorders).",
+      "**First actions:** call for help, rub up a contraction, give oxytocin 20 IU in 1 litre of fluid at 60 drops per minute, empty the bladder, set up IV lines and monitor.",
+      "Give tranexamic acid 1 g IV within 3 hours of birth. Use bimanual compression while arranging urgent referral.",
+      "A placenta not delivered within 30 minutes of active management is retained."
+    ]},
+    {"h": "Obstetric emergencies", "body": [
+      "**Cord prolapse:** knee-chest or head-down position, push the presenting part up off the cord, keep the cord warm and moist, and deliver urgently by caesarean section.",
+      "**Shoulder dystocia:** call for help, McRoberts position and suprapubic pressure first. Never use fundal pressure.",
+      "**Obstructed labour:** signs include a pathological retraction ring (Bandl's ring), oedematous cervix, maternal exhaustion and fetal distress. Needs urgent delivery. Risk of uterine rupture and fistula.",
+      "**Breech:** hands off until the body is born, then support. Deliver at a facility able to do caesarean section."
+    ]}
+  ],
+  "questions": [
+    {"q": "A woman's LMP was 10 March. Using Naegele's rule, the expected date of delivery is:", "o": ["17 December", "10 December", "3 January", "17 November"], "e": "Add 9 months to get 10 December, then add 7 days to get 17 December."},
+    {"q": "A woman is pregnant now. She has had two term births and one miscarriage at 10 weeks. Her obstetric formula is:", "o": ["G4 P2+1", "G3 P2+1", "G4 P3+0", "G3 P3+0"], "e": "Gravida counts every pregnancy including the current one (4). Para is 2 births after 28 weeks, plus 1 abortion."},
+    {"q": "WHO recommends a minimum of how many ANC contacts?", "o": ["8", "4", "6", "12"], "e": "The 2016 WHO model moved from 4 visits to 8 contacts to reduce stillbirths."},
+    {"q": "IPTp-SP for malaria prevention in pregnancy should start:", "o": ["From 13 weeks, with doses at least one month apart", "In the first month", "Only if the mother has fever", "At 36 weeks"], "e": "Give at least 3 doses as directly observed therapy, starting from 13 weeks."},
+    {"q": "Anaemia in pregnancy is defined as a haemoglobin below:", "o": ["11 g/dl", "9 g/dl", "13 g/dl", "7 g/dl"], "e": "Below 11 g/dl in pregnancy. Severe anaemia is below 7 g/dl."},
+    {"q": "Pre-eclampsia is diagnosed when, after 20 weeks, a woman has:", "o": ["BP 140/90 mmHg or more with proteinuria", "BP 120/80 mmHg alone", "Oedema alone", "Headache alone"], "e": "Severe features include BP 160/110 or more, severe headache, visual disturbance, epigastric pain and oliguria."},
+    {"q": "The EARLIEST sign of magnesium sulphate toxicity is:", "o": ["Loss of patellar reflexes", "Tachycardia", "Hypertension", "Polyuria"], "e": "Then respiratory depression. The antidote is 10% calcium gluconate 1 g IV slowly."},
+    {"q": "Before giving a repeat dose of magnesium sulphate, the nurse must confirm:", "o": ["Respiratory rate at least 16, reflexes present and urine at least 30 ml per hour", "Pulse above 100", "Temperature below 37 C", "Blood sugar above 7 mmol/L"], "e": "Withhold the dose if any of these are not met and review the patient."},
+    {"q": "Which description fits placenta praevia?", "o": ["Painless bright red bleeding in late pregnancy", "Painful dark bleeding with a woody hard uterus", "Bleeding with severe headache", "Brown discharge with cramps"], "e": "Do not do a vaginal examination if praevia is possible."},
+    {"q": "Painful dark vaginal bleeding with a hard, tender uterus suggests:", "o": ["Abruptio placentae", "Placenta praevia", "Threatened miscarriage", "Normal labour"], "e": "Abruptio is often linked to hypertension or trauma and can cause fetal death."},
+    {"q": "On the WHO partograph the alert line starts at:", "o": ["4 cm cervical dilatation", "Admission, whatever the dilatation", "10 cm", "The start of the latent phase"], "e": "The alert line starts at 4 cm and rises at 1 cm per hour. The action line is 4 hours to the right."},
+    {"q": "The normal fetal heart rate range is:", "o": ["110 to 160 beats per minute", "60 to 100", "100 to 180", "160 to 200"], "e": "Persistent rates outside this range, especially with decelerations, suggest fetal distress."},
+    {"q": "Active management of the third stage of labour begins with:", "o": ["Oxytocin 10 IU IM within one minute of birth", "Ergometrine 0.5 mg IV", "Cord traction before any drug", "Fundal pressure"], "e": "Then controlled cord traction with counter-traction, and uterine massage after the placenta is delivered."},
+    {"q": "Postpartum haemorrhage is defined as blood loss of at least:", "o": ["500 ml after vaginal birth", "200 ml", "1000 ml after vaginal birth", "100 ml"], "e": "Severe PPH is 1000 ml or more."},
+    {"q": "The most common cause of primary postpartum haemorrhage is:", "o": ["Uterine atony", "Retained placental fragments", "Genital tract tears", "Coagulopathy"], "e": "Remember the four Ts. Tone is the commonest. First action: rub up a contraction."},
+    {"q": "Umbilical cord prolapse is best managed by:", "o": ["Knee-chest position, pushing the presenting part up and urgent caesarean section", "Encouraging the mother to push", "Replacing the cord and waiting", "Fundal pressure"], "e": "Relieve cord compression and deliver urgently. Keep the cord warm and moist."},
+    {"q": "The first manoeuvre for shoulder dystocia is:", "o": ["McRoberts position with suprapubic pressure", "Fundal pressure", "Episiotomy only", "Vacuum extraction"], "e": "Call for help first. Fundal pressure makes impaction worse."},
+    {"q": "A pathological retraction ring (Bandl's ring) is a sign of:", "o": ["Obstructed labour", "Placenta praevia", "Normal second stage", "Pre-eclampsia"], "e": "It signals imminent uterine rupture. Urgent delivery is needed."}
+  ]
+}

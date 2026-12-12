@@ -1,0 +1,77 @@
+{
+  "title": "Child health, IMCI and nutrition",
+  "verified": "Draft, December 2026. Confirm doses and cut-offs against the current Kenya IMCI chart booklet and your class notes.",
+  "source": "WHO and Kenya MOH Integrated Management of Childhood Illness (IMCI) guidance and national nutrition guidance, from memory of published material.",
+  "notes": [
+    {"h": "Growth and development", "body": [
+      "**Weight:** doubles by about 5 months and triples by 12 months.",
+      "Plot weight on the growth chart in the Mother-Child booklet. A **flat or falling curve** means growth faltering even if the child is above the lowest line.",
+      "**Milestones:** social smile at 6 to 8 weeks, head control at 3 to 4 months, sits without support at about 6 months, walks alone by about 12 to 15 months. No independent walking by 18 months needs referral.",
+      "Check hearing, vision, speech and play at each visit."
+    ]},
+    {"h": "IMCI assessment", "body": [
+      "**Ask and check for general danger signs:** unable to drink or breastfeed, vomits everything, convulsions, lethargic or unconscious. Any danger sign means urgent referral after the first dose of treatment.",
+      "Then assess cough or difficult breathing, diarrhoea, fever, ear problems, malnutrition and anaemia, and check immunization and vitamin A status.",
+      "**Fast breathing:** under 2 months 60 or more per minute. 2 to 11 months 50 or more. 12 months to 5 years 40 or more.",
+      "**Pneumonia:** cough plus fast breathing. Treat with oral amoxicillin for 5 days and review in 3 days.",
+      "**Severe pneumonia or very severe disease:** chest indrawing with danger signs, stridor or cyanosis. Give first dose of treatment and refer urgently."
+    ]},
+    {"h": "Diarrhoea", "body": [
+      "**Plan A (no dehydration):** extra fluids, continue feeding, give zinc, and advise on danger signs.",
+      "**Plan B (some dehydration):** ORS **75 ml/kg over 4 hours**. Reassess. Continue breastfeeding.",
+      "**Plan C (severe dehydration):** IV Ringer's lactate 100 ml/kg. Infants under 12 months: 30 ml/kg in 1 hour then 70 ml/kg in 5 hours. Older children: 30 ml/kg in 30 minutes then 70 ml/kg in 2.5 hours.",
+      "**Zinc:** 20 mg daily for 10 to 14 days (10 mg for infants under 6 months).",
+      "**Blood in stool (dysentery):** give an antibiotic effective for Shigella as per national guidelines.",
+      "**Signs of dehydration:** sunken eyes, skin pinch that goes back slowly, drinks eagerly (some) or is lethargic and unable to drink (severe)."
+    ]},
+    {"h": "Fever and malaria", "body": [
+      "Test any child with fever for malaria with an RDT or microscopy in a malaria area.",
+      "**Uncomplicated malaria:** artemether-lumefantrine for 3 days (6 doses), dosed by weight band.",
+      "**Severe malaria:** IV artesunate, then complete a full AL course when the child can swallow.",
+      "**Measles:** fever, rash, red eyes and cough. Give vitamin A, treat complications and isolate.",
+      "**Meningitis signs:** neck stiffness, bulging fontanelle, convulsions. Give first dose of antibiotic and refer."
+    ]},
+    {"h": "Malnutrition", "body": [
+      "**Severe acute malnutrition (SAM):** MUAC below 11.5 cm (6 to 59 months), weight-for-height below -3 z-scores, or bilateral pitting oedema.",
+      "**Moderate acute malnutrition (MAM):** MUAC 11.5 to 12.5 cm.",
+      "**Kwashiorkor:** bilateral pitting oedema, skin and hair changes, irritability. **Marasmus:** severe wasting without oedema.",
+      "**SAM with appetite and no complications:** outpatient care with ready-to-use therapeutic food (RUTF) and routine amoxicillin.",
+      "**SAM with complications or poor appetite:** inpatient care. Use F-75 in the stabilisation phase, then F-100 during rehabilitation.",
+      "Treat hypoglycaemia and hypothermia first. Avoid IV fluids unless in shock, because of the risk of heart failure."
+    ]},
+    {"h": "Infant and young child feeding", "body": [
+      "**Exclusive breastfeeding to 6 months.** Start complementary foods at 6 months and continue breastfeeding to 2 years or beyond.",
+      "Give thick, energy-dense foods in increasing amounts and variety, with meals and snacks several times daily.",
+      "**Vitamin A:** 100,000 IU for ages 6 to 11 months, then 200,000 IU every 6 months from 12 to 59 months.",
+      "**Deworming:** albendazole every 6 months from 12 months. Give 200 mg at 12 to 23 months and 400 mg from 24 months.",
+      "**Iron and micronutrients:** promote iron-rich foods and give supplements where indicated.",
+      "Responsive feeding and clean hands, utensils and food reduce infection."
+    ]},
+    {"h": "Common conditions and child protection", "body": [
+      "**Anaemia:** palmar pallor. Check for malaria, hookworm and poor diet.",
+      "**Convulsions in a child:** check blood sugar, temperature and malaria, protect the airway and give anticonvulsant as per protocol.",
+      "**Worm infestation:** poor growth, abdominal swelling, anaemia. Deworm and promote hygiene.",
+      "Know the rights of the child: survival, development, protection and participation. Report suspected abuse to the child protection officer or police.",
+      "Counsel caregivers on hand washing, safe water, immunization and when to return."
+    ]}
+  ],
+  "questions": [
+    {"q": "Vitamin A supplementation for a child aged 6 to 11 months is:", "o": ["100,000 IU single dose", "200,000 IU", "50,000 IU", "25,000 IU"], "e": "Children aged 12 to 59 months get 200,000 IU every 6 months."},
+    {"q": "Which is NOT an IMCI general danger sign?", "o": ["Cough for 3 days", "Unable to drink or breastfeed", "Vomits everything", "Convulsions"], "e": "The four are: unable to drink or breastfeed, vomits everything, convulsions, and lethargic or unconscious."},
+    {"q": "Fast breathing in a child aged 12 months to 5 years is:", "o": ["40 breaths per minute or more", "50 or more", "30 or more", "60 or more"], "e": "Cough plus fast breathing means pneumonia. Treat with oral amoxicillin for 5 days."},
+    {"q": "Pneumonia without danger signs in a child is treated with:", "o": ["Oral amoxicillin for 5 days", "IV ceftriaxone", "Cough syrup only", "Chloroquine"], "e": "Review the child after 3 days."},
+    {"q": "A child with SOME dehydration (Plan B) should receive ORS over 4 hours at:", "o": ["75 ml/kg", "100 ml/kg", "30 ml/kg", "200 ml/kg"], "e": "Plan A is for no dehydration. Plan C is for severe dehydration."},
+    {"q": "Plan C for an infant under 12 months gives the first 30 ml/kg of IV fluid over:", "o": ["1 hour", "30 minutes", "2.5 hours", "6 hours"], "e": "Then 70 ml/kg over 5 hours. For older children it is 30 ml/kg in 30 minutes then 70 ml/kg in 2.5 hours."},
+    {"q": "Zinc for a child over 6 months with diarrhoea is:", "o": ["20 mg daily for 10 to 14 days", "10 mg once", "20 mg for 3 days", "100 mg daily"], "e": "Infants under 6 months get 10 mg daily. Zinc shortens the episode and reduces recurrence."},
+    {"q": "A MUAC of less than ___ cm in a child aged 6 to 59 months indicates severe acute malnutrition.", "o": ["11.5", "12.5", "13.5", "10.0"], "e": "Red below 11.5, yellow 11.5 to 12.5, green above 12.5. Also look for bilateral pitting oedema."},
+    {"q": "Which sign defines kwashiorkor?", "o": ["Bilateral pitting oedema", "Severe wasting only", "Goitre", "Pallor"], "e": "Marasmus is severe wasting without oedema."},
+    {"q": "A child with SAM, good appetite and no complications is managed with:", "o": ["RUTF as an outpatient", "Admission and F-100 only", "IV fluids", "Plain porridge"], "e": "Children with poor appetite or complications are admitted for F-75 first."},
+    {"q": "In a severely malnourished child, IV fluids are given ONLY when:", "o": ["The child is in shock", "The child has diarrhoea", "The child has oedema", "The child has a fever"], "e": "Over-rapid fluids can cause heart failure in SAM."},
+    {"q": "A baby doubles its birth weight at about:", "o": ["5 months", "3 months", "9 months", "12 months"], "e": "It triples by 12 months."},
+    {"q": "On a growth chart, which finding signals growth faltering?", "o": ["A flat or downward-sloping weight curve", "A curve parallel to the reference line", "A curve between the two lines", "Weight up at each visit"], "e": "The direction of the curve matters more than a single point."},
+    {"q": "Exclusive breastfeeding is recommended for:", "o": ["The first 6 months", "The first 3 months", "The first 12 months", "Until teething"], "e": "Introduce complementary foods at 6 months and continue breastfeeding to 2 years or beyond."},
+    {"q": "A social smile is expected by about:", "o": ["6 to 8 weeks", "3 months", "6 months", "1 year"], "e": "Head control by 3 to 4 months, sits unsupported at about 6 months, walks alone by about 12 to 15 months."},
+    {"q": "Albendazole dose for a child aged 12 to 23 months is:", "o": ["200 mg", "400 mg", "100 mg", "800 mg"], "e": "From 24 months give 400 mg. Repeat every 6 months."},
+    {"q": "Which findings call for urgent referral of a child with fever?", "o": ["Neck stiffness or a bulging fontanelle", "Mild runny nose", "Mild cough for 2 days", "Slightly reduced appetite"], "e": "Suspect meningitis. Give the first dose of antibiotic before referral."}
+  ]
+}

@@ -35,7 +35,8 @@ function home(){
   <section class="stats"><div class="st"><b>${due}</b><span>due for review</span></div>
   <div class="st"><b>${learned}/${a.length}</b><span>learned</span></div>
   <div class="st"><b>${fresh}</b><span>not seen yet</span></div></section>
-  <button class="btn pri" data-act="revise" ${todo?'':'disabled'}>Revise now<small>${todo?todo+' questions today':'All caught up. Come back later.'}</small></button>
+  <button class="btn pri" data-act="revise" ${todo?'':'disabled'}>Revise now<small>${todo?todo+(todo===1?' question':' questions')+' today':'Nothing due right now'}</small></button>
+  <button class="btn" data-act="practice">Practice anyway<small>15 questions, weakest first</small></button>
   <h2>Topics</h2>`+topics.map(t=>{
     const l=t.questions.filter(q=>card(q.id).b>=3).length,n=t.questions.length;
     return `<a class="topic" href="#/topic/${t.id}"><b>${esc(t.title)}</b><span>${l}/${n} learned</span><div class="bar"><i style="width:${100*l/n}%"></i></div></a>`}).join('');
@@ -91,7 +92,7 @@ function route(){
   const t=topics.find(x=>x.id===h[1]);
   if(h[0]==='topic'&&t)topicView(t);
   else if(h[0]==='quiz'&&S)S.done?resultView():quizView();
-  else{S=null;home()}
+  else{S=null;home();footer()}
 }
 
 app.addEventListener('click',e=>{
@@ -100,9 +101,18 @@ app.addEventListener('click',e=>{
   const a=b.dataset.act;
   if(a==='revise')start(dueSet(),'Revision');
   else if(a==='tq'){const t=topics.find(x=>x.id===b.dataset.t);start(shuffle(withTopic(t)),t.title)}
+  else if(a==='practice')start(practiceSet(),'Practice');
+  else if(a==='reset'){if(b.dataset.sure){db={cards:{}};save();route()}else{b.dataset.sure='1';b.textContent='Tap again to erase all progress'}}
   else if(a==='next'){if(S.i>=S.items.length-1){S.done=true;resultView();window.scrollTo(0,0)}else{S.i++;quizView();window.scrollTo(0,0)}}
 });
 window.addEventListener('hashchange',route);
+function practiceSet(){
+  const a=allQ().sort((x,y)=>card(x.id).b-card(y.id).b);
+  return shuffle(a.slice(0,Math.min(40,a.length))).slice(0,15);
+}
+function footer(){
+  app.insertAdjacentHTML('beforeend','<p class="note"><button class="lnk" data-act="reset">Reset all progress</button></p>');
+}
 
 (async()=>{
   try{
