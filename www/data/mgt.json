@@ -1,0 +1,481 @@
+{
+ "title": "Nursing management, ethics and health education",
+ "verified": "Draft, December 2026. Confirm legal references (Acts, patients' rights charter) against current Kenyan law and your class notes.",
+ "source": "Standard nursing management, ethics and health education texts, NCK code of conduct and Kenyan law, from memory of published material.",
+ "notes": [
+  {
+   "h": "Management functions and planning",
+   "why": [
+    "Management is getting work done through other people. Five functions describe what a manager does: **planning** (deciding what to do and how), **organising** (arranging people, tasks and resources), **staffing** (getting and keeping the right people), **directing** (guiding, motivating and communicating) and **controlling** (checking results against standards and correcting). They form a cycle: control shows where the next plan must change.",
+    "Planning starts with a **vision** (where we want to be) and a **mission** (why we exist), then turns them into **objectives**. A good objective is **SMART**: Specific, Measurable, Achievable, Realistic and Time-bound. **Strategic plans** look several years ahead, **operational plans** cover the next year or less. Managers work at three levels: **top** (policy), **middle** (coordination) and **first-line** (supervising daily work, which is where most nurse managers sit).",
+    "Good organisation has a clear **chain of command** (who reports to whom) and a sensible **span of control** (how many people one manager supervises). Everyone should have **one boss** (unity of command) and a **job description**."
+   ],
+   "body": [
+    "**Five functions:** planning, organising, staffing, directing, controlling.",
+    "**SMART objectives:** Specific, Measurable, Achievable, Realistic, Time-bound.",
+    "**Levels:** top, middle and first-line management.",
+    "**Chain of command, span of control, unity of command.**",
+    "**Vision** is the future aim. **Mission** is the purpose today."
+   ],
+   "case": "A ward sister wants to cut missed immunizations. A SMART objective is 'Raise the share of children fully immunized by 12 months from 70% to 85% by June next year.' A vague one is 'Improve immunization'.",
+   "trap": "If an option compares performance with standards and corrects deviations, it is controlling, not planning."
+  },
+  {
+   "h": "Leadership, motivation and conflict",
+   "why": [
+    "A manager holds a position. A leader influences people. The best nurse managers do both. Leadership styles fit different situations: **autocratic** (the leader decides, fast in emergencies but lowers morale), **democratic** (the team shares decisions, better engagement but slower), **laissez-faire** (the leader steps back, works only with skilled, self-driven staff), **transformational** (inspires people towards a shared vision) and **transactional** (rewards and corrections for performance).",
+    "People work harder when their needs are met. **Maslow's hierarchy** runs from physiological needs and safety up to belonging, esteem and self-actualisation. **Herzberg** separates **hygiene factors** (pay, conditions, policies: their absence causes dissatisfaction) from **motivators** (achievement, recognition, responsibility: they create satisfaction). **McGregor's Theory X** assumes people dislike work and need control. **Theory Y** assumes people want to do well and can be trusted.",
+    "**Delegation** passes a task to another person but you stay **accountable**. Use the five rights: right task, right circumstances, right person, right direction and communication, and right supervision and feedback. **Conflict** is normal. Ways to handle it are competing, collaborating, compromising, avoiding and accommodating. Collaborating usually gives the best long-term result. **Lewin's change model** has three steps: unfreeze, change, refreeze."
+   ],
+   "body": [
+    "**Styles:** autocratic, democratic, laissez-faire, transformational, transactional.",
+    "**Maslow:** physiological, safety, belonging, esteem, self-actualisation.",
+    "**Herzberg:** hygiene factors prevent dissatisfaction. Motivators create satisfaction.",
+    "**Delegation:** responsibility can be delegated. Accountability stays with the delegator.",
+    "**Conflict styles:** competing, collaborating, compromising, avoiding, accommodating.",
+    "**Lewin:** unfreeze, change, refreeze."
+   ],
+   "case": "During a cardiac arrest the senior nurse gives clear orders to the team. This autocratic style is appropriate in an emergency. In the monthly planning meeting, the same nurse should switch to a democratic style.",
+   "trap": "You can delegate a task, but you cannot delegate accountability for the outcome."
+  },
+  {
+   "h": "Staffing, supervision and communication at work",
+   "why": [
+    "Right staffing means **enough people with the right skills in the right place**. Kenya uses **WISN (Workload Indicators of Staffing Need)**, which calculates the staff a facility needs from the workload it actually carries. A **duty roster** should be fair, cover all shifts, match skills to the workload and be displayed early.",
+    "**Supportive supervision** is regular, friendly, problem-solving visits that coach staff, check records and supplies, and give feedback. It is different from fault-finding inspection. **Performance appraisal** compares performance with the job description and agreed goals, and the result leads to training or recognition. **In-service training** keeps skills current. Discipline should follow a fair, progressive process.",
+    "Safe **handover** between shifts uses a structured format. **SBAR** stands for **Situation, Background, Assessment, Recommendation** and prevents important details being lost."
+   ],
+   "body": [
+    "**WISN:** calculates staffing from actual workload.",
+    "**Roster:** fair, covers 24 hours, matches skills to workload.",
+    "**Supportive supervision:** coaching and problem solving, not fault-finding.",
+    "**Appraisal:** compare performance with the job description and goals.",
+    "**SBAR:** Situation, Background, Assessment, Recommendation."
+   ],
+   "trap": "Supportive supervision is not inspection. Look for words such as coaching, feedback and joint problem solving."
+  },
+  {
+   "h": "Quality, records and supplies",
+   "why": [
+    "**Quality improvement** asks: are we doing the right things, the right way, every time? Quality has several dimensions: safe, effective, timely, patient-centred, efficient and equitable. A simple improvement tool is the **PDSA cycle**: Plan a change, Do it on a small scale, Study the results, Act (adopt, adjust or drop). **Clinical audit** compares actual practice with a standard. Report every incident or near miss so the system learns, without blaming individuals.",
+    "**Records** are legal documents and the memory of care. Entries must be accurate, **legible, dated, timed and signed**, written at the time of care and factual. Never erase or use correction fluid. If you make an error, draw a **single line** through it, write 'error', and sign and date it. Patient records are **confidential** and stored securely.",
+    "**Supplies:** keep the right stock without running out or wasting. Rotate stock by **first expiry, first out (FEFO)** so the soonest-expiring items are used first. Use **bin cards or stock cards**, set a **maximum, minimum and re-order level**, count regularly and check expiry dates. In Kenya the **Kenya Medical Supplies Authority (KEMSA)** supplies public facilities with essential medicines and commodities."
+   ],
+   "body": [
+    "**PDSA:** Plan, Do, Study, Act.",
+    "**Record rules:** legible, dated, timed, signed, factual. Correct errors with a single line and sign.",
+    "**FEFO:** first expiry, first out.",
+    "**Stock control:** bin card, maximum and minimum levels, re-order level, regular counts.",
+    "**Incident reporting:** report every error and near miss without blame."
+   ],
+   "case": "You write the wrong dose in a patient's chart. Draw one line through the entry, write 'error' with the date, time and your signature, and write the correct entry. Never use correction fluid or tear out the page.",
+   "trap": "FEFO means the soonest expiry date goes out first, even if it arrived later."
+  },
+  {
+   "h": "Ethics, rights and the law",
+   "why": [
+    "Ethics asks what is the right thing to do. Nursing ethics rests on principles: **autonomy** (respect a person's right to decide), **beneficence** (do good), **non-maleficence** (do no harm), **justice** (be fair), **veracity** (tell the truth), **fidelity** (keep promises) and **confidentiality**. Ethical dilemmas arise when principles conflict, for example when a patient refuses life-saving care. Think the problem through: gather the facts, identify the principles, consider options, decide, act and review.",
+    "**Informed consent** is valid only if the person is **competent**, has been given enough **information** in understandable language, and agrees **voluntarily**. For children and people unable to decide, a parent or legal guardian consents. In a life-threatening emergency when nobody can consent, treatment proceeds under **implied consent**. **Confidentiality** is broken only when the law requires it or to prevent serious harm, and then only to the minimum extent.",
+    "In Kenya the **Nursing Council of Kenya (NCK)** regulates training, registration, licensing, practice and discipline, and sets the code of conduct for nurses and midwives. The **Patients' Rights Charter** lists rights such as care in a safe place, information, privacy, confidentiality, consent and complaint. **Negligence** needs four things proved: a **duty of care**, **breach** of that duty, **causation** and **damage**. Document care carefully because records are the best defence."
+   ],
+   "body": [
+    "**Principles:** autonomy, beneficence, non-maleficence, justice, veracity, fidelity, confidentiality.",
+    "**Valid consent:** competent, informed, voluntary.",
+    "**Emergency:** implied consent when the person cannot consent and delay would risk life.",
+    "**Negligence:** duty of care, breach, causation, damage.",
+    "**NCK:** regulates education, registration, licensing, practice and discipline of nurses and midwives.",
+    "**Confidentiality exceptions:** required by law, or serious risk to others."
+   ],
+   "case": "A competent adult refuses a blood transfusion. You respect autonomy: give full information, make sure the decision is informed, document it, and keep offering the best alternative care. You do not force treatment.",
+   "trap": "Autonomy applies to competent people. A minor's or an unconscious person's consent comes from a guardian, or is implied in an emergency."
+  },
+  {
+   "h": "Communication and counselling",
+   "why": [
+    "Communication is a loop: a **sender** forms a **message**, sends it through a **channel**, a **receiver** interprets it and gives **feedback**. It breaks down through **noise**, language gaps, jargon, culture, fear, pain or poor listening. Check understanding by asking the person to say it back.",
+    "**Therapeutic communication** is purposeful and focused on the patient. It uses **active listening** (SOLER: face the person Squarely, keep an Open posture, Lean slightly forward, keep good Eye contact, stay Relaxed), open-ended questions, silence, reflection, summarising and empathy. Avoid false reassurance ('everything will be fine'), changing the subject, judging and giving unwanted advice.",
+    "**Counselling** helps a person make their own decision. Stages are: build rapport, explore the problem, set goals, agree on action, and follow up. To **break bad news**, use **SPIKES**: Setting, Perception (what do they know), Invitation (how much do they want to know), Knowledge (give it in small pieces), Emotions (respond with empathy), Strategy and summary."
+   ],
+   "body": [
+    "**Communication loop:** sender, message, channel, receiver, feedback.",
+    "**Barriers:** noise, language, jargon, culture, fear, pain.",
+    "**SOLER:** Squarely, Open posture, Lean, Eye contact, Relaxed.",
+    "**SPIKES:** Setting, Perception, Invitation, Knowledge, Emotions, Strategy.",
+    "**Avoid:** false reassurance, judging, interrupting, changing the subject."
+   ],
+   "trap": "'Don't worry, everything will be fine' is false reassurance. A therapeutic response acknowledges feelings first."
+  },
+  {
+   "h": "Health education and teaching",
+   "why": [
+    "Health education gives people the knowledge, skills and motivation to look after their health. Learning has three **domains**: **cognitive** (knowing), **affective** (feeling and attitude) and **psychomotor** (doing). Teaching a mother to prepare ORS needs all three: she must know why, believe it matters and practise mixing it herself. Adults learn best when the lesson is relevant, builds on their experience, involves them actively and they can use it quickly.",
+    "A good session has a clear **objective**, a **plan** (introduction, body, summary), suitable **methods** (demonstration, discussion, role play, talk) and **aids** (posters, models, real objects) and an **evaluation** to see whether learning happened. **Return demonstration**, where the learner shows you, is the strongest check for a skill.",
+    "Behaviour change takes time. The **Health Belief Model** says people act when they feel they are **susceptible**, think the condition is **severe**, see **benefits** of acting, face few **barriers**, receive a **cue to action** and feel **confident (self-efficacy)**. In the **stages of change**, people move through pre-contemplation, contemplation, preparation, action and maintenance. **IEC and BCC** (information, education and communication; behaviour change communication) combine messages through many channels."
+   ],
+   "body": [
+    "**Domains:** cognitive, affective, psychomotor.",
+    "**Adult learning:** relevant, builds on experience, active, immediately useful.",
+    "**Best skill check:** return demonstration.",
+    "**HBM:** susceptibility, severity, benefits, barriers, cue to action, self-efficacy.",
+    "**Stages of change:** pre-contemplation, contemplation, preparation, action, maintenance."
+   ],
+   "case": "A father says that sleeping under a net is useless because 'malaria is just part of life'. He sits in pre-contemplation. Share a short story or fact that raises his sense of risk, avoid lecturing and ask what would make a net worth using.",
+   "trap": "Giving a leaflet is not education. People remember what they do and discuss, not what they are given."
+  },
+  {
+   "h": "The nursing process",
+   "why": [
+    "The nursing process is the problem-solving cycle that organises all nursing care: **Assessment** (collect data), **Diagnosis** (state the nursing problems), **Planning** (set goals and choose interventions), **Implementation** (carry out the plan) and **Evaluation** (check whether the goal was met and revise). The letters spell **ADPIE**. It is a cycle: evaluation can send you back to assessment.",
+    "**Assessment** uses **subjective data** (what the patient tells you, such as pain) and **objective data** (what you observe or measure, such as BP). When many problems compete, **prioritise** with the ABCs first (airway, breathing, circulation), then urgent problems, then the rest. Good goals are patient-centred and SMART, for example 'the patient will walk 20 metres unaided by day 3'. Document each step in the care plan."
+   ],
+   "body": [
+    "**ADPIE:** Assessment, Diagnosis, Planning, Implementation, Evaluation.",
+    "**Subjective data:** what the patient says. **Objective data:** what you see, measure or test.",
+    "**Priority order:** airway, breathing, circulation, then urgent problems, then others.",
+    "**Goals:** patient-centred, measurable and time-bound.",
+    "**Evaluation** may lead to revising the plan."
+   ],
+   "trap": "Pain reported by the patient is subjective data. A temperature measured with a thermometer is objective data."
+  }
+ ],
+ "questions": [
+  {
+   "q": "Which of the following is NOT one of the five management functions?",
+   "o": [
+    "Marketing",
+    "Planning",
+    "Organising",
+    "Controlling"
+   ],
+   "e": "The five are planning, organising, staffing, directing and controlling."
+  },
+  {
+   "q": "'Controlling' as a function of management involves:",
+   "o": [
+    "Comparing performance with set standards and correcting deviations",
+    "Writing job descriptions",
+    "Recruiting staff",
+    "Setting the vision"
+   ],
+   "e": "It closes the loop so that the next plan can improve."
+  },
+  {
+   "q": "In SMART objectives, the M stands for:",
+   "o": [
+    "Measurable",
+    "Meaningful",
+    "Managed",
+    "Motivated"
+   ],
+   "e": "Specific, Measurable, Achievable, Realistic, Time-bound."
+  },
+  {
+   "q": "A leader who involves the team in decisions uses which style?",
+   "o": [
+    "Democratic",
+    "Autocratic",
+    "Laissez-faire",
+    "Bureaucratic"
+   ],
+   "e": "Democratic leadership improves engagement but can be slower."
+  },
+  {
+   "q": "Which style is most suitable during a cardiac arrest?",
+   "o": [
+    "Autocratic, with clear directions",
+    "Laissez-faire",
+    "Consensus decision-making",
+    "Avoidance"
+   ],
+   "e": "In an emergency, quick, clear direction saves lives."
+  },
+  {
+   "q": "In Herzberg's theory, a good salary and working conditions are:",
+   "o": [
+    "Hygiene factors that prevent dissatisfaction",
+    "Motivators that create lasting satisfaction",
+    "Unrelated to work",
+    "The same as achievement"
+   ],
+   "e": "Motivators include achievement, recognition and responsibility."
+  },
+  {
+   "q": "Which need is at the base of Maslow's hierarchy?",
+   "o": [
+    "Physiological needs",
+    "Safety",
+    "Love and belonging",
+    "Self-actualisation"
+   ],
+   "e": "Meet physiological needs first: air, food, water, sleep, elimination."
+  },
+  {
+   "q": "When a nurse delegates a task, who remains accountable for the outcome?",
+   "o": [
+    "The delegating nurse",
+    "Only the person who did the task",
+    "No one",
+    "The patient"
+   ],
+   "e": "Responsibility can be delegated, but accountability remains with the delegator."
+  },
+  {
+   "q": "Which are the steps of Lewin's change model?",
+   "o": [
+    "Unfreeze, change, refreeze",
+    "Plan, do, study, act",
+    "Assess, plan, implement, evaluate",
+    "Forming, storming, norming"
+   ],
+   "e": "PDSA is a quality improvement cycle."
+  },
+  {
+   "q": "The tool used in Kenya to calculate staff needs from workload is:",
+   "o": [
+    "WISN",
+    "SBAR",
+    "PDSA",
+    "ADPIE"
+   ],
+   "e": "WISN is the Workload Indicators of Staffing Need."
+  },
+  {
+   "q": "SBAR is a structured format for:",
+   "o": [
+    "Handover and communication",
+    "Drug calculation",
+    "Infection control",
+    "Wound dressing"
+   ],
+   "e": "Situation, Background, Assessment, Recommendation."
+  },
+  {
+   "q": "Supportive supervision is best described as:",
+   "o": [
+    "Regular visits that coach staff and solve problems together",
+    "Surprise inspections to find faults",
+    "Annual written warnings",
+    "Only checking registers"
+   ],
+   "e": "It builds skills and motivation instead of fear."
+  },
+  {
+   "q": "The FEFO principle in stock control means:",
+   "o": [
+    "First expiry, first out",
+    "First entry, first order",
+    "Fast entry, fast output",
+    "Final expiry, final out"
+   ],
+   "e": "Items with the earliest expiry dates are issued first."
+  },
+  {
+   "q": "If a nurse makes an error in a patient record, the correct way to fix it is to:",
+   "o": [
+    "Draw a single line, write 'error', and sign and date it",
+    "Use correction fluid",
+    "Scribble over it",
+    "Tear out the page"
+   ],
+   "e": "Records are legal documents, so the original entry must remain readable."
+  },
+  {
+   "q": "A nurse respects a competent adult's decision to refuse treatment. This upholds:",
+   "o": [
+    "Autonomy",
+    "Beneficence",
+    "Non-maleficence",
+    "Justice"
+   ],
+   "e": "Beneficence is doing good. Non-maleficence is avoiding harm. Justice is fairness."
+  },
+  {
+   "q": "Valid informed consent requires the person to be:",
+   "o": [
+    "Competent, informed and acting voluntarily",
+    "Educated and employed",
+    "Over 40 years old",
+    "Accompanied by a relative"
+   ],
+   "e": "For minors, a parent or guardian consents. In emergencies, consent is implied."
+  },
+  {
+   "q": "Confidential patient information may be disclosed without consent when:",
+   "o": [
+    "It is required by law or to prevent serious harm",
+    "A relative asks",
+    "A colleague is curious",
+    "A journalist asks"
+   ],
+   "e": "Disclose only the minimum necessary and document the reasons."
+  },
+  {
+   "q": "Which four elements must be proved in a claim of negligence?",
+   "o": [
+    "Duty of care, breach, causation and damage",
+    "Intent, motive, opportunity and weapon",
+    "Consent, contract, payment and witness",
+    "Diagnosis, treatment, outcome and cost"
+   ],
+   "e": "Good records are the best protection."
+  },
+  {
+   "q": "Which body regulates the training, licensing and discipline of nurses in Kenya?",
+   "o": [
+    "Nursing Council of Kenya",
+    "Kenya National Union of Nurses",
+    "Ministry of Education",
+    "Kenya Nurses Association"
+   ],
+   "e": "Unions represent members, but NCK registers, licenses and disciplines nurses."
+  },
+  {
+   "q": "Which response is therapeutic when a patient says 'I am afraid of the operation'?",
+   "o": [
+    "'Tell me more about what worries you.'",
+    "'Don't worry, everything will be fine.'",
+    "'Other people do not mind.'",
+    "'You should not be afraid.'"
+   ],
+   "e": "Open-ended invitations and acknowledging feelings help. False reassurance blocks communication."
+  },
+  {
+   "q": "In SPIKES, the 'P' stands for:",
+   "o": [
+    "Perception, finding out what the patient already understands",
+    "Prognosis",
+    "Prescription",
+    "Procedure"
+   ],
+   "e": "Setting, Perception, Invitation, Knowledge, Emotions, Strategy."
+  },
+  {
+   "q": "The best way to check that a mother can prepare ORS is:",
+   "o": [
+    "Return demonstration",
+    "Giving her a leaflet",
+    "A lecture",
+    "Asking whether she understood"
+   ],
+   "e": "Seeing her do it shows whether the skill is learned."
+  },
+  {
+   "q": "In the Health Belief Model, 'perceived susceptibility' refers to:",
+   "o": [
+    "The person's belief that they could get the condition",
+    "The cost of treatment",
+    "A cue to action",
+    "Their confidence in doing it"
+   ],
+   "e": "Other parts include severity, benefits, barriers, cues to action and self-efficacy."
+  },
+  {
+   "q": "In the stages of change, the stage after contemplation is:",
+   "o": [
+    "Preparation",
+    "Maintenance",
+    "Action",
+    "Pre-contemplation"
+   ],
+   "e": "Order: pre-contemplation, contemplation, preparation, action, maintenance."
+  },
+  {
+   "q": "In the nursing process, the letters ADPIE stand for:",
+   "o": [
+    "Assessment, Diagnosis, Planning, Implementation, Evaluation",
+    "Admission, Diagnosis, Prescription, Intervention, Exit",
+    "Action, Direction, Planning, Inspection, Education",
+    "Assessment, Delegation, Planning, Intervention, Education"
+   ],
+   "e": "It is a cycle, so evaluation can lead back to assessment."
+  },
+  {
+   "q": "Which is an example of objective data?",
+   "o": [
+    "A temperature of 38.5 C measured with a thermometer",
+    "The patient says 'I feel dizzy'",
+    "The patient reports pain as 7 out of 10",
+    "A relative says the patient is anxious"
+   ],
+   "e": "Objective data is observed or measured. Subjective data is what the patient reports."
+  },
+  {
+   "q": "In triage, a patient requiring immediate life-saving care is classified as:",
+   "o": [
+    "Red (priority 1)",
+    "Yellow",
+    "Green",
+    "Black"
+   ],
+   "e": "Yellow is urgent, green is minor and black is deceased or non-survivable."
+  }
+ ],
+ "pairs": [
+  {
+   "t": "Management and leadership terms",
+   "items": [
+    [
+     "Planning",
+     "Deciding what to do and how"
+    ],
+    [
+     "Controlling",
+     "Comparing results with standards"
+    ],
+    [
+     "Autocratic",
+     "Leader decides alone"
+    ],
+    [
+     "Democratic",
+     "Team shares decisions"
+    ],
+    [
+     "Delegation",
+     "Accountability stays with the delegator"
+    ],
+    [
+     "FEFO",
+     "First expiry, first out"
+    ],
+    [
+     "SBAR",
+     "Handover format"
+    ]
+   ]
+  },
+  {
+   "t": "Ethics and education terms",
+   "items": [
+    [
+     "Autonomy",
+     "Respect a competent person's decision"
+    ],
+    [
+     "Beneficence",
+     "Do good"
+    ],
+    [
+     "Non-maleficence",
+     "Do no harm"
+    ],
+    [
+     "Negligence needs",
+     "Duty, breach, causation, damage"
+    ],
+    [
+     "ADPIE",
+     "The nursing process"
+    ],
+    [
+     "Return demonstration",
+     "Best check of a skill"
+    ],
+    [
+     "Stage after contemplation",
+     "Preparation"
+    ]
+   ]
+  }
+ ]
+}
