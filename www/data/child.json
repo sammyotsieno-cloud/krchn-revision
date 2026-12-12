@@ -448,6 +448,28 @@
     "Only to those with night blindness"
    ],
    "e": "It reduces deaths from measles and diarrhoea."
+  },
+  {
+   "c": "A 14-month-old girl weighing 9 kg has had 3 days of watery diarrhoea. She is lethargic, has sunken eyes, cannot drink, and a skin pinch goes back very slowly.",
+   "q": "What is the best immediate treatment?",
+   "o": [
+    "IV Ringer's lactate 100 ml/kg: 30 ml/kg in 30 minutes then 70 ml/kg over 2.5 hours",
+    "ORS 75 ml/kg over 4 hours at home",
+    "An antibiotic and sent home",
+    "Plan A: extra fluids at home"
+   ],
+   "e": "This is severe dehydration, so Plan C applies. For a child aged 12 months or more the first 30 ml/kg runs over 30 minutes."
+  },
+  {
+   "c": "A 2-year-old has had a cough for 2 days. Her breathing rate is 44 per minute. She has no chest indrawing, can drink and has no danger signs.",
+   "q": "What is the classification and treatment?",
+   "o": [
+    "Pneumonia: oral amoxicillin for 5 days and advice on when to return",
+    "Cough or cold: fluids and a soothing remedy only",
+    "Severe pneumonia: injection and urgent referral",
+    "Malaria: artemether-lumefantrine"
+   ],
+   "e": "For 1 to 5 years, fast breathing is 40 or more per minute."
   }
  ],
  "pairs": [

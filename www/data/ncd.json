@@ -354,6 +354,28 @@
     "Circulation"
    ],
    "e": "Danger, Response, Send for help, Airway, Breathing, CPR, Defibrillator."
+  },
+  {
+   "c": "A 45-year-old man who takes insulin is sweating, shaking and confused after missing lunch. He can swallow.",
+   "q": "What is the first action?",
+   "o": [
+    "Give 15 to 20 g of fast sugar such as a sweet drink and recheck glucose in 15 minutes",
+    "Give his usual insulin dose",
+    "Give nothing by mouth",
+    "Give a large meal after an hour"
+   ],
+   "e": "This is hypoglycaemia. If he cannot swallow or is unconscious, give IV dextrose."
+  },
+  {
+   "c": "At a market a woman has collapsed. She does not respond and is not breathing normally. The area is safe and you have shouted for help.",
+   "q": "What do you do next?",
+   "o": [
+    "Start chest compressions at 100 to 120 per minute, 30 compressions to 2 breaths",
+    "Check the pulse for 2 minutes first",
+    "Give her water",
+    "Place her in the recovery position and wait"
+   ],
+   "e": "Send someone for an AED and emergency help. Do not delay compressions."
   }
  ],
  "pairs": [

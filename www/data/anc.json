@@ -324,6 +324,28 @@
     "Pre-eclampsia"
    ],
    "e": "It signals imminent uterine rupture. Urgent delivery is needed."
+  },
+  {
+   "c": "A 24-year-old woman at 16 weeks gestation has BP 110/70 and Hb 10.5 g/dl. She has no danger signs and says she feels tired.",
+   "q": "What is the best management?",
+   "o": [
+    "Give iron and folic acid, counsel on diet and recheck Hb at the next visit",
+    "Refer for blood transfusion",
+    "Reassure her that an Hb of 10.5 is normal in pregnancy",
+    "Give iron only after delivery"
+   ],
+   "e": "Anaemia in pregnancy is Hb below 11 g/dl. This is mild, so oral iron and folic acid with dietary advice is correct. Transfusion is for severe anaemia or decompensation."
+  },
+  {
+   "c": "A woman at 34 weeks reports severe headache and blurred vision. Her BP is 160/110 and urine protein is 2+.",
+   "q": "What is the most likely diagnosis and first priority?",
+   "o": [
+    "Severe pre-eclampsia: give magnesium sulphate and an antihypertensive, then refer urgently",
+    "Gestational hypertension: reassure and review in a week",
+    "Malaria: give artemether-lumefantrine",
+    "Chronic hypertension: start a diuretic and send her home"
+   ],
+   "e": "Headache and visual disturbance with high BP and proteinuria are warning signs of imminent eclampsia. Magnesium sulphate prevents fits."
   }
  ],
  "pairs": [

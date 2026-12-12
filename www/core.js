@@ -4,7 +4,7 @@ const KEY='krchn-v2',DAY=864e5,GAP=[0,1,3,7,14,30],NEW_MAX=10,SESSION_MAX=20,GOA
 const TCOL={imm:'#0F8FA0',anc:'#E5484D',pnc:'#E8940C',child:'#7C5CFF',inf:'#178A52',rh:'#D6408A',epi:'#3B82F6',phc:'#0E9F8E',env:'#1E88D8',ncd:'#F06A1D',mgt:'#5B6B7B'};
 const col=id=>TCOL[id]||'#0F8FA0';
 let db={cards:{},xp:0,streak:0,last:'',today:{d:'',n:0},badges:{},answered:0,sound:true,best:{speed:0}};
-try{const r=JSON.parse(localStorage.getItem(KEY)||'{}');db=Object.assign(db,r);db.badges=db.badges||{};db.best=db.best||{speed:0};db.today=db.today||{d:'',n:0}}catch(e){}
+try{const r=JSON.parse(localStorage.getItem(KEY)||'{}');db=Object.assign(db,r);db.badges=db.badges||{};db.best=db.best||{speed:0};db.exams=db.exams||[];db.today=db.today||{d:'',n:0}}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){}};
 let topics=[],S=null,M=null,tick=null;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -38,7 +38,7 @@ function practiceSet(){
 function rate(id,ok){
   const c=card(id);
   if(ok){c.b=Math.min(5,c.b+1);c.d=Date.now()+GAP[c.b]*DAY}
-  else{c.b=1;c.d=Date.now()+10*60*1000}
+  else{c.b=1;c.d=Date.now()+10*60*1000;c.m=(c.m||0)+1}
   db.cards[id]=c;
 }
 const BADGES=[
@@ -51,7 +51,9 @@ const BADGES=[
   {id:'perfect',n:'Flawless',d:'Score 100% in a quiz of 10 or more',ok:()=>!!db.flagPerfect},
   {id:'speed',n:'Speedy',d:'Get 10 right in one speed round',ok:()=>db.best.speed>=10},
   {id:'match',n:'Matchmaker',d:'Win a match game with 3 stars',ok:()=>!!db.flagMatch3},
-  {id:'lvl5',n:'Level 5',d:'Reach level 5',ok:()=>lvl(db.xp).l>=5}
+  {id:'lvl5',n:'Level 5',d:'Reach level 5',ok:()=>lvl(db.xp).l>=5},
+  {id:'exam',n:'Exam ready',d:'Score 70% or more in a mock exam',ok:()=>!!db.flagExam},
+  {id:'half',n:'Halfway there',d:'Reach 50% exam readiness',ok:()=>topics.length>0&&ready(allQ())>=.5}
 ];
 function checkBadges(){
   const got=[];
@@ -90,3 +92,34 @@ function confetti(){
   document.body.appendChild(w);setTimeout(()=>w.remove(),3800);
 }
 function nav(h){if(location.hash===h)route();else location.hash=h}
+
+/* ---- v3 additions: readiness, weak spots, exam set, note finder ---- */
+const RW=[0,.3,.5,.8,.95,1];
+function qReady(q){const c=db.cards[q.id];if(!c)return 0;let w=RW[Math.min(5,c.b)];if(c.d<=Date.now()&&c.b>=3)w*=.85;return w}
+function ready(qs){return qs.length?qs.reduce((s,q)=>s+qReady(q),0)/qs.length:0}
+function readyLabel(p){return p<.25?'Just starting':p<.5?'Building':p<.8?'Getting there':'Exam ready'}
+function weakSet(){return allQ().filter(q=>{const c=db.cards[q.id];return c&&c.m>0&&c.b<3}).sort((x,y)=>(card(y.id).m-card(x.id).m)||(card(x.id).b-card(y.id).b))}
+const EXAM_N=40;
+function examSet(n){
+  const per=topics.map(t=>shuffle(withTopic(t))),out=[];let k=0;
+  while(out.length<n&&per.some(a=>a.length)){const a=per[k%per.length];if(a.length)out.push(a.pop());k++}
+  return shuffle(out);
+}
+const STOP=new Set('the and for with that this these those from which what when who how not does did can may must should will would have has had than then into over under per after before during between more most less only also any all each both either other such their they them you your are was were its'.split(' '));
+const toks=s=>(String(s).toLowerCase().replace(/\*\*/g,' ').match(/[a-z0-9]{3,}/g)||[]).filter(w=>!STOP.has(w));
+const secIdx={};
+function secIndex(t){
+  if(secIdx[t.id])return secIdx[t.id];
+  const secs=t.notes.map(n=>{const m=new Map();
+    toks([].concat(n.body||[],n.why||[]).join(' ')+' '+(n.case||'')+' '+(n.trap||'')).forEach(x=>m.set(x,1));
+    toks(n.h).forEach(x=>m.set(x,2));return m});
+  const df=new Map();secs.forEach(m=>m.forEach((_,k)=>df.set(k,(df.get(k)||0)+1)));
+  return secIdx[t.id]={secs:secs,df:df,n:secs.length};
+}
+function secFor(q){
+  const t=topics.find(x=>x.id===q.topic);if(!t||!t.notes||!t.notes.length)return null;
+  const ix=secIndex(t),qs=new Set(toks(q.q+' '+(q.c||'')+' '+q.o[0]+' '+q.e));
+  let best=-1,bs=0;
+  ix.secs.forEach((m,i)=>{let s=0;qs.forEach(w=>{if(m.has(w))s+=Math.log(1+ix.n/ix.df.get(w))*m.get(w)});if(s>bs){bs=s;best=i}});
+  return bs>=3&&best>=0?{i:best,h:t.notes[best].h}:null;
+}

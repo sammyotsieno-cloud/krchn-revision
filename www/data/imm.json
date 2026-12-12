@@ -285,6 +285,28 @@
     "10 cm"
    ],
    "e": "Separate sites by at least 2.5 cm so local reactions do not overlap."
+  },
+  {
+   "c": "A mother brings her 7-week-old baby for the first time. The baby received BCG and OPV 0 at birth and is healthy with no fever.",
+   "q": "Which vaccines are due at this visit?",
+   "o": [
+    "Pentavalent 1, pneumococcal 1, rotavirus 1 and OPV 1",
+    "Measles-rubella 1 and yellow fever",
+    "Pentavalent 3, pneumococcal 3 and IPV",
+    "BCG and OPV 0 again"
+   ],
+   "e": "The 6-week contact is already due, so give it now rather than waiting. Measles-rubella is at 9 months and the third doses at 14 weeks."
+  },
+  {
+   "c": "A health worker opens a vial of BCG vaccine at 9 am at an outreach session. By 1 pm only two children have come, and she wonders whether to keep the vial for tomorrow.",
+   "q": "What is the correct action?",
+   "o": [
+    "Discard it after 6 hours or at the end of the session, whichever comes first",
+    "Keep it in the fridge and use it tomorrow",
+    "Use it for up to 28 days",
+    "Freeze it to keep it potent"
+   ],
+   "e": "Reconstituted vaccines such as BCG and measles-rubella must be discarded within 6 hours. The multi-dose vial policy does not apply to them."
   }
  ],
  "pairs": [

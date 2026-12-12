@@ -488,6 +488,28 @@
     "Malaria"
    ],
    "e": "Vaccinate every health worker against hepatitis B."
+  },
+  {
+   "c": "A 35-year-old man living with HIV has had a cough for 3 weeks, night sweats and weight loss.",
+   "q": "What is the first step in diagnosis?",
+   "o": [
+    "Collect sputum for GeneXpert MTB/RIF",
+    "Start TB treatment without testing",
+    "Give amoxicillin for 5 days and review",
+    "Do a Mantoux test and wait for the reading"
+   ],
+   "e": "GeneXpert is the first test and also shows rifampicin resistance. Do not start empirical therapy before taking a sample."
+  },
+  {
+   "c": "A farmer from a cholera outbreak area passes profuse rice-water stools. He is very weak, has sunken eyes and cannot sit up.",
+   "q": "What is the priority?",
+   "o": [
+    "Start rapid IV rehydration with Ringer's lactate and notify the surveillance officer",
+    "Give an antidiarrhoeal drug such as loperamide",
+    "Wait for laboratory results before giving fluids",
+    "Give nothing by mouth for 24 hours"
+   ],
+   "e": "Fluids save lives first. Notify on suspicion and isolate."
   }
  ],
  "pairs": [

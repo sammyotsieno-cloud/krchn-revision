@@ -408,6 +408,28 @@
     "Black"
    ],
    "e": "Yellow is urgent, green is minor and black is deceased or non-survivable."
+  },
+  {
+   "c": "A caller who says he is a patient's employer asks you by phone for the patient's HIV status.",
+   "q": "What is the right action?",
+   "o": [
+    "Politely decline and explain that patient information is confidential without the patient's consent",
+    "Give the result because he is the employer",
+    "Give part of the information only",
+    "Ask the patient's neighbour to confirm"
+   ],
+   "e": "Confidentiality is broken only when the law requires it or to prevent serious harm."
+  },
+  {
+   "c": "You delegated a wound dressing to a student nurse. The wound later becomes infected because of poor technique.",
+   "q": "Who is accountable?",
+   "o": [
+    "The delegating nurse remains accountable for the outcome",
+    "Only the student",
+    "Nobody",
+    "The patient"
+   ],
+   "e": "You can delegate the task but not your accountability, so choose the right person and supervise."
   }
  ],
  "pairs": [

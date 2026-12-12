@@ -237,6 +237,28 @@
     "Request an HIV test as a condition"
    ],
    "e": "Use the pregnancy checklist. HIV testing should be offered but never be a condition."
+  },
+  {
+   "c": "A 28-year-old mother is 4 months postpartum, exclusively breastfeeding, and her periods have not returned. She wants contraception.",
+   "q": "Which statement is correct?",
+   "o": [
+    "LAM can be relied on now, but she needs another method as soon as any condition stops applying",
+    "LAM works until the baby is 12 months old",
+    "A combined pill is the best first choice",
+    "She needs no method until she stops breastfeeding"
+   ],
+   "e": "LAM needs all three: baby under 6 months, full breastfeeding and no return of periods."
+  },
+  {
+   "c": "A 32-year-old woman living with HIV has never been screened for cervical cancer.",
+   "q": "What is the correct advice?",
+   "o": [
+    "Screen now with VIA or an HPV test, and screen more often than women without HIV",
+    "Screening is only needed after age 50",
+    "Screen only if she has symptoms",
+    "Screening is not needed if she takes ART"
+   ],
+   "e": "HIV increases the risk of persistent HPV infection and cervical cancer, so screening starts early and is repeated more frequently."
   }
  ],
  "pairs": [

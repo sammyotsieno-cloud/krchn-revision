@@ -245,6 +245,28 @@
     "Maternal deaths"
    ],
    "e": "It is expressed per 1,000 total births."
+  },
+  {
+   "c": "In a village of 2,000 people, 40 people developed measles during January. None were ill at the start of the month.",
+   "q": "What is the attack rate for January?",
+   "o": [
+    "2%",
+    "4%",
+    "20%",
+    "0.2%"
+   ],
+   "e": "Attack rate = 40 / 2000 x 100 = 2%."
+  },
+  {
+   "c": "A district records 120 new cases of TB in one year in a population of 60,000.",
+   "q": "What is the incidence rate per 100,000 people per year?",
+   "o": [
+    "200",
+    "120",
+    "2000",
+    "20"
+   ],
+   "e": "120 / 60,000 x 100,000 = 200."
   }
  ],
  "pairs": [

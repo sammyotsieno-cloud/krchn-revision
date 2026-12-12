@@ -456,6 +456,28 @@
     "Temperature does not matter"
    ],
    "e": "The normal range is about 36.5 C to 37.5 C."
+  },
+  {
+   "c": "A mother delivered 5 days ago. She has a temperature of 38.6 C, a tender uterus and foul-smelling lochia.",
+   "q": "What is the most likely diagnosis?",
+   "o": [
+    "Puerperal sepsis",
+    "Normal lochia serosa",
+    "Mastitis",
+    "Afterpains"
+   ],
+   "e": "Fever, a tender uterus and offensive lochia are the classic triad of puerperal sepsis."
+  },
+  {
+   "c": "A mother on day 3 after delivery is often tearful and feels overwhelmed, but she is feeding and caring for her baby. She is otherwise well.",
+   "q": "What is the best response?",
+   "o": [
+    "Reassure her that this is common, offer support and review if it lasts beyond 2 weeks",
+    "Start an antidepressant",
+    "Admit her to a psychiatric ward",
+    "Advise her to stop breastfeeding"
+   ],
+   "e": "This is baby blues. It settles in about 2 weeks. If it persists, think postnatal depression."
   }
  ],
  "pairs": [

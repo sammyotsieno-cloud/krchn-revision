@@ -222,6 +222,28 @@
     "Occupational safety audits"
    ],
    "e": "Also vision and hearing checks, water and sanitation."
+  },
+  {
+   "c": "A community has a lot of childhood diarrhoea. The nurse meets the elders, trains community health volunteers and helps households build latrines.",
+   "q": "Which primary health care principle does this best show?",
+   "o": [
+    "Community participation",
+    "Curative care",
+    "Specialist referral",
+    "Centralised planning"
+   ],
+   "e": "People take part in planning and acting on their own health problems."
+  },
+  {
+   "c": "A health centre wants fewer missed antenatal visits. The nurse notes the problem, asks mothers why, tests reminder calls with 20 mothers, checks attendance and then decides whether to scale up.",
+   "q": "Which quality improvement tool does this describe?",
+   "o": [
+    "PDSA cycle",
+    "SBAR",
+    "ADPIE",
+    "WISN"
+   ],
+   "e": "Plan, Do, Study, Act: a small test, measured, then adopted, adjusted or dropped."
   }
  ],
  "pairs": [
