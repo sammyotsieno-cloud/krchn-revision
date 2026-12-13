@@ -307,6 +307,136 @@
     "Freeze it to keep it potent"
    ],
    "e": "Reconstituted vaccines such as BCG and measles-rubella must be discarded within 6 hours. The multi-dose vial policy does not apply to them."
+  },
+  {
+   "q": "What is the recommended storage temperature range for most vaccines?",
+   "o": [
+    "+2 C to +8 C",
+    "-20 C to -15 C",
+    "+15 C to +25 C",
+    "0 C to -4 C"
+   ],
+   "e": "Freezing damages vaccines such as pentavalent, PCV, IPV, HPV and Td. Heat damages OPV, BCG, measles-rubella and yellow fever."
+  },
+  {
+   "q": "Which of these vaccines is damaged by freezing?",
+   "o": [
+    "Pentavalent",
+    "BCG",
+    "Measles-rubella",
+    "OPV"
+   ],
+   "e": "Test suspect vials with the shake test."
+  },
+  {
+   "q": "On a vaccine vial monitor (VVM), when must a vaccine be discarded?",
+   "o": [
+    "When the inner square is the same colour as or darker than the outer circle",
+    "When the inner square is lighter than the circle",
+    "When the vial is cold",
+    "When the label is wet"
+   ],
+   "e": "The square darkens as heat exposure builds. Lighter than the circle means the vaccine can still be used."
+  },
+  {
+   "q": "A vaccine carrier used at an outreach session should be packed with:",
+   "o": [
+    "Four conditioned ice packs",
+    "Loose ice cubes",
+    "No ice packs",
+    "Dry ice"
+   ],
+   "e": "Conditioned means the ice packs have started to melt a little, to avoid freezing the vaccines."
+  },
+  {
+   "q": "Where is the BCG vaccine given?",
+   "o": [
+    "Intradermally, in the right upper arm",
+    "Intramuscularly in the thigh",
+    "Orally",
+    "Subcutaneously in the abdomen"
+   ],
+   "e": "A small raised bleb should form and it later forms a scar."
+  },
+  {
+   "q": "Pentavalent vaccine in infants is given into the:",
+   "o": [
+    "Anterolateral (outer) thigh by intramuscular injection",
+    "Buttock",
+    "Upper arm intradermally",
+    "Mouth"
+   ],
+   "e": "The buttock is avoided because of the risk of sciatic nerve injury."
+  },
+  {
+   "q": "Which vaccines are given at 14 weeks?",
+   "o": [
+    "OPV 3, pentavalent 3, PCV 3 and IPV",
+    "BCG and OPV 0",
+    "Measles-rubella 1",
+    "Rotavirus 1"
+   ],
+   "e": "Rotavirus is given at 6 and 10 weeks only."
+  },
+  {
+   "q": "Measles-rubella vaccine is given at:",
+   "o": [
+    "9 months and 18 months",
+    "Birth",
+    "6 weeks",
+    "14 weeks"
+   ],
+   "e": "It is given subcutaneously. Discard the reconstituted vaccine after 6 hours."
+  },
+  {
+   "q": "Which is a TRUE contraindication to vaccination?",
+   "o": [
+    "Anaphylaxis after a previous dose of the same vaccine",
+    "Mild fever",
+    "Mild diarrhoea",
+    "Malnutrition"
+   ],
+   "e": "Minor illness is not a reason to delay vaccination."
+  },
+  {
+   "q": "A child develops a swollen, tender abscess at the BCG site 3 weeks later. The nurse should:",
+   "o": [
+    "Reassure and keep clean and dry, without applying anything",
+    "Give IV antibiotics",
+    "Apply a pressure bandage",
+    "Refuse further vaccines"
+   ],
+   "e": "BCG reactions are normal. Do not squeeze or apply medication."
+  },
+  {
+   "q": "The first response to anaphylaxis after a vaccine is:",
+   "o": [
+    "Intramuscular adrenaline",
+    "Oral antihistamine only",
+    "Paracetamol",
+    "Observation only"
+   ],
+   "e": "Call for help, keep the airway open and refer after stabilising. Report as an adverse event following immunisation."
+  },
+  {
+   "q": "Which statement about open vial policy is correct?",
+   "o": [
+    "Reconstituted vaccines such as BCG and measles-rubella are discarded after 6 hours",
+    "All opened vials can be kept for 28 days",
+    "Opened vials can be used the following week",
+    "Open vial policy applies only to BCG"
+   ],
+   "e": "Multi-dose liquid vaccines may be reused for up to 28 days under strict conditions, which does not apply to freeze-dried vaccines."
+  },
+  {
+   "q": "Which pregnant woman needs tetanus-diphtheria (Td) vaccination?",
+   "o": [
+    "Any pregnant woman without a complete protective schedule",
+    "Only women with a wound",
+    "Only women over 40",
+    "None"
+   ],
+   "e": "A full course gives protection to the mother and prevents neonatal tetanus."
   }
  ],
  "pairs": [

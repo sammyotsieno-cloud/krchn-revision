@@ -4,62 +4,81 @@
  "source": "WHO primary health care declarations and Kenya MOH policy documents, from memory of published material.",
  "notes": [
   {
-   "h": "Primary health care (PHC)",
+   "h": "What primary health care is, and why it was chosen",
+   "why": [
+    "Primary health care (PHC) is **essential health care made universally accessible** to individuals and families in the community, at a cost the community and the country can afford. The **Alma-Ata Declaration of 1978** made it the main route to **Health for All**, and the **Astana Declaration of 2018** renewed it. It was chosen because hospitals alone cannot reach everyone, and most of the diseases that kill people are preventable with simple measures delivered close to where people live.",
+    "Its principles explain how it should work: **equity** (the greatest effort goes to those with the greatest need), **community participation** (people help plan and run their own services), **intersectoral collaboration** (health depends on water, farming, education and roads as well as clinics), **appropriate technology** (affordable, acceptable and maintainable) and **a focus on prevention and promotion** alongside cure.",
+    "The WHO's eight essential elements are easy to recall as **ELEMENTS**: **E**ducation on health problems, **L**ocally endemic disease control, **E**xpanded immunisation, **M**aternal and child health including family planning, **E**ssential drugs, **N**utrition (food supply), **T**reatment of common diseases and injuries, **S**afe water and sanitation."
+   ],
    "body": [
-    "**Alma-Ata Declaration, 1978:** defined PHC as essential health care made universally accessible, at a cost the community and country can afford. The goal was Health for All.",
-    "**Astana Declaration, 2018:** renewed the commitment to PHC and universal health coverage.",
-    "**Principles:** equity, community participation, intersectoral collaboration, appropriate technology and a focus on prevention and promotion.",
-    "**Elements of PHC (Alma-Ata):** health education, food and nutrition, safe water and sanitation, maternal and child health including family planning, immunization, control of local endemic diseases, treatment of common diseases and injuries, and essential drugs.",
-    "PHC is the first level of contact between the community and the health system."
-   ]
+    "**Alma-Ata 1978:** Health for All through PHC. **Astana 2018:** renewed commitment.",
+    "**Principles:** equity, community participation, intersectoral collaboration, appropriate technology, prevention and promotion.",
+    "**ELEMENTS:** Education, Locally endemic diseases, Expanded immunisation, Maternal and child health, Essential drugs, Nutrition, Treatment of common illness, Safe water and sanitation.",
+    "**Universal health coverage (UHC):** all people get the services they need, of good quality, without financial hardship."
+   ],
+   "case": "A nurse notices high rates of child diarrhoea. She works with the chief, a water engineer and the school to protect a spring, build latrines and teach handwashing. This reflects intersectoral collaboration and community participation.",
+   "trap": "PHC is a philosophy and an approach to the whole health system. It is not the same as 'primary level facility care'."
   },
   {
-   "h": "Kenya health system",
+   "h": "How Kenya's health system is organised",
+   "why": [
+    "Kenya organises care into **six levels**. **Level 1** is the **community**, served by community health promoters. **Level 2** is the **dispensary or clinic**. **Level 3** is the **health centre**. **Level 4** is the **sub-county hospital**. **Level 5** is the **county referral hospital**. **Level 6** is the **national referral hospital**. Levels 1 to 3 form **primary care services**, levels 4 and 5 are secondary, and level 6 is tertiary.",
+    "Since the **2010 Constitution** introduced **devolution**, the **national government** is responsible for health policy, national referral facilities and capacity building, while the **47 county governments** run health services, including levels 2 to 5. This split matters in practice: your employer, supplies and budget at a county facility depend on the county health department.",
+    "The **Kenya Health Policy 2014-2030** and the **Kenya Essential Package for Health (KEPH)** organise services by life stages (pregnancy and newborn, childhood, adolescence, adulthood, older age). Recent laws including the **Primary Health Care Act, 2023** strengthen **primary care networks** so that facilities, community units and referral hospitals work as a linked system, and the **Social Health Insurance Act, 2023** created the **Social Health Authority (SHA)**, which replaced the NHIF. Check your class notes and current MOH documents for details that may have changed."
+   ],
    "body": [
-    "**Kenya Essential Package for Health (KEPH) levels:** Level 1 community, Level 2 dispensary, Level 3 health centre, Level 4 sub-county hospital, Level 5 county referral hospital, Level 6 national referral hospital.",
-    "**Devolution:** under the 2010 Constitution, county governments run county health services. The national government makes policy, sets standards and runs national referral hospitals.",
-    "**Referral:** move clients upward when needed with a referral note. Feedback comes back down to the lower level.",
-    "**Kenya Health Policy 2014 to 2030:** sets the direction toward the highest attainable standard of health.",
-    "**Recent reforms:** the Primary Health Care Act 2023 (primary care networks) and the Social Health Insurance Act 2023 (Social Health Authority replaced NHIF). Check the current implementation details."
-   ]
+    "**Six levels:** 1 community, 2 dispensary, 3 health centre, 4 sub-county hospital, 5 county referral hospital, 6 national referral hospital.",
+    "**Primary care:** levels 1 to 3. **Secondary:** levels 4 and 5. **Tertiary:** level 6.",
+    "**Devolution:** counties run health service delivery. The national level handles policy and national referral hospitals.",
+    "**KEPH:** services by life stage. **Primary Health Care Act 2023:** primary care networks.",
+    "**SHA:** the Social Health Authority under the Social Health Insurance Act 2023."
+   ],
+   "trap": "A dispensary is level 2 and a health centre is level 3. Level 1 is the community, not a building."
   },
   {
-   "h": "Community health services",
+   "h": "Community health: the community health unit and the promoter",
+   "why": [
+    "Community health is the first level of care, and it works through **community health units (CHUs)**. A CHU serves about **5,000 people** and is staffed by about **50 community health promoters (CHPs)**, each looking after around **100 households**. A **community health assistant (CHA)** supervises them and links the community to the nearest health facility.",
+    "Promoters visit homes to **educate** (hygiene, nutrition, immunisation, family planning), **identify** pregnant women, newborns and sick children, **refer** danger signs to the facility, **follow up** defaulters (such as missed immunisation or TB treatment) and **record** what they find. Their work depends on **community participation**: a community that chooses, supports and trusts its promoters keeps services working. The CHA carries the register and the monthly report to the facility, which closes the information loop.",
+    "**Community diagnosis** is how a team finds out the real health priorities of a place: collect data (surveys, records, observation, discussion with leaders), analyse and prioritise, plan together, act and evaluate. Priorities should come from the community's own view as well as the numbers."
+   ],
    "body": [
-    "**Community health unit (CHU):** about 1,000 households or 5,000 people.",
-    "**Community health promoter (CHP):** a trained community member who covers about 100 households. Does household visits, health education, referral, defaulter tracing and simple case management such as ORS and zinc.",
-    "**Community health assistant (CHA):** a trained worker who supervises CHPs and links the community to the facility.",
-    "Community health services are Level 1 of KEPH.",
-    "Community participation: involve leaders, hold dialogue days and action days."
-   ]
+    "**CHU:** about 5,000 people. **CHP:** about 100 households. **CHA:** supervises CHPs and links to the facility.",
+    "**CHP tasks:** educate, identify and refer, follow up, record.",
+    "**Community diagnosis:** collect, analyse and prioritise, plan, act, evaluate.",
+    "**Community entry:** meet leaders first and build trust."
+   ],
+   "trap": "Start community work with the leaders and the community's own priorities, not with your own plan."
   },
   {
-   "h": "Health education and promotion",
+   "h": "Referral, health information and supplies",
+   "why": [
+    "A **referral** moves a patient to a level that can do more, and it should be safe. The steps: **decide and explain** to the patient and family, **stabilise** (airway, breathing, circulation, treat pain and fever, start essential treatment), **communicate** by phone to the receiving facility, **write a referral note** (patient details, history, findings, treatment given, reason for referral), arrange **transport and an escort**, and make sure **feedback** comes back. **Back-referral** returns the patient to the lower level for follow-up. Never send a patient on a journey unstable or without a note.",
+    "**Health information** is how a health system sees itself. Facilities record in registers and tools, summarise monthly, and enter data into **DHIS2**, the national reporting system. Data is only useful if it is **accurate, timely and used** for decisions such as ordering supplies or targeting outreach.",
+    "**Essential medicines and supplies** come mainly from the **Kenya Medical Supplies Authority (KEMSA)** for public facilities. Use stock cards, count regularly, forecast need from consumption and apply FEFO (first expiry, first out) to avoid stock-outs and wastage."
+   ],
    "body": [
-    "**Health promotion (Ottawa Charter, 1986):** the process of enabling people to increase control over and improve their health.",
-    "**Five action areas:** build healthy public policy, create supportive environments, strengthen community action, develop personal skills and reorient health services.",
-    "**Health Belief Model:** perceived susceptibility, severity, benefits, barriers, cues to action and self-efficacy.",
-    "**Stages of change:** pre-contemplation, contemplation, preparation, action and maintenance.",
-    "**Methods:** individual counselling, group discussions, demonstrations, role play and talks. Use simple language and visual aids.",
-    "Good communication is two-way. Listen, check understanding and give feedback."
-   ]
+    "**Referral steps:** decide, stabilise, communicate, write a note, transport with an escort, feedback.",
+    "**Back-referral:** return the patient to the lower level with instructions.",
+    "**Referral note:** details, history, findings, treatment given, reason.",
+    "**DHIS2:** national health information system.",
+    "**KEMSA:** supplies public health facilities."
+   ],
+   "trap": "Stabilise before transfer. A referral without a note or escort is an unsafe referral."
   },
   {
-   "h": "Community diagnosis and home visits",
+   "h": "Health promotion and financing",
+   "why": [
+    "**Health promotion** is the process of enabling people to increase control over their health. The **Ottawa Charter of 1986** names five action areas: **build healthy public policy, create supportive environments, strengthen community action, develop personal skills and reorient health services**. A nurse contributes in every one: teaching individuals, supporting community groups, advocating for safe water and reorienting services toward prevention.",
+    "Health needs money, and the way it is raised decides whether people can afford care. **Out-of-pocket payment** is the most unfair because the poorest households are pushed into poverty by illness. **Pooled funding** through taxes and insurance spreads risk: the healthy pay for the sick and the rich for the poor. In Kenya, the **Social Health Authority (SHA)** manages social health insurance funds, with funds for primary health care, emergency, chronic and critical illness. The aim is **universal health coverage (UHC)** under which people receive quality services without financial hardship. This is also part of **Sustainable Development Goal 3**, which aims to ensure healthy lives and well-being for all."
+   ],
    "body": [
-    "**Community diagnosis steps:** community entry, data collection, data analysis, priority setting, planning, implementation and evaluation.",
-    "**Data sources:** household surveys, facility records, focus group discussions, observation and key informants.",
-    "**Home visit principles:** plan the visit, get consent and respect privacy, use standard precautions and the nursing bag technique, record findings and follow up.",
-    "Use participatory approaches such as transect walks, community mapping and ranking of problems."
-   ]
-  },
-  {
-   "h": "School and occupational health",
-   "body": [
-    "**School health:** immunization, deworming, vision and hearing checks, water and sanitation, health education and a safe environment.",
-    "**Occupational health:** prevent injuries and disease at work, provide protective equipment and report accidents.",
-    "**Universal health coverage (UHC):** everyone can access quality services without financial hardship."
-   ]
+    "**Ottawa Charter 1986:** build healthy public policy, create supportive environments, strengthen community action, develop personal skills, reorient health services.",
+    "**Out-of-pocket payment** is the least equitable. **Pooled funds** spread risk.",
+    "**SHA:** Kenya's social health insurance authority, which replaced NHIF.",
+    "**UHC:** services without financial hardship. **SDG 3:** good health and well-being."
+   ],
+   "trap": "Health promotion is more than health education. It includes policy, environment and community action."
   }
  ],
  "questions": [
@@ -244,6 +263,186 @@
     "WISN"
    ],
    "e": "Plan, Do, Study, Act: a small test, measured, then adopted, adjusted or dropped."
+  },
+  {
+   "q": "The declaration that set Health for All through primary health care as the goal was made at:",
+   "o": [
+    "Alma-Ata in 1978",
+    "Ottawa in 1986",
+    "Geneva in 1948",
+    "Nairobi in 2010"
+   ],
+   "e": "The Astana Declaration of 2018 renewed the commitment."
+  },
+  {
+   "q": "Which principle means that those with the greatest need receive the greatest effort?",
+   "o": [
+    "Equity",
+    "Appropriate technology",
+    "Specialisation",
+    "Centralisation"
+   ],
+   "e": "Others are community participation, intersectoral collaboration and prevention."
+  },
+  {
+   "q": "Which activity best demonstrates intersectoral collaboration?",
+   "o": [
+    "Working with the water department, school and chief to protect a spring",
+    "Treating diarrhoea in the clinic",
+    "Writing a report",
+    "Buying equipment"
+   ],
+   "e": "Health depends on sectors beyond health, such as water, agriculture and education."
+  },
+  {
+   "q": "In the ELEMENTS list of PHC, the first E stands for:",
+   "o": [
+    "Education on health problems",
+    "Epidemiology",
+    "Emergency care",
+    "Elections"
+   ],
+   "e": "Education, Locally endemic disease control, Expanded immunisation, Maternal and child health, Essential drugs, Nutrition, Treatment, Safe water."
+  },
+  {
+   "q": "How many levels of care does Kenya's health system have?",
+   "o": [
+    "Six",
+    "Three",
+    "Four",
+    "Eight"
+   ],
+   "e": "Level 1 is the community and level 6 is the national referral hospital."
+  },
+  {
+   "q": "Which level is a health centre in Kenya?",
+   "o": [
+    "Level 3",
+    "Level 2",
+    "Level 4",
+    "Level 6"
+   ],
+   "e": "Level 2 is a dispensary and level 4 is a sub-county hospital."
+  },
+  {
+   "q": "Under devolution, which level of government runs most health service delivery (levels 2 to 5)?",
+   "o": [
+    "County governments",
+    "National government only",
+    "Community groups only",
+    "Private sector only"
+   ],
+   "e": "The national government handles policy and national referral hospitals."
+  },
+  {
+   "q": "A community health unit serves about:",
+   "o": [
+    "5,000 people",
+    "500 people",
+    "50,000 people",
+    "100 people"
+   ],
+   "e": "A community health promoter looks after about 100 households."
+  },
+  {
+   "q": "Who supervises community health promoters and links them to the facility?",
+   "o": [
+    "Community health assistant",
+    "Hospital matron",
+    "County governor",
+    "Pharmacist"
+   ],
+   "e": "The CHA also collects their reports for the facility."
+  },
+  {
+   "q": "The best first step when starting health work in a new community is to:",
+   "o": [
+    "Meet the community leaders and build trust",
+    "Start building a health post",
+    "Send a questionnaire to every household",
+    "Report to the media"
+   ],
+   "e": "Community entry depends on trust and the community's own priorities."
+  },
+  {
+   "q": "Before referring an unstable patient, you should:",
+   "o": [
+    "Stabilise, write a referral note and arrange an escort",
+    "Send them immediately without a note",
+    "Wait for the family to decide",
+    "Discharge them"
+   ],
+   "e": "Also phone the receiving facility."
+  },
+  {
+   "q": "A back-referral means:",
+   "o": [
+    "Returning the patient to a lower level for continued care",
+    "Sending a patient to a higher level",
+    "Discharging against advice",
+    "Reporting an error"
+   ],
+   "e": "It keeps care close to home and supports follow-up."
+  },
+  {
+   "q": "The national system used to report routine facility health data is:",
+   "o": [
+    "DHIS2",
+    "KEMSA",
+    "SBAR",
+    "IDSR only"
+   ],
+   "e": "KEMSA supplies medicines."
+  },
+  {
+   "q": "Which agency supplies essential medicines to public health facilities in Kenya?",
+   "o": [
+    "KEMSA",
+    "NCK",
+    "KNH",
+    "KMPDC"
+   ],
+   "e": "The Kenya Medical Supplies Authority."
+  },
+  {
+   "q": "Which funding method is the least equitable?",
+   "o": [
+    "Out-of-pocket payment at the point of care",
+    "Tax funding",
+    "Social health insurance",
+    "Pooled funds"
+   ],
+   "e": "It pushes poor households into poverty when illness strikes."
+  },
+  {
+   "q": "The Ottawa Charter on health promotion was adopted in:",
+   "o": [
+    "1986",
+    "1948",
+    "1978",
+    "2018"
+   ],
+   "e": "It names five action areas, including build healthy public policy and strengthen community action."
+  },
+  {
+   "q": "Universal health coverage means that people can:",
+   "o": [
+    "Use the services they need without financial hardship",
+    "Get all services free from any facility they choose",
+    "Only receive primary care",
+    "Only use public hospitals"
+   ],
+   "e": "It covers quality, access and financial protection."
+  },
+  {
+   "q": "Which statement about primary health care is correct?",
+   "o": [
+    "It is an approach to the whole health system, including prevention and community action",
+    "It means only dispensary-level treatment",
+    "It excludes health education",
+    "It is only for children"
+   ],
+   "e": "It emphasises equity, participation and intersectoral work."
   }
  ],
  "pairs": [

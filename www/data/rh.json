@@ -4,77 +4,120 @@
  "source": "Kenya MOH family planning and gender-based violence guidance and WHO medical eligibility criteria, from memory of published material.",
  "notes": [
   {
-   "h": "Family planning methods",
+   "h": "Choosing and counselling for a family planning method",
+   "why": [
+    "Family planning lets people decide when and how many children to have. It saves lives because a gap of **at least 2 years after a birth** before the next pregnancy lowers the risk of premature birth, low birth weight and maternal death. It also protects women from pregnancies that are too early, too late, too many or too close together.",
+    "Methods differ in how well they work in real life. **Long-acting reversible methods** (implants and the IUCD) are the most effective because they do not depend on remembering anything. **User-dependent methods** (pills, condoms) fail more often in practice because of missed doses or inconsistent use. A good counsellor therefore starts with the person's wishes and health, not with a favourite method.",
+    "Use the **GATHER** steps: **G**reet, **A**sk about needs, **T**ell about methods, **H**elp the client choose, **E**xplain how to use it and its side effects, **R**eturn for follow-up. Check eligibility using the medical eligibility criteria and always discuss **dual protection** with condoms where STI or HIV risk exists. Counselling about side effects before the method starts is the best way to keep a client using it."
+   ],
    "body": [
-    "**Long-acting reversible methods (most effective):** implants and IUDs.",
-    "**Jadelle** (2 rods): 5 years. **Implanon NXT** (1 rod): 3 years. **Copper IUD (Cu-T380A):** up to 10 years.",
-    "**DMPA injection:** every 3 months (13 weeks). A grace period of up to 4 weeks late is allowed.",
-    "**Combined oral contraceptives (COC):** one pill daily. **Progestogen-only pills:** safe for breastfeeding women.",
-    "**Condoms:** male and female condoms give dual protection against pregnancy and STIs including HIV.",
-    "**Natural methods:** LAM, Standard Days Method, basal body temperature and cervical mucus.",
-    "**Permanent methods:** tubal ligation and vasectomy.",
-    "**LAM** needs all three: under 6 months postpartum, exclusive breastfeeding and amenorrhoea.",
-    "**Standard Days Method:** for cycles of 26 to 32 days, avoid unprotected sex on days 8 to 19."
-   ]
+    "**Implant:** Jadelle lasts 5 years, Implanon NXT 3 years (check the current product label). Fertility returns soon after removal.",
+    "**Copper IUCD (T380A):** up to 10 years. No hormones. May cause heavier, more painful periods at first.",
+    "**DMPA injectable:** every 3 months (13 weeks), with up to 4 weeks grace for a late dose. DMPA-SC can be self-injected. Fertility may take several months to return. Irregular bleeding and weight gain are common.",
+    "**Combined pill:** daily. **Progestogen-only pill:** daily at the same time (within 3 hours).",
+    "**Condoms:** the only method that also protects against STIs and HIV.",
+    "**Permanent methods:** tubal ligation, vasectomy. Vasectomy is effective only after about 3 months or 20 ejaculations.",
+    "**GATHER:** Greet, Ask, Tell, Help, Explain, Return."
+   ],
+   "case": "A 30-year-old woman with 3 children wants no more pregnancies for at least 5 years and says she often forgets pills. An implant or a copper IUCD fits her wishes best because neither depends on daily action.",
+   "trap": "After DMPA, fertility can take months to return. After an implant or IUCD, it returns almost at once. Do not promise a quick pregnancy after DMPA."
   },
   {
-   "h": "Eligibility and contraindications",
+   "h": "Combined pills, missed pills and emergency contraception",
+   "why": [
+    "The combined oral contraceptive contains **oestrogen and progestogen**. Oestrogen raises blood pressure and makes the blood clot more easily, so it is avoided in some women: **breastfeeding under 6 months, smokers aged 35 or over, hypertension, past DVT, stroke or heart disease, migraine with aura, breast cancer and active liver disease**. These women can usually use progestogen-only methods or a copper IUCD instead.",
+    "**Missed pills.** If one pill is late or missed, take it as soon as you remember, even if that means two in one day, and continue as usual. If two or more are missed, take the most recent missed pill, continue the pack and use condoms or avoid sex for the next 7 days. If sex occurred in the days before and the pill-free gap is near, consider emergency contraception.",
+    "**Emergency contraception (EC)** is for unprotected sex or a contraceptive failure. **Levonorgestrel 1.5 mg as a single dose** works best within **72 hours** and has some effect up to **120 hours**. A **copper IUCD inserted within 5 days** is the most effective EC. EC works mainly by delaying ovulation. It **does not end an existing pregnancy**."
+   ],
    "body": [
-    "**Avoid combined oral contraceptives in:** breastfeeding in the first 6 months, migraine with aura, smokers aged 35 or over, hypertension, past DVT or stroke, active liver disease, breast cancer.",
-    "**Avoid IUDs in:** pregnancy, pelvic inflammatory disease, unexplained vaginal bleeding, cervical or endometrial cancer.",
-    "**DMPA:** common side effects are menstrual changes and delayed return to fertility.",
-    "Exclude pregnancy before starting any method. Use the national checklist.",
-    "Women living with HIV can use most methods. Counsel on condoms for dual protection."
-   ]
+    "**Avoid combined pills:** breastfeeding under 6 months, smokers 35 or over, hypertension, history of DVT or stroke, migraine with aura, breast cancer, liver disease.",
+    "**Missed 1 pill:** take now, carry on. **Missed 2 or more:** take latest, backup method for 7 days.",
+    "**EC pill:** levonorgestrel 1.5 mg, best within 72 hours, still some effect to 120 hours.",
+    "**Copper IUCD as EC:** within 5 days, the most effective.",
+    "**EC does not cause abortion** and does not harm an existing pregnancy."
+   ],
+   "trap": "Emergency contraception is not an abortion pill. It acts before fertilisation by delaying ovulation."
   },
   {
-   "h": "Emergency contraception",
+   "h": "The cycle, fertile days and natural methods",
+   "why": [
+    "In a typical 28-day cycle, **ovulation happens about 14 days before the next period**, not always on day 14, because cycle length varies. The egg survives only **12 to 24 hours**, but sperm can survive **up to 5 days** in cervical mucus. So the **fertile window is about 6 days**: the 5 days before ovulation and the day of ovulation.",
+    "**Fertility awareness methods** try to avoid sex or use condoms on those days. The **Standard Days Method** works for women with cycles of **26 to 32 days**: avoid unprotected sex on **days 8 to 19**, often using colour-coded beads. The **cervical mucus (Billings) method** watches for clear, slippery, stretchy mucus. The **basal body temperature** method notices the small rise of about 0.2 to 0.5 C after ovulation, which only tells you ovulation has already happened. These methods need a motivated couple, regular cycles and good teaching, and they have higher failure rates than modern methods."
+   ],
    "body": [
-    "**Levonorgestrel 1.5 mg** as a single dose, taken as soon as possible and ideally within 72 hours of unprotected sex. It may work up to 120 hours but becomes less effective.",
-    "**Copper IUD:** can be inserted within 5 days. It is the most effective emergency method.",
-    "Emergency contraception does not terminate an established pregnancy.",
-    "Counsel on ongoing contraception and STI protection."
-   ]
+    "**Ovulation:** about 14 days before the next period.",
+    "**Egg lives** 12 to 24 hours. **Sperm live** up to 5 days. **Fertile window:** about 6 days.",
+    "**Standard Days Method:** cycles 26 to 32 days, avoid days 8 to 19.",
+    "**Basal temperature:** rises about 0.2 to 0.5 C after ovulation.",
+    "**Mucus:** clear, slippery and stretchy at the fertile time."
+   ],
+   "trap": "A woman with irregular cycles is a poor candidate for the Standard Days Method."
   },
   {
-   "h": "Counselling and client rights",
+   "h": "Infertility, PID and common gynaecological problems",
+   "why": [
+    "**Infertility** means failure to conceive after **12 months of regular unprotected intercourse**. Causes are about equally divided: male factors (low sperm count, blocked ducts), female factors (ovulation problems, **blocked tubes**) and combined or unexplained. Blocked tubes often follow untreated **pelvic inflammatory disease (PID)**, which usually results from gonorrhoea or chlamydia climbing from the cervix into the uterus and tubes. Scarred tubes also raise the risk of **ectopic pregnancy**.",
+    "PID causes **lower abdominal pain, fever, abnormal discharge, painful intercourse and pain when the cervix is moved (cervical motion tenderness)**. Treat early with a combination covering gonorrhoea, chlamydia and anaerobes (for example ceftriaxone, doxycycline and metronidazole), treat the partner, advise abstinence or condoms during treatment and counsel about complications. Delay causes infertility and chronic pelvic pain.",
+    "Common menstrual problems: **dysmenorrhoea** (painful periods, treated with NSAIDs), **amenorrhoea** (no periods, first rule out pregnancy), **menorrhagia** (heavy bleeding, check for anaemia, fibroids or hormonal causes) and **abnormal uterine bleeding** between periods or after sex (needs examination and referral to exclude cervical cancer)."
+   ],
    "body": [
-    "**GATHER:** Greet, Ask about needs, Tell about methods, Help the client choose, Explain how to use, Return visit.",
-    "Respect privacy and confidentiality, and informed and voluntary choice.",
-    "Give information on side effects, danger signs and when to return.",
-    "Adolescents can access services in youth-friendly settings.",
-    "Never impose a method and never require spouse consent as a condition."
-   ]
+    "**Infertility:** no conception after 12 months of regular unprotected sex.",
+    "**Common tubal cause:** PID after gonorrhoea or chlamydia.",
+    "**PID signs:** lower abdominal pain, fever, discharge, cervical motion tenderness.",
+    "**PID treatment:** a combination covering gonorrhoea, chlamydia and anaerobes, plus partner treatment.",
+    "**Amenorrhoea:** first exclude pregnancy.",
+    "**Bleeding after sex or between periods:** think cervical cancer and refer."
+   ],
+   "trap": "Always treat the partner in suspected PID. Otherwise the woman is re-infected."
   },
   {
-   "h": "Gender-based violence and post-rape care",
+   "h": "Cervical cancer, HPV and breast health",
+   "why": [
+    "Almost all cervical cancer is caused by persistent infection with high-risk **human papillomavirus (HPV)**, especially types **16 and 18**. The change from infection to cancer takes **10 to 20 years**, and that long gap is exactly why screening works: abnormal cells can be found and treated before they become cancer.",
+    "**VIA (visual inspection with acetic acid)** is a simple screening test: acetic acid is applied to the cervix and abnormal areas turn **white (acetowhite)**. Small lesions are treated at once with **cryotherapy**, larger lesions with **LEEP**, and suspected cancer is referred. **HPV DNA testing** and Pap smears are other options. Screening starts at about **25 years** and continues until about 49 for most women, and women living with HIV start at diagnosis and are screened more often (confirm the current interval in your notes).",
+    "**Prevention** has two parts: the **HPV vaccine** for girls around 10 years of age (check the number of doses in the current Kenya schedule) and screening for adult women. For **breast health**, teach **breast awareness** (know what is normal and report changes) and offer a clinical breast examination. Any breast lump, nipple discharge, skin dimpling or nipple retraction needs referral."
+   ],
    "body": [
-    "Provide a safe, private and non-judgemental service. Get the survivor's consent for every step.",
-    "**PEP for HIV:** start within 72 hours.",
-    "**Emergency contraception:** as soon as possible, within 120 hours.",
-    "**Also give:** presumptive treatment for STIs, hepatitis B vaccine, tetanus protection, wound care and counselling.",
-    "Complete the national post-rape care form and the police P3 form. Preserve evidence and document findings accurately.",
-    "**FGM** is prohibited in Kenya under the Prohibition of Female Genital Mutilation Act, 2011."
-   ]
+    "**Cause:** persistent high-risk HPV, mainly types 16 and 18.",
+    "**VIA positive:** acetowhite lesion. **Treat small lesions:** cryotherapy. **Larger:** LEEP. **Suspected cancer:** refer.",
+    "**Screening:** from about 25 years. Women living with HIV start at diagnosis and are screened more often.",
+    "**HPV vaccine:** girls at about 10 years, before sexual debut.",
+    "**Breast:** awareness, clinical breast exam, refer any lump."
+   ],
+   "trap": "A positive VIA result means treat or refer. It does not mean the woman has cancer."
   },
   {
-   "h": "Cervical and breast cancer",
+   "h": "Abortion, ectopic pregnancy and post-abortion care",
+   "why": [
+    "Bleeding in early pregnancy needs careful classification because the treatment differs. **Threatened abortion**: bleeding with a closed cervix and a continuing pregnancy (rest, reassure, review). **Inevitable abortion**: bleeding with an open cervix and the pregnancy will be lost. **Incomplete abortion**: some tissue has been passed, some remains, the cervix is open and bleeding continues. **Complete abortion**: all tissue passed, the uterus is small and bleeding has settled. **Missed abortion**: the fetus has died but remains in the uterus. **Septic abortion**: infected, with fever, pain and foul discharge.",
+    "**Post-abortion care** includes: resuscitate if there is shock, give analgesia, remove retained tissue by **manual vacuum aspiration (MVA)** or misoprostol, treat infection with antibiotics, give **anti-D to Rh-negative women**, provide family planning counselling before leaving and refer for other needs.",
+    "**Ectopic pregnancy** is a pregnancy outside the uterus, most often in the tube. Suspect it in any woman of reproductive age with **a missed period, lower abdominal pain and vaginal bleeding**, and treat sudden severe pain with shock as a ruptured ectopic: set up IV access, resuscitate and arrange emergency surgery. Under the Kenyan Constitution (Article 26(4)), abortion is not permitted unless, in the opinion of a trained health professional, emergency treatment is needed or the life or health of the mother is in danger, or the law permits it."
+   ],
    "body": [
-    "**Cervical cancer screening:** VIA (visual inspection with acetic acid) is a low-resource option. HPV testing and cytology are other options. Women aged 25 to 49 are the main target. Women living with HIV need more frequent screening.",
-    "**Treatment of pre-cancer:** cryotherapy or LEEP depending on the lesion.",
-    "**HPV vaccine:** given to girls around age 10. Confirm the current age group and number of doses.",
-    "**Breast awareness:** teach monthly self-examination a few days after the period ends. Refer any lump, nipple discharge or skin change for assessment."
-   ]
+    "**Threatened:** bleeding, cervix closed. **Inevitable:** cervix open. **Incomplete:** some tissue retained. **Complete:** all passed. **Missed:** dead fetus retained. **Septic:** infected.",
+    "**Incomplete abortion:** MVA or misoprostol, antibiotics if infected.",
+    "**Rh-negative women:** give anti-D.",
+    "**Always offer** family planning counselling after abortion.",
+    "**Ectopic triad:** missed period, abdominal pain, vaginal bleeding. Ruptured ectopic is an emergency.",
+    "**Law:** Constitution of Kenya Article 26(4)."
+   ],
+   "trap": "Bleeding with a closed cervix and a viable pregnancy is a threatened abortion. Do not evacuate the uterus."
   },
   {
-   "h": "Adolescent sexual and reproductive health",
+   "h": "Gender-based violence, FGM and adolescent health",
+   "why": [
+    "Gender-based violence harms physical and mental health. A survivor needs **privacy, dignity, belief and choice**. Care follows a clear sequence: treat injuries and give emotional first aid, take a history without repeating questions, examine with consent, give preventive treatment and collect evidence carefully. In Kenya, the post-rape care package includes **HIV post-exposure prophylaxis within 72 hours**, **emergency contraception within 5 days (120 hours)**, antibiotics for presumed STIs, **hepatitis B vaccination, tetanus prophylaxis** where needed and follow-up counselling. Complete the **post-rape care (PRC) form** and the **P3 form** so that the findings can be used in court.",
+    "**Female genital mutilation** is illegal in Kenya under the **Prohibition of Female Genital Mutilation Act, 2011**. It causes bleeding, infection, difficult childbirth and lasting psychological harm. The nurse's role is to educate, support survivors and report as the law requires.",
+    "**Adolescents** are aged 10 to 19 years. They need **youth-friendly services** that are private, confidential, non-judgemental, affordable and available at convenient times. Teenage pregnancy carries higher risks of obstructed labour, pre-eclampsia, anaemia and unsafe abortion, so ANC should start early and continuing school should be encouraged."
+   ],
    "body": [
-    "Provide youth-friendly services with privacy, respect and confidentiality.",
-    "Comprehensive sexuality education, delaying sexual debut and condom use.",
-    "Prevent teenage pregnancy and unsafe abortion. Provide post-abortion care.",
-    "Screen for GBV, STIs and HIV and link to care.",
-    "Involve parents, teachers and community leaders where appropriate."
-   ]
+    "**PEP:** within 72 hours. **Emergency contraception:** within 5 days.",
+    "**Also give:** STI treatment, hepatitis B vaccine, tetanus where needed, counselling.",
+    "**Documents:** PRC form and P3 form.",
+    "**FGM:** illegal under the Prohibition of FGM Act, 2011.",
+    "**Adolescent:** 10 to 19 years. Youth-friendly services: private, confidential, non-judgemental."
+   ],
+   "trap": "A survivor of sexual violence should receive treatment even if she has not decided whether to report to the police."
   }
  ],
  "questions": [
@@ -259,6 +302,206 @@
     "Screening is not needed if she takes ART"
    ],
    "e": "HIV increases the risk of persistent HPV infection and cervical cancer, so screening starts early and is repeated more frequently."
+  },
+  {
+   "q": "The recommended minimum interval after a live birth before the next pregnancy is:",
+   "o": [
+    "At least 2 years",
+    "6 months",
+    "1 year",
+    "5 years"
+   ],
+   "e": "A gap of at least 2 years lowers the risks of preterm birth, low birth weight and maternal death."
+  },
+  {
+   "q": "Which family planning methods are the most effective in typical use?",
+   "o": [
+    "Implants and IUCD",
+    "Condoms",
+    "Fertility awareness",
+    "Withdrawal"
+   ],
+   "e": "They do not depend on daily user action."
+  },
+  {
+   "q": "What does the G in GATHER stand for?",
+   "o": [
+    "Greet",
+    "Give",
+    "Guide",
+    "Gather"
+   ],
+   "e": "Greet, Ask, Tell, Help, Explain, Return."
+  },
+  {
+   "q": "An injectable DMPA dose can be given up to how late and still be effective?",
+   "o": [
+    "Up to 4 weeks late",
+    "Up to 2 days late",
+    "Up to 3 months late",
+    "It must be exactly on time"
+   ],
+   "e": "The injection interval is 13 weeks, with a grace period of up to 4 weeks."
+  },
+  {
+   "q": "Which woman should NOT use a combined oral contraceptive?",
+   "o": [
+    "A 38-year-old smoker",
+    "A 25-year-old non-smoker with normal BP",
+    "A woman with regular cycles",
+    "A woman with mild acne"
+   ],
+   "e": "Smoking at age 35 or over raises the clotting risk. Other contraindications include hypertension, migraine with aura and breastfeeding under 6 months."
+  },
+  {
+   "q": "A woman misses 2 combined pills in a pack. The correct advice is:",
+   "o": [
+    "Take the latest missed pill, continue the pack and use condoms for 7 days",
+    "Stop the pack and start a new one",
+    "Double the next doses for a week",
+    "Do nothing"
+   ],
+   "e": "Consider emergency contraception if she had unprotected sex."
+  },
+  {
+   "q": "Levonorgestrel emergency contraception works best when taken within:",
+   "o": [
+    "72 hours",
+    "24 hours only",
+    "10 days",
+    "3 weeks"
+   ],
+   "e": "It still has some effect up to 120 hours, but the sooner the better."
+  },
+  {
+   "q": "The most effective emergency contraceptive is:",
+   "o": [
+    "A copper IUCD within 5 days",
+    "Levonorgestrel after 5 days",
+    "A condom after sex",
+    "Douching"
+   ],
+   "e": "The IUCD also gives ongoing contraception."
+  },
+  {
+   "q": "The egg survives about:",
+   "o": [
+    "12 to 24 hours",
+    "5 days",
+    "7 days",
+    "48 hours"
+   ],
+   "e": "Sperm can survive up to 5 days, which defines the fertile window."
+  },
+  {
+   "q": "The Standard Days Method is suitable for women with cycles of:",
+   "o": [
+    "26 to 32 days",
+    "20 to 24 days",
+    "35 to 45 days",
+    "Any length"
+   ],
+   "e": "They avoid unprotected sex on days 8 to 19."
+  },
+  {
+   "q": "Infertility is defined as failure to conceive after:",
+   "o": [
+    "12 months of regular unprotected sex",
+    "3 months",
+    "6 months",
+    "5 years"
+   ],
+   "e": "Both partners should be assessed."
+  },
+  {
+   "q": "The usual cause of tubal blockage is:",
+   "o": [
+    "Untreated PID",
+    "Anaemia",
+    "Breastfeeding",
+    "Hypertension"
+   ],
+   "e": "Gonorrhoea and chlamydia climb into the tubes and cause scarring."
+  },
+  {
+   "q": "Which sign is typical of PID?",
+   "o": [
+    "Pain on moving the cervix",
+    "Painless bleeding",
+    "Itchy rash",
+    "Enlarged breasts"
+   ],
+   "e": "Also lower abdominal pain, fever and discharge."
+  },
+  {
+   "q": "Cervical cancer is caused by persistent infection with:",
+   "o": [
+    "High-risk HPV types such as 16 and 18",
+    "Herpes simplex",
+    "Chlamydia",
+    "HIV directly"
+   ],
+   "e": "HIV makes persistence more likely, but HPV is the cause."
+  },
+  {
+   "q": "On VIA, an abnormal area turns:",
+   "o": [
+    "White (acetowhite)",
+    "Blue",
+    "Black",
+    "Red"
+   ],
+   "e": "Small lesions can be treated with cryotherapy at the same visit."
+  },
+  {
+   "q": "A woman at 8 weeks has bleeding, an open cervix and has passed some tissue. This is:",
+   "o": [
+    "Incomplete abortion",
+    "Threatened abortion",
+    "Complete abortion",
+    "Missed abortion"
+   ],
+   "e": "Retained tissue is removed with MVA or misoprostol."
+  },
+  {
+   "q": "Which woman needs anti-D after an abortion?",
+   "o": [
+    "An Rh-negative woman",
+    "Any woman with bleeding",
+    "An Rh-positive woman",
+    "Only women over 40"
+   ],
+   "e": "It prevents Rh sensitisation in future pregnancies."
+  },
+  {
+   "q": "The classic triad of ectopic pregnancy is:",
+   "o": [
+    "Missed period, abdominal pain and vaginal bleeding",
+    "Fever, rash and joint pain",
+    "Headache, vomiting and fits",
+    "Cough, weight loss and night sweats"
+   ],
+   "e": "A ruptured ectopic with shock is a surgical emergency."
+  },
+  {
+   "q": "After rape, HIV PEP should be started within:",
+   "o": [
+    "72 hours",
+    "7 days",
+    "14 days",
+    "1 month"
+   ],
+   "e": "Emergency contraception can be given up to 5 days."
+  },
+  {
+   "q": "Female genital mutilation is prohibited in Kenya by:",
+   "o": [
+    "The Prohibition of FGM Act, 2011",
+    "The Public Health Act",
+    "The Children Act 1900",
+    "The Marriage Act 1902"
+   ],
+   "e": "The Act protects girls and prescribes penalties."
   }
  ],
  "pairs": [

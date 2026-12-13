@@ -4,75 +4,100 @@
  "source": "Standard epidemiology and biostatistics texts and Kenya MOH IDSR guidance, from memory of published material.",
  "notes": [
   {
-   "h": "Core measures",
+   "h": "Counting disease: rates, ratios and proportions",
+   "why": [
+    "Epidemiology asks who gets disease, where, when and why, so the first skill is counting properly. A **rate** needs three things: a numerator (the cases), a denominator (the population at risk) and a time period. Without a denominator, a number of cases means little: 20 cases in a village of 200 is far more serious than 20 cases in a city of 2 million.",
+    "**Incidence** counts **new** cases in a time period among those at risk: incidence = new cases / population at risk x 1000 (or 100,000). **Prevalence** counts **all existing** cases (old and new) at a point in time: prevalence = all cases / total population. They are linked: **prevalence is roughly incidence multiplied by average duration**. A disease such as HIV treated with ART has a longer duration, so prevalence rises even if incidence falls.",
+    "The **attack rate** is the incidence during an outbreak: cases / population at risk x 100. The **case fatality rate (CFR)** shows how deadly a disease is: deaths from the disease / cases of the disease x 100."
+   ],
    "body": [
-    "**Incidence:** new cases in a defined time and population. Incidence = new cases / population at risk x 1000 (or other multiplier).",
-    "**Prevalence:** all existing cases (new and old) at a point or over a period. Prevalence is roughly incidence x average duration.",
-    "**Crude birth rate:** live births per 1000 population per year.",
-    "**Maternal mortality ratio:** maternal deaths per **100,000 live births**.",
-    "**Infant mortality rate:** deaths under 1 year per **1,000 live births**. **Neonatal:** deaths in the first 28 days per 1,000 live births. **Under-5 mortality:** per 1,000 live births.",
-    "**Perinatal mortality:** stillbirths plus deaths in the first 7 days per 1,000 total births.",
-    "**Case fatality rate:** deaths among cases / total cases x 100.",
-    "**Attack rate:** number ill / number exposed during an outbreak."
-   ]
+    "**Incidence:** new cases / population at risk x 1000 (or 100,000) in a period.",
+    "**Prevalence:** all cases / total population at a time.",
+    "**Prevalence = incidence x average duration.**",
+    "**Attack rate:** cases / population at risk x 100 (outbreaks).",
+    "**CFR:** deaths from the disease / cases of the disease x 100.",
+    "**A rate needs** numerator, denominator and time."
+   ],
+   "case": "A district of 50,000 people records 100 new TB cases in a year. Incidence = 100 / 50,000 x 100,000 = 200 per 100,000 per year.",
+   "trap": "Prevalence includes old cases. Incidence counts only new ones."
   },
   {
-   "h": "Disease transmission",
+   "h": "Vital statistics and health indicators",
+   "why": [
+    "Indicators let a country judge whether its health is improving. The key ones for mothers and children are: **Maternal mortality ratio (MMR)** = maternal deaths / 100,000 **live births**. **Infant mortality rate (IMR)** = deaths under 1 year / 1000 **live births**. **Neonatal mortality rate (NMR)** = deaths in the first 28 days / 1000 live births. **Under-five mortality rate (U5MR)** = deaths under 5 years / 1000 live births. **Perinatal mortality** counts stillbirths plus early neonatal deaths. The denominator is live births, not the population, because that is the group at risk.",
+    "For populations: **crude birth rate** and **crude death rate** use the whole mid-year population. The **total fertility rate (TFR)** is the average number of children a woman would have in her lifetime. **Life expectancy** is the average years a newborn is expected to live. **DALY** adds years lost to early death and years lived with disability, so it measures total disease burden. For current Kenyan values, use the latest Kenya Demographic and Health Survey (KDHS) rather than numbers from memory."
+   ],
    "body": [
-    "**Epidemiological triad:** agent, host and environment.",
-    "**Chain of infection:** agent, reservoir, portal of exit, mode of transmission, portal of entry, susceptible host.",
-    "**Modes:** direct (contact, droplets, mother to child) and indirect (vehicle such as water or food, vectors such as mosquitoes, airborne).",
-    "**Incubation period:** time from exposure to the first symptoms.",
-    "**Isolation** separates sick people. **Quarantine** restricts the movement of healthy people who were exposed.",
-    "**Carriers** spread infection without symptoms.",
-    "**Herd immunity:** when enough people are immune that transmission is interrupted."
-   ]
+    "**MMR:** per 100,000 live births. **IMR, NMR, U5MR:** per 1000 live births.",
+    "**NMR:** deaths in the first 28 days. **IMR:** deaths before the first birthday.",
+    "**TFR:** average number of births per woman over her lifetime.",
+    "**DALY:** years of life lost plus years lived with disability.",
+    "**KDHS:** the main national source for these indicators."
+   ],
+   "case": "A county records 12 maternal deaths and 3,000 live births in a year. MMR = 12 / 3,000 x 100,000 = 400 per 100,000 live births.",
+   "trap": "MMR uses live births as the denominator, not the number of pregnant women."
   },
   {
-   "h": "Levels of prevention",
+   "h": "Study designs and how to read them",
+   "why": [
+    "Choose the design that fits the question. A **descriptive study** (or case series) describes disease by time, place and person. A **cross-sectional study** is a snapshot that measures exposure and disease at the same time, so it gives **prevalence** but cannot show which came first. A **case-control study** starts with people who have the disease (cases) and compares them with those who do not (controls), looking backward for exposure. It suits rare diseases and gives the **odds ratio (OR)**. A **cohort study** follows exposed and unexposed people forward to see who gets disease. It suits common outcomes, shows the order of events and gives the **relative risk (RR)**. A **randomised controlled trial (RCT)** assigns participants by chance to treatment or control. It is the strongest design for testing an intervention.",
+    "Be alert to **bias** (systematic error, for example recall bias in case-control studies), **confounding** (a third factor linked to both exposure and disease, for example age) and **chance**. Randomisation and large samples reduce these."
+   ],
    "body": [
-    "**Primary:** prevent disease before it occurs. Examples: immunization, health education, safe water.",
-    "**Secondary:** early detection and prompt treatment. Examples: screening for cervical cancer, hypertension screening.",
-    "**Tertiary:** limit disability and rehabilitate. Examples: physiotherapy after stroke, foot care in diabetes."
-   ]
+    "**Cross-sectional:** snapshot, gives prevalence.",
+    "**Case-control:** start with disease, look back at exposure, gives odds ratio. Good for rare disease.",
+    "**Cohort:** start with exposure, follow forward, gives relative risk.",
+    "**RCT:** random allocation, strongest test of an intervention.",
+    "**RR of 1:** no association. **Above 1:** higher risk. **Below 1:** protective."
+   ],
+   "trap": "A case-control study cannot give incidence or relative risk directly. It gives the odds ratio."
   },
   {
-   "h": "Study designs",
+   "h": "Screening tests: sensitivity, specificity and predictive value",
+   "why": [
+    "A screening test sorts people into positive and negative, but no test is perfect. **Sensitivity** is the ability to correctly identify people **with** the disease: true positives / all diseased. A highly sensitive test rarely misses disease, so a **negative result rules disease out** (remember **SnNout**). **Specificity** is the ability to correctly identify people **without** the disease: true negatives / all healthy. A highly specific test rarely gives a false alarm, so a **positive result rules disease in** (**SpPin**).",
+    "**Positive predictive value (PPV)** is the chance that a person with a positive test truly has the disease. It depends strongly on how common the disease is: the rarer the disease, the lower the PPV. Good screening programmes target a **serious, common, detectable condition that has an acceptable treatment** and a test that is safe, acceptable and affordable."
+   ],
    "body": [
-    "**Descriptive:** describe by person, place and time. Includes case reports and cross-sectional surveys.",
-    "**Cross-sectional:** snapshot at one point in time. Measures prevalence.",
-    "**Case-control:** compares people with disease (cases) and without (controls). Measures the **odds ratio**.",
-    "**Cohort:** follows exposed and unexposed groups over time. Measures **relative risk** and incidence.",
-    "**Randomised controlled trial:** participants randomly assigned to intervention or control. Strongest evidence for treatments."
-   ]
+    "**Sensitivity:** true positives / all with disease. A negative result in a sensitive test rules disease out (SnNout).",
+    "**Specificity:** true negatives / all without disease. A positive result in a specific test rules disease in (SpPin).",
+    "**PPV falls** when disease is rare.",
+    "**Screening criteria:** serious condition, detectable early, effective treatment, acceptable and affordable test."
+   ],
+   "trap": "Sensitivity is about people WITH disease. Specificity is about people WITHOUT it."
   },
   {
-   "h": "Screening and diagnostic tests",
+   "h": "Surveillance and outbreak investigation",
+   "why": [
+    "**Surveillance** is the continuous collection, analysis and use of health data to act. Kenya uses **Integrated Disease Surveillance and Response (IDSR)**. Reports travel upward from the **community and facility to the sub-county, county and national level**, and information returns downward as feedback. Epidemic-prone diseases (cholera, measles, meningitis, acute flaccid paralysis, viral haemorrhagic fevers) need **immediate notification** on suspicion, while others are reported weekly or monthly through the national system (DHIS2).",
+    "Disease patterns have names: **sporadic** (occasional cases), **endemic** (constant presence in an area), **epidemic or outbreak** (cases above the expected level) and **pandemic** (spread across countries and continents).",
+    "When an outbreak is suspected, follow the usual steps: **verify the diagnosis, confirm the outbreak, define a case, find cases, describe by time, place and person, generate and test a hypothesis, start control measures, and report and follow up**. Control measures should not wait for the investigation to finish. Plot an **epidemic curve** (cases by date of onset) because its shape suggests whether the source is common (one point-source exposure) or spreading from person to person."
+   ],
    "body": [
-    "**Sensitivity:** proportion of people WITH disease who test positive. A sensitive test has few false negatives.",
-    "**Specificity:** proportion of people WITHOUT disease who test negative. A specific test has few false positives.",
-    "**Positive predictive value:** proportion of positive tests that are true positives. It rises with disease prevalence.",
-    "A good screening test is acceptable, safe, cheap, sensitive and specific, for a disease that is important and treatable early."
-   ]
+    "**IDSR:** reports go up from community and facility to sub-county, county and national, with feedback going back down.",
+    "**Immediate notification** for epidemic-prone diseases. Others weekly or monthly via DHIS2.",
+    "**Endemic:** constant. **Epidemic:** above expected. **Pandemic:** many countries. **Sporadic:** occasional.",
+    "**Outbreak steps:** verify, confirm, define cases, find cases, describe by time place person, hypothesise and test, control, report.",
+    "**Epidemic curve:** cases by date of onset."
+   ],
+   "trap": "Start control measures early in an outbreak. Do not wait for the final investigation report."
   },
   {
-   "h": "Outbreak investigation and surveillance",
+   "h": "Prevention levels, herd immunity and population",
+   "why": [
+    "Prevention happens at four levels. **Primordial** prevention stops risk factors from appearing at all (for example healthy public policy and safe housing). **Primary** prevention prevents disease in healthy people (immunisation, health education, safe water). **Secondary** prevention finds disease early and treats it (screening, early diagnosis). **Tertiary** prevention limits disability and helps rehabilitation in people who already have disease (physiotherapy after stroke, foot care in diabetes).",
+    "**Herd immunity** protects the unvaccinated when enough people are immune that the germ cannot find new hosts. The threshold depends on how infectious the disease is, measured by the basic reproduction number **R0**: for measles (R0 around 12 to 18) about 95% coverage is needed, so even small drops in coverage cause outbreaks.",
+    "A country's population structure matters for planning. Kenya has a **young population with a wide base on the population pyramid**, so child health, schools and maternal services are priorities. The **dependency ratio** compares dependants (under 15 and over 64) with the working-age group."
+   ],
    "body": [
-    "**Steps:** verify the diagnosis, confirm that an outbreak exists, define a case, find and count cases, describe by time, place and person, develop hypotheses, test them, implement control measures, communicate and write a report.",
-    "**IDSR (Integrated Disease Surveillance and Response):** the national system for detecting and responding to priority diseases.",
-    "**Immediately notifiable:** acute flaccid paralysis (polio), measles, cholera, viral haemorrhagic fevers, anthrax, plague and others on the list. Report immediately by the fastest means.",
-    "**Reporting:** facilities send data through the national health information system (KHIS, DHIS2). Report zero cases when there are none.",
-    "Use an epidemic curve to show cases over time. It helps to identify the type of outbreak."
-   ]
-  },
-  {
-   "h": "Biostatistics basics",
-   "body": [
-    "**Mean** is the average. It is affected by extreme values. **Median** is the middle value and is better for skewed data. **Mode** is the most frequent value.",
-    "**Range** and **standard deviation** describe spread.",
-    "**Sampling:** simple random, systematic, stratified (groups first), cluster (groups chosen at random) and convenience.",
-    "**Presenting data:** bar chart for categories, histogram for continuous data, line graph for trends over time, pie chart for proportions."
-   ]
+    "**Primordial:** stop risk factors arising. **Primary:** prevent disease (vaccines). **Secondary:** screen and treat early. **Tertiary:** rehabilitate.",
+    "**Herd immunity:** indirect protection when enough people are immune.",
+    "**R0:** average number of people one case infects in a susceptible population. Measles needs about 95% coverage.",
+    "**Wide-based pyramid:** young population, high birth rate.",
+    "**Dependency ratio:** dependants per working-age person."
+   ],
+   "case": "A nurse runs a clinic for diabetic foot care to prevent amputations. This is tertiary prevention.",
+   "trap": "Screening is secondary prevention, not primary."
   }
  ],
  "questions": [
@@ -267,6 +292,186 @@
     "20"
    ],
    "e": "120 / 60,000 x 100,000 = 200."
+  },
+  {
+   "q": "Incidence measures:",
+   "o": [
+    "New cases in a population at risk over a period",
+    "All existing cases at one time",
+    "Deaths from a disease",
+    "The proportion vaccinated"
+   ],
+   "e": "Prevalence counts all existing cases at a point in time."
+  },
+  {
+   "q": "A village of 500 people has 25 cases of measles in an outbreak. The attack rate is:",
+   "o": [
+    "5%",
+    "2%",
+    "25%",
+    "0.5%"
+   ],
+   "e": "25 / 500 x 100 = 5%."
+  },
+  {
+   "q": "The case fatality rate is:",
+   "o": [
+    "Deaths from the disease divided by the number of cases of that disease",
+    "Deaths divided by the total population",
+    "Cases divided by population",
+    "Deaths divided by live births"
+   ],
+   "e": "It shows how lethal a disease is among those who get it."
+  },
+  {
+   "q": "The denominator for the maternal mortality ratio is:",
+   "o": [
+    "100,000 live births",
+    "The number of pregnant women",
+    "The total population",
+    "1000 women of reproductive age"
+   ],
+   "e": "MMR = maternal deaths / 100,000 live births."
+  },
+  {
+   "q": "A county has 24 infant deaths and 800 live births. The infant mortality rate per 1000 live births is:",
+   "o": [
+    "30",
+    "24",
+    "80",
+    "3"
+   ],
+   "e": "24 / 800 x 1000 = 30."
+  },
+  {
+   "q": "The neonatal period covers the first:",
+   "o": [
+    "28 days of life",
+    "7 days of life",
+    "12 months of life",
+    "6 weeks of life"
+   ],
+   "e": "Infant covers the first year, and under-five covers the first five years."
+  },
+  {
+   "q": "Which study design is best for investigating a RARE disease?",
+   "o": [
+    "Case-control",
+    "Cohort",
+    "Cross-sectional",
+    "Randomised controlled trial"
+   ],
+   "e": "It starts with the cases, so you do not need a very large sample."
+  },
+  {
+   "q": "A cohort study gives:",
+   "o": [
+    "Relative risk",
+    "Odds ratio only",
+    "Prevalence only",
+    "Sensitivity"
+   ],
+   "e": "Participants are followed forward in time."
+  },
+  {
+   "q": "A cross-sectional survey measures:",
+   "o": [
+    "Prevalence at one point in time",
+    "Incidence over years",
+    "Relative risk",
+    "Efficacy of a drug"
+   ],
+   "e": "It cannot show which came first, exposure or disease."
+  },
+  {
+   "q": "The strongest design for testing whether a new treatment works is:",
+   "o": [
+    "Randomised controlled trial",
+    "Case series",
+    "Cross-sectional survey",
+    "Ecological study"
+   ],
+   "e": "Random allocation balances known and unknown confounders."
+  },
+  {
+   "q": "A test with high sensitivity is best for:",
+   "o": [
+    "Ruling OUT disease when negative",
+    "Confirming disease when positive",
+    "Measuring prevalence",
+    "Reducing cost"
+   ],
+   "e": "SnNout: Sensitive test, Negative result rules out."
+  },
+  {
+   "q": "Specificity is the ability of a test to correctly identify:",
+   "o": [
+    "People without the disease",
+    "People with the disease",
+    "Cases of the next outbreak",
+    "Contacts of cases"
+   ],
+   "e": "SpPin: Specific test, Positive result rules in."
+  },
+  {
+   "q": "Which causes a drop in the positive predictive value of a test?",
+   "o": [
+    "Lower prevalence of the disease",
+    "Higher prevalence of the disease",
+    "A larger sample size",
+    "A longer incubation period"
+   ],
+   "e": "In a population where few people have the disease, many positives are false."
+  },
+  {
+   "q": "A disease that is constantly present at a usual level in an area is:",
+   "o": [
+    "Endemic",
+    "Epidemic",
+    "Pandemic",
+    "Sporadic"
+   ],
+   "e": "An epidemic is above the expected level."
+  },
+  {
+   "q": "An epidemic curve plots:",
+   "o": [
+    "Number of cases by date of onset",
+    "Deaths by age",
+    "Rainfall and cases",
+    "Costs of treatment"
+   ],
+   "e": "Its shape suggests a point-source or person-to-person spread."
+  },
+  {
+   "q": "Cholera, measles and meningitis must be reported:",
+   "o": [
+    "Immediately on suspicion",
+    "At the end of the year",
+    "Only after laboratory confirmation",
+    "Only if more than 100 cases"
+   ],
+   "e": "Under IDSR, epidemic-prone diseases need immediate notification."
+  },
+  {
+   "q": "Screening for cervical cancer with VIA is which level of prevention?",
+   "o": [
+    "Secondary",
+    "Primary",
+    "Tertiary",
+    "Primordial"
+   ],
+   "e": "Secondary prevention detects disease early, before symptoms."
+  },
+  {
+   "q": "Herd immunity for a highly infectious disease like measles requires about:",
+   "o": [
+    "95% coverage",
+    "50% coverage",
+    "10% coverage",
+    "30% coverage"
+   ],
+   "e": "The more infectious the disease (higher R0), the higher the coverage needed."
   }
  ],
  "pairs": [

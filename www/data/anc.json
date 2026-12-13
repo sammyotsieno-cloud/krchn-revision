@@ -346,6 +346,146 @@
     "Chronic hypertension: start a diuretic and send her home"
    ],
    "e": "Headache and visual disturbance with high BP and proteinuria are warning signs of imminent eclampsia. Magnesium sulphate prevents fits."
+  },
+  {
+   "q": "Using Naegele's rule, the expected date of delivery is calculated as:",
+   "o": [
+    "First day of the LMP + 7 days - 3 months",
+    "First day of the LMP + 280 days only",
+    "First day of the LMP + 14 days",
+    "Last day of the LMP - 7 days"
+   ],
+   "e": "Add 1 year if needed. It assumes a regular 28-day cycle."
+  },
+  {
+   "q": "Between 20 and 36 weeks, the fundal height in centimetres is roughly equal to:",
+   "o": [
+    "Gestation in weeks",
+    "Twice the gestation in weeks",
+    "Half the gestation in weeks",
+    "The mother's weight in kg"
+   ],
+   "e": "A difference of more than 2 cm needs investigation."
+  },
+  {
+   "q": "A normal fetal heart rate is:",
+   "o": [
+    "110 to 160 beats per minute",
+    "60 to 90",
+    "180 to 220",
+    "40 to 60"
+   ],
+   "e": "Listen for a full minute, ideally through a contraction."
+  },
+  {
+   "q": "How many antenatal contacts does the WHO model recommend?",
+   "o": [
+    "At least 8",
+    "2",
+    "4 only",
+    "12"
+   ],
+   "e": "Older Kenyan guidance used 4 focused visits. Check your class notes for the current policy."
+  },
+  {
+   "q": "The first stage of labour ends when:",
+   "o": [
+    "The cervix is fully dilated at 10 cm",
+    "The baby is born",
+    "The placenta is delivered",
+    "Membranes rupture"
+   ],
+   "e": "The second stage ends with the birth of the baby and the third with the delivery of the placenta."
+  },
+  {
+   "q": "The third stage of labour is managed actively with:",
+   "o": [
+    "Oxytocin 10 IU IM, controlled cord traction and uterine massage",
+    "Waiting for natural separation",
+    "Ergometrine to every woman",
+    "Fundal pressure"
+   ],
+   "e": "Give oxytocin within one minute of the baby's birth."
+  },
+  {
+   "q": "The partograph is used to:",
+   "o": [
+    "Monitor labour progress and detect problems early",
+    "Calculate the due date",
+    "Record the baby's weight",
+    "Plan immunisation"
+   ],
+   "e": "It records cervical dilatation, descent, contractions and fetal and maternal condition."
+  },
+  {
+   "q": "The antihypertensive-safe drug in pregnancy among these is:",
+   "o": [
+    "Methyldopa",
+    "Enalapril",
+    "Losartan",
+    "Atenolol only at high dose"
+   ],
+   "e": "ACE inhibitors and ARBs are avoided in pregnancy."
+  },
+  {
+   "q": "Magnesium sulphate in pre-eclampsia is given to:",
+   "o": [
+    "Prevent and treat convulsions",
+    "Lower blood sugar",
+    "Stop labour",
+    "Treat anaemia"
+   ],
+   "e": "Monitor respiratory rate, urine output and knee reflexes for toxicity. Calcium gluconate is the antidote."
+  },
+  {
+   "q": "The antidote for magnesium sulphate toxicity is:",
+   "o": [
+    "Calcium gluconate",
+    "Naloxone",
+    "Vitamin K",
+    "Atropine"
+   ],
+   "e": "Signs of toxicity include absent knee reflexes and slow breathing."
+  },
+  {
+   "q": "Which sign is a danger sign in pregnancy requiring urgent attention?",
+   "o": [
+    "Reduced or absent fetal movements",
+    "Mild heartburn",
+    "Backache at 30 weeks",
+    "Ankle swelling at the end of the day only"
+   ],
+   "e": "Others: vaginal bleeding, severe headache, blurred vision, fits, fever, leaking fluid."
+  },
+  {
+   "q": "Painless bright red bleeding in late pregnancy suggests:",
+   "o": [
+    "Placenta praevia",
+    "Abruptio placentae",
+    "Cervical cancer",
+    "Normal show"
+   ],
+   "e": "Do not do a vaginal examination until placenta praevia is excluded."
+  },
+  {
+   "q": "Which statement about HIV in pregnancy is correct?",
+   "o": [
+    "Start ART immediately in every woman who tests positive",
+    "Wait until after delivery to start ART",
+    "ART is given only if CD4 is low",
+    "ART is stopped after delivery"
+   ],
+   "e": "This is the core of PMTCT."
+  },
+  {
+   "q": "At the first ANC visit, which test is NOT routinely offered?",
+   "o": [
+    "Chest X-ray",
+    "HIV test",
+    "Syphilis test",
+    "Haemoglobin"
+   ],
+   "e": "Others include blood group and Rh, urinalysis and malaria testing where indicated."
   }
  ],
  "pairs": [
