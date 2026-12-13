@@ -478,6 +478,139 @@
     "Advise her to stop breastfeeding"
    ],
    "e": "This is baby blues. It settles in about 2 weeks. If it persists, think postnatal depression."
+  },
+  {
+   "c": "A woman 2 hours after a normal delivery has heavy bleeding. Her uterus is soft and above the umbilicus, and her bladder is full.",
+   "q": "What is the best first action?",
+   "o": [
+    "Empty the bladder, massage the uterus until firm and give oxytocin",
+    "Give antibiotics",
+    "Wait and observe",
+    "Apply a tight abdominal binder only"
+   ],
+   "e": "A full bladder prevents the uterus from contracting. Atony is the commonest cause of PPH."
+  },
+  {
+   "c": "A breastfeeding mother living with HIV has been on ART with good adherence and asks whether she can breastfeed.",
+   "q": "What is the correct advice?",
+   "o": [
+    "Yes, exclusive breastfeeding for 6 months while she continues ART and adherence support",
+    "No, she must give formula",
+    "Only for the first 2 weeks",
+    "Mixed feeding is the safest option"
+   ],
+   "e": "Mixed feeding is the riskiest pattern. ART makes breastfeeding safe."
+  },
+  {
+   "c": "A newborn is 8 hours old, weighs 1.8 kg, is breathing normally, is feeding poorly and has a temperature of 36.0 C.",
+   "q": "What is the best care?",
+   "o": [
+    "Start kangaroo mother care, help with breastfeeding and monitor temperature and feeding",
+    "Give formula only",
+    "Place the baby on a cold surface to stimulate breathing",
+    "Discharge home"
+   ],
+   "e": "The baby is small and mildly hypothermic. Skin-to-skin contact warms and supports feeding."
+  },
+  {
+   "q": "Breastfeeding should be started within:",
+   "o": [
+    "The first hour after birth",
+    "6 hours",
+    "24 hours",
+    "3 days"
+   ],
+   "e": "Early suckling helps milk production, bonding and uterine contraction. Colostrum is the baby's first immunisation."
+  },
+  {
+   "q": "Vitamin K is given to newborns to prevent:",
+   "o": [
+    "Haemorrhagic disease of the newborn",
+    "Jaundice",
+    "Rickets",
+    "Anaemia"
+   ],
+   "e": "The dose is 1 mg IM at birth."
+  },
+  {
+   "q": "Physiological jaundice in a term newborn typically appears:",
+   "o": [
+    "After 24 hours, around day 2 to 3, and fades within about 2 weeks",
+    "Within the first 24 hours",
+    "Only after 2 months",
+    "Only in premature babies"
+   ],
+   "e": "Jaundice in the first 24 hours is pathological until proven otherwise."
+  },
+  {
+   "q": "A baby is classified as low birth weight if the weight is below:",
+   "o": [
+    "2500 g",
+    "3000 g",
+    "4000 g",
+    "1000 g"
+   ],
+   "e": "Under 2000 g, kangaroo mother care is recommended."
+  },
+  {
+   "q": "The correct way to care for the umbilical cord is to:",
+   "o": [
+    "Keep it clean and dry and apply nothing harmful",
+    "Apply cow dung or ash",
+    "Cover it tightly with a bandage",
+    "Cut it shorter each day"
+   ],
+   "e": "Seek care for redness, pus or a foul smell."
+  },
+  {
+   "q": "Which sign suggests a postpartum deep vein thrombosis?",
+   "o": [
+    "Unilateral calf pain and swelling",
+    "Bilateral ankle swelling at night",
+    "Backache",
+    "Afterpains"
+   ],
+   "e": "Pulmonary embolism may follow, so refer urgently."
+  },
+  {
+   "q": "Which advice for perineal care is correct?",
+   "o": [
+    "Wash from front to back and keep the area dry",
+    "Wash from back to front",
+    "Apply herbal powder to the wound",
+    "Avoid washing for a week"
+   ],
+   "e": "This reduces the risk of infection."
+  },
+  {
+   "q": "Which sign in a newborn is a reason to seek urgent care?",
+   "o": [
+    "Not feeding well",
+    "Sneezing",
+    "Hiccups",
+    "Passing stool three times a day"
+   ],
+   "e": "Poor feeding is often the first sign of neonatal sepsis."
+  },
+  {
+   "q": "Which statement about postnatal pre-eclampsia is correct?",
+   "o": [
+    "It can occur up to about 6 weeks after birth",
+    "It only occurs before birth",
+    "It ends when the baby is born",
+    "It is harmless"
+   ],
+   "e": "Ask about headache and visual changes and check BP at postnatal visits."
+  },
+  {
+   "q": "Exclusive breastfeeding means the baby receives:",
+   "o": [
+    "Only breast milk, with no water, porridge or formula, for 6 months",
+    "Breast milk plus water",
+    "Breast milk and formula",
+    "Breast milk plus porridge from 3 months"
+   ],
+   "e": "Medicines and vitamins prescribed by a health worker are allowed."
   }
  ],
  "pairs": [

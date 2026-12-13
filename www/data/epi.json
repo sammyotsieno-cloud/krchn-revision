@@ -472,6 +472,39 @@
     "30% coverage"
    ],
    "e": "The more infectious the disease (higher R0), the higher the coverage needed."
+  },
+  {
+   "c": "A new rapid test finds 90 of 100 people who have TB and misses 10. It gives a positive result in 20 of 100 healthy people.",
+   "q": "What is the sensitivity of the test?",
+   "o": [
+    "90%",
+    "80%",
+    "70%",
+    "20%"
+   ],
+   "e": "Sensitivity = true positives / all with disease = 90 / 100. Specificity here is 80%."
+  },
+  {
+   "c": "In a village of 5,000, a survey finds 100 people with diabetes. In the following year, 50 new cases occur among the 4,900 people who did not have it.",
+   "q": "What is the incidence for the year?",
+   "o": [
+    "About 10 per 1000",
+    "20 per 1000",
+    "50 per 1000",
+    "100 per 1000"
+   ],
+   "e": "50 / 4,900 x 1000 is about 10. The 20 per 1000 at the start is the prevalence."
+  },
+  {
+   "c": "Ten people who ate at the same wedding developed vomiting and diarrhoea within a few hours of each other, while 80 others who ate are well.",
+   "q": "What pattern and cause are likely?",
+   "o": [
+    "A point-source outbreak, such as food poisoning, with a sharp peak on the epidemic curve",
+    "Person-to-person spread with many waves",
+    "Endemic disease",
+    "A vector-borne disease"
+   ],
+   "e": "A single exposure and a short, clustered onset suggest a common source."
   }
  ],
  "pairs": [

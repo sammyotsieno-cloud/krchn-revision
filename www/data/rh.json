@@ -502,6 +502,39 @@
     "The Marriage Act 1902"
    ],
    "e": "The Act protects girls and prescribes penalties."
+  },
+  {
+   "c": "A woman had unprotected sex 3 days ago and is worried about pregnancy. She uses no contraception.",
+   "q": "What can you offer?",
+   "o": [
+    "Emergency contraception: levonorgestrel 1.5 mg now, or a copper IUCD within 5 days, and counselling on ongoing contraception",
+    "Nothing, because it is too late",
+    "A pregnancy test only and review in a month",
+    "Antibiotics"
+   ],
+   "e": "EC works best the sooner it is taken. The copper IUCD is the most effective option."
+  },
+  {
+   "c": "A woman at 9 weeks has lower abdominal pain, light vaginal bleeding, a missed period and fainting. Pulse 120, BP 80/50.",
+   "q": "What is the suspected diagnosis and first action?",
+   "o": [
+    "Ruptured ectopic pregnancy: resuscitate with IV fluids and arrange urgent surgery",
+    "Threatened abortion: advise bed rest",
+    "Urinary tract infection: give antibiotics",
+    "Normal early pregnancy bleeding"
+   ],
+   "e": "Shock with pain and a missed period is a ruptured ectopic until proven otherwise."
+  },
+  {
+   "c": "A 25-year-old woman arrives 48 hours after being raped.",
+   "q": "Which care is still appropriate?",
+   "o": [
+    "HIV PEP, emergency contraception, STI treatment, hepatitis B and tetanus as needed, counselling and completing the PRC and P3 forms",
+    "Nothing, because the time limit has passed",
+    "Counselling only",
+    "Emergency contraception only"
+   ],
+   "e": "PEP can start up to 72 hours and EC up to 5 days after the assault."
   }
  ],
  "pairs": [

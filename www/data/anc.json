@@ -486,6 +486,39 @@
     "Haemoglobin"
    ],
    "e": "Others include blood group and Rh, urinalysis and malaria testing where indicated."
+  },
+  {
+   "c": "A woman at 28 weeks is Rh-negative with no antibodies. Her husband is Rh-positive.",
+   "q": "What is the recommended prevention?",
+   "o": [
+    "Anti-D immunoglobulin after any sensitising event and within 72 hours of the birth of an Rh-positive baby",
+    "No action is ever needed",
+    "Iron tablets",
+    "Give anti-D to her husband"
+   ],
+   "e": "Anti-D stops the mother from forming antibodies that could harm the next Rh-positive baby."
+  },
+  {
+   "c": "A first-time mother in labour has been in active labour for 8 hours. The partograph shows cervical dilatation has crossed the action line, and the head is not descending.",
+   "q": "What is the best action?",
+   "o": [
+    "Suspect prolonged or obstructed labour, start IV fluids, look for the cause and refer urgently",
+    "Continue observing for another 4 hours",
+    "Give a large dose of oxytocin at once without assessing",
+    "Send her home to rest"
+   ],
+   "e": "Crossing the action line means progress is too slow. Obstructed labour can rupture the uterus."
+  },
+  {
+   "c": "A woman at 36 weeks has BP 150/100 with no protein in her urine and no symptoms. Her BP was normal at 20 weeks.",
+   "q": "What is the most likely diagnosis?",
+   "o": [
+    "Gestational hypertension, which needs monitoring for pre-eclampsia",
+    "Chronic hypertension",
+    "Severe pre-eclampsia",
+    "A normal finding"
+   ],
+   "e": "New hypertension after 20 weeks without proteinuria is gestational hypertension. Watch for headache, visual changes, proteinuria and rising BP."
   }
  ],
  "pairs": [

@@ -443,6 +443,39 @@
     "It is only for children"
    ],
    "e": "It emphasises equity, participation and intersectoral work."
+  },
+  {
+   "c": "A dispensary nurse sees a child with severe pneumonia who needs oxygen and injectable antibiotics, which the dispensary lacks.",
+   "q": "What is the correct approach?",
+   "o": [
+    "Give a first dose of antibiotic if possible, stabilise, write a referral note and send the child with an escort",
+    "Send the family away to find transport",
+    "Treat with syrup and review next week",
+    "Admit and wait for improvement"
+   ],
+   "e": "A safe referral is stabilised, communicated and accompanied."
+  },
+  {
+   "c": "A community health unit has not submitted monthly reports for 3 months.",
+   "q": "What is the best response?",
+   "o": [
+    "A supportive supervision visit with the community health assistant to find the cause and solve it together",
+    "Punish the promoters",
+    "Close the unit",
+    "Ignore it"
+   ],
+   "e": "Supportive supervision solves problems and keeps people motivated."
+  },
+  {
+   "c": "A family has to sell livestock to pay a child's hospital bill.",
+   "q": "Which concept does this illustrate?",
+   "o": [
+    "Catastrophic out-of-pocket health spending, which universal health coverage aims to prevent",
+    "Health promotion",
+    "Intersectoral collaboration",
+    "Appropriate technology"
+   ],
+   "e": "UHC protects people from financial hardship when they seek care."
   }
  ],
  "pairs": [

@@ -430,6 +430,39 @@
     "The patient"
    ],
    "e": "You can delegate the task but not your accountability, so choose the right person and supervise."
+  },
+  {
+   "c": "A conscious, competent patient refuses a blood transfusion for religious reasons.",
+   "q": "What is the right action?",
+   "o": [
+    "Respect the decision after giving full information, document it and offer alternatives",
+    "Give the transfusion anyway",
+    "Ask the relatives to decide",
+    "Discharge him with no care"
+   ],
+   "e": "Autonomy applies to competent adults."
+  },
+  {
+   "c": "Two nurses on your ward are in a long-standing dispute that is affecting handovers.",
+   "q": "What is the best approach for the nurse in charge?",
+   "o": [
+    "Collaborate: meet them, listen to both sides and agree on solutions",
+    "Avoid the matter",
+    "Punish both immediately",
+    "Move one to another ward without discussion"
+   ],
+   "e": "Collaboration usually gives the best long-term result."
+  },
+  {
+   "c": "You notice three near misses involving wrong-dose errors this month, with no harm to patients.",
+   "q": "What is the best response?",
+   "o": [
+    "Report them without blame, analyse the causes and change the system",
+    "Blame the nurses involved",
+    "Ignore them because no harm occurred",
+    "Hide them to protect the unit's reputation"
+   ],
+   "e": "Near misses are free lessons. A no-blame reporting culture prevents harm."
   }
  ],
  "pairs": [

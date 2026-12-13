@@ -510,6 +510,149 @@
     "Give nothing by mouth for 24 hours"
    ],
    "e": "Fluids save lives first. Notify on suspicion and isolate."
+  },
+  {
+   "c": "A 6-week-old baby born to a mother living with HIV comes for the first immunisation visit.",
+   "q": "Which action is correct?",
+   "o": [
+    "Take an HIV DNA PCR sample, start cotrimoxazole prophylaxis and support exclusive breastfeeding",
+    "Wait until 18 months before testing",
+    "Start ART without a test",
+    "Stop breastfeeding at once"
+   ],
+   "e": "HIV-exposed infants get early infant diagnosis at 6 weeks and cotrimoxazole until infection is excluded."
+  },
+  {
+   "c": "A 20-year-old man has had urethral discharge and painful urination for 3 days.",
+   "q": "What is the correct syndromic approach?",
+   "o": [
+    "Treat for gonorrhoea and chlamydia, counsel, offer HIV testing and treat the partner",
+    "Treat with paracetamol only",
+    "Wait for culture results",
+    "Treat only if there is a rash"
+   ],
+   "e": "Syndromic management treats the likely causes at the first visit."
+  },
+  {
+   "c": "A 4-year-old has fever, neck stiffness, vomiting and a purple non-blanching rash. The nearest hospital is 2 hours away.",
+   "q": "What do you do before transfer?",
+   "o": [
+    "Give the first dose of ceftriaxone, then refer immediately",
+    "Wait for a lumbar puncture",
+    "Give paracetamol and observe at home",
+    "Treat as malaria only"
+   ],
+   "e": "Suspected meningococcal disease is an emergency, so antibiotics must not wait."
+  },
+  {
+   "q": "The standard regimen for drug-sensitive TB in children is:",
+   "o": [
+    "2RHZ then 4RH",
+    "2RHZE then 4RH only",
+    "12 months of isoniazid",
+    "Streptomycin alone"
+   ],
+   "e": "Doses are by weight. Check your current guideline."
+  },
+  {
+   "q": "A GeneXpert result of 'rifampicin resistance detected' suggests:",
+   "o": [
+    "Possible drug-resistant TB needing referral and further tests",
+    "Drug-sensitive TB",
+    "No TB",
+    "A technical fault only"
+   ],
+   "e": "Isoniazid resistance is tested separately."
+  },
+  {
+   "q": "A major side effect of streptomycin is:",
+   "o": [
+    "Hearing loss and balance problems",
+    "Orange urine",
+    "Optic neuritis",
+    "Peripheral neuropathy"
+   ],
+   "e": "Ethambutol causes optic neuritis and isoniazid causes neuropathy."
+  },
+  {
+   "q": "Cotrimoxazole prophylaxis in HIV helps prevent:",
+   "o": [
+    "Pneumocystis pneumonia, toxoplasmosis and some bacterial infections",
+    "Tuberculosis only",
+    "Malaria only",
+    "Hepatitis B"
+   ],
+   "e": "It is given to HIV-exposed infants from 6 weeks and to people with advanced HIV."
+  },
+  {
+   "q": "A malaria rapid diagnostic test detects:",
+   "o": [
+    "Parasite antigens in blood",
+    "Antibodies to the vaccine",
+    "Parasite DNA only",
+    "Red cell size"
+   ],
+   "e": "Microscopy shows the species and parasite density."
+  },
+  {
+   "q": "A typhoid carrier is a danger in food handling because:",
+   "o": [
+    "They can pass the germ without symptoms",
+    "They always have fever",
+    "They are immune",
+    "They cannot transmit it"
+   ],
+   "e": "Food handlers need hygiene training and medical checks."
+  },
+  {
+   "q": "Close contacts of meningococcal meningitis are given:",
+   "o": [
+    "Antibiotic prophylaxis",
+    "No treatment",
+    "Only vitamin A",
+    "Rabies vaccine"
+   ],
+   "e": "Ask your sub-county health office for the current drug."
+  },
+  {
+   "q": "A child with measles should be isolated until:",
+   "o": [
+    "4 days after the rash appears",
+    "The rash fades",
+    "2 days before the rash",
+    "The fever starts"
+   ],
+   "e": "Measles is highly infectious by air."
+  },
+  {
+   "q": "Tetanus immunoglobulin is given to:",
+   "o": [
+    "Neutralise toxin that is not yet bound to nerves",
+    "Kill the bacteria",
+    "Prevent spasms in unvaccinated contacts",
+    "Treat jaundice"
+   ],
+   "e": "Also clean the wound, give metronidazole and keep the patient in a quiet room."
+  },
+  {
+   "q": "The first viral load after starting ART is generally checked at:",
+   "o": [
+    "About 3 months",
+    "1 week",
+    "1 day",
+    "5 years"
+   ],
+   "e": "Then at about 12 months and yearly if suppressed. Check your current MOH guideline."
+  },
+  {
+   "q": "Isoniazid preventive therapy is recommended for:",
+   "o": [
+    "People living with HIV without active TB",
+    "Everyone in the village",
+    "Only children under 1 month",
+    "Only people with cough"
+   ],
+   "e": "Exclude active TB first."
   }
  ],
  "pairs": [

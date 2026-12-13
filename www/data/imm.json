@@ -437,6 +437,39 @@
     "None"
    ],
    "e": "A full course gives protection to the mother and prevents neonatal tetanus."
+  },
+  {
+   "c": "A mother brings her 10-week-old baby who has had a mild cold and a temperature of 37.8 C for one day. The baby is feeding well. She asks whether to postpone the vaccines.",
+   "q": "What should you do?",
+   "o": [
+    "Vaccinate as scheduled, because a mild illness is not a contraindication",
+    "Postpone until the baby has fully recovered",
+    "Give only the oral vaccines",
+    "Send her to hospital first"
+   ],
+   "e": "Only a severe reaction to a previous dose, or a severe illness, is a reason to delay. Missed opportunities leave children unprotected."
+  },
+  {
+   "c": "At 9 am you find the vaccine fridge reading 12 C. The temperature chart shows it was above 8 C overnight. Pentavalent, OPV and measles-rubella are inside.",
+   "q": "What is the best action?",
+   "o": [
+    "Move the vaccines to a cold box with conditioned ice packs, check the VVMs and shake test, report to your supervisor and do not use them until advised",
+    "Use them quickly before they spoil",
+    "Throw them all away at once without telling anyone",
+    "Put them in the freezer to cool them quickly"
+   ],
+   "e": "Freezing damages pentavalent. Decisions to discard or use are made after checking and consulting your supervisor."
+  },
+  {
+   "c": "A 14-month-old child's card shows BCG, OPV 0 to 3 and pentavalent 1 to 3, but no measles-rubella and no rotavirus.",
+   "q": "What is correct?",
+   "o": [
+    "Give measles-rubella now. Rotavirus is no longer given because the child is past the age limit",
+    "Restart all vaccines from the beginning",
+    "Give rotavirus now and delay measles-rubella",
+    "Wait until 18 months for all missing vaccines"
+   ],
+   "e": "Measles-rubella is due from 9 months and should be given at any visit when missed. Rotavirus has an upper age limit."
   }
  ],
  "pairs": [

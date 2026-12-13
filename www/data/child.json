@@ -470,6 +470,149 @@
     "Malaria: artemether-lumefantrine"
    ],
    "e": "For 1 to 5 years, fast breathing is 40 or more per minute."
+  },
+  {
+   "c": "A 3-year-old weighing 14 kg has had fever for 2 days. The malaria RDT is positive and there are no danger signs.",
+   "q": "What is the correct treatment?",
+   "o": [
+    "Artemether-lumefantrine twice daily for 3 days with fatty food, plus paracetamol for fever",
+    "Injectable artesunate and urgent referral",
+    "Amoxicillin only",
+    "Quinine syrup for 7 days"
+   ],
+   "e": "Uncomplicated malaria is treated with the 6-dose AL regimen. Severe malaria needs injectable artesunate."
+  },
+  {
+   "c": "A 9-month-old has a MUAC of 11.2 cm, bilateral pitting oedema, refuses feeds and is lethargic.",
+   "q": "What is the correct approach?",
+   "o": [
+    "Admit as complicated severe malnutrition: warmth, treat hypoglycaemia and infection, and start F-75 feeds",
+    "Send home with RUTF",
+    "Give rapid IV fluids",
+    "Start a high-protein diet immediately"
+   ],
+   "e": "Oedema with danger signs means complicated SAM. Rapid IV fluids can cause heart failure unless the child is in shock."
+  },
+  {
+   "c": "A mother says her 7-month-old gets only breast milk and thin porridge, and she stopped adding other foods because the baby vomited once.",
+   "q": "What is the best advice?",
+   "o": [
+    "Continue breastfeeding and give thick, varied foods 2 to 3 times a day, adding meat, legumes, eggs and vegetables one at a time",
+    "Stop all foods for a week",
+    "Replace breast milk with cow's milk",
+    "Give only thin porridge until 12 months"
+   ],
+   "e": "At 6 to 8 months, babies need thick, energy and nutrient-rich foods alongside breastfeeding."
+  },
+  {
+   "q": "A child aged 3 years has chest indrawing but no danger signs. Under current WHO guidance this is classified as:",
+   "o": [
+    "Pneumonia, treated with oral amoxicillin and close follow-up",
+    "Cough or cold",
+    "Severe pneumonia needing hospital for injections only",
+    "Asthma"
+   ],
+   "e": "Severe pneumonia is a case with a danger sign, stridor in a calm child or very low oxygen saturation."
+  },
+  {
+   "q": "Stridor in a calm child indicates:",
+   "o": [
+    "Severe disease needing urgent referral",
+    "A simple cold",
+    "Asthma",
+    "Normal breathing"
+   ],
+   "e": "Check for croup, foreign body or epiglottitis."
+  },
+  {
+   "q": "The vitamin A dose for a child aged 12 to 59 months is:",
+   "o": [
+    "200,000 IU every 6 months",
+    "100,000 IU every 6 months",
+    "50,000 IU weekly",
+    "25,000 IU once"
+   ],
+   "e": "The dose is 100,000 IU for ages 6 to 11 months."
+  },
+  {
+   "q": "Deworming with albendazole can start from:",
+   "o": [
+    "12 months of age",
+    "1 month of age",
+    "6 weeks of age",
+    "After 5 years"
+   ],
+   "e": "It is repeated every 6 months."
+  },
+  {
+   "q": "The recommended duration of zinc supplements for diarrhoea is:",
+   "o": [
+    "10 to 14 days",
+    "3 days",
+    "1 day",
+    "6 weeks"
+   ],
+   "e": "Continue after diarrhoea has stopped."
+  },
+  {
+   "q": "Palmar pallor in a child suggests:",
+   "o": [
+    "Anaemia",
+    "Jaundice",
+    "Dehydration",
+    "Kwashiorkor"
+   ],
+   "e": "Severe palmar pallor means severe anaemia and needs referral."
+  },
+  {
+   "q": "In a child with SAM, the 'appetite test' is used to decide:",
+   "o": [
+    "Whether the child can be treated at home with RUTF",
+    "The diagnosis of malaria",
+    "Vaccine eligibility",
+    "The need for vitamin A"
+   ],
+   "e": "A child who passes can be managed as an outpatient. A child who fails needs admission."
+  },
+  {
+   "q": "The first priority in a child with a febrile convulsion is to:",
+   "o": [
+    "Protect from injury, keep the airway open and treat the fever and underlying cause",
+    "Restrain the child firmly",
+    "Put a spoon between the teeth",
+    "Give a cold bath"
+   ],
+   "e": "Look for the cause, such as malaria or meningitis."
+  },
+  {
+   "q": "A child who has diarrhoea and vomiting but drinks well should be:",
+   "o": [
+    "Given extra fluids and continued feeding",
+    "Starved for 6 hours",
+    "Given only water",
+    "Given antibiotics"
+   ],
+   "e": "Plan A at home with return signs explained to the mother."
+  },
+  {
+   "q": "Which sign in a child with measles is a danger sign needing referral?",
+   "o": [
+    "Clouding of the cornea",
+    "Mild red rash",
+    "Runny nose",
+    "Mild fever"
+   ],
+   "e": "Vitamin A reduces eye complications and death."
+  },
+  {
+   "q": "Social smile is expected by about:",
+   "o": [
+    "6 to 8 weeks",
+    "1 week",
+    "4 months",
+    "9 months"
+   ],
+   "e": "Delayed milestones need assessment."
   }
  ],
  "pairs": [

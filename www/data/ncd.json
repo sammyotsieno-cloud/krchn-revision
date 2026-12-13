@@ -376,6 +376,39 @@
     "Place her in the recovery position and wait"
    ],
    "e": "Send someone for an AED and emergency help. Do not delay compressions."
+  },
+  {
+   "c": "A 55-year-old man has BP 168/104 on three visits over 2 weeks and no symptoms.",
+   "q": "What is the plan?",
+   "o": [
+    "Diagnose hypertension, give lifestyle advice, start treatment per guideline and arrange follow-up",
+    "Reassure him that BP normally rises with age",
+    "Refer only if he develops a headache",
+    "Give IV antihypertensives immediately"
+   ],
+   "e": "Persistent BP of 140/90 or more is hypertension. Most people have no symptoms."
+  },
+  {
+   "c": "A 12-year-old known asthmatic is wheezing, cannot complete a sentence, is breathing fast and has SpO2 of 90%.",
+   "q": "What is the first treatment?",
+   "o": [
+    "Oxygen and repeated salbutamol, then steroids, and refer",
+    "Antibiotics only",
+    "Paracetamol",
+    "Wait and observe"
+   ],
+   "e": "This is an acute severe attack. Treat quickly and arrange referral."
+  },
+  {
+   "c": "A man suddenly has a drooping face, a weak right arm and slurred speech that started 30 minutes ago.",
+   "q": "What do you do?",
+   "o": [
+    "Recognise stroke using FAST, note the time of onset, keep him safe and arrange urgent transfer",
+    "Give him water and let him sleep",
+    "Wait to see if it settles",
+    "Give oral aspirin and send him home"
+   ],
+   "e": "Time matters. Do not give food or drink if swallowing may be affected."
   }
  ],
  "pairs": [
