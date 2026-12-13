@@ -409,6 +409,156 @@
     "Give oral aspirin and send him home"
    ],
    "e": "Time matters. Do not give food or drink if swallowing may be affected."
+  },
+  {
+   "q": "A BMI of 27 is classified as:",
+   "o": [
+    "Overweight",
+    "Normal",
+    "Obese",
+    "Underweight"
+   ],
+   "e": "Overweight is 25 to 29.9. Obese is 30 or more."
+  },
+  {
+   "q": "The recommended salt intake for adults is:",
+   "o": [
+    "Under 5 g per day",
+    "10 g per day",
+    "15 g per day",
+    "20 g per day"
+   ],
+   "e": "This is about one level teaspoon."
+  },
+  {
+   "q": "An HbA1c of what value is diagnostic for diabetes?",
+   "o": [
+    "6.5% or more",
+    "5.0%",
+    "5.5%",
+    "6.0% only"
+   ],
+   "e": "Fasting glucose of 7.0 mmol/L or more is also diagnostic."
+  },
+  {
+   "q": "The main problem in type 1 diabetes is:",
+   "o": [
+    "Almost no insulin production",
+    "Insulin resistance only",
+    "Excess insulin",
+    "Too much glucagon"
+   ],
+   "e": "People with type 1 diabetes need insulin for life."
+  },
+  {
+   "q": "An unconscious diabetic patient with low blood glucose should receive:",
+   "o": [
+    "IV dextrose",
+    "Sugary drink by mouth",
+    "Insulin",
+    "Water by mouth"
+   ],
+   "e": "Never put food or drink in the mouth of an unconscious person."
+  },
+  {
+   "q": "Gestational diabetes is usually screened for at about:",
+   "o": [
+    "24 to 28 weeks",
+    "6 weeks",
+    "12 weeks",
+    "40 weeks"
+   ],
+   "e": "Earlier screening is done for women with risk factors."
+  },
+  {
+   "q": "Which medicine type is the daily 'controller' in asthma?",
+   "o": [
+    "Inhaled corticosteroid",
+    "Salbutamol",
+    "Oral antibiotics",
+    "Antihistamine"
+   ],
+   "e": "Salbutamol is the quick reliever."
+  },
+  {
+   "q": "The usual oxygen saturation target in a patient with COPD is:",
+   "o": [
+    "88 to 92%",
+    "100%",
+    "70 to 80%",
+    "95 to 100%"
+   ],
+   "e": "Too much oxygen can suppress the breathing drive in some COPD patients."
+  },
+  {
+   "q": "In the WHO pain ladder, step 2 uses:",
+   "o": [
+    "Weak opioids such as codeine",
+    "Strong opioids such as morphine",
+    "Paracetamol alone",
+    "Surgery"
+   ],
+   "e": "Step 1 is non-opioid, step 3 is strong opioid. Give by mouth and by the clock."
+  },
+  {
+   "q": "A common side effect of morphine that should be prevented with a laxative is:",
+   "o": [
+    "Constipation",
+    "Diarrhoea",
+    "Hypertension",
+    "Hair loss"
+   ],
+   "e": "Also watch for nausea and drowsiness."
+  },
+  {
+   "q": "A patient answers positively to the question on thoughts of self-harm on the PHQ-9. The next step is to:",
+   "o": [
+    "Assess suicide risk directly and arrange urgent support",
+    "Ignore it if the total score is low",
+    "Wait for the next visit",
+    "Prescribe sleeping tablets"
+   ],
+   "e": "Any positive answer to the self-harm item needs a risk assessment."
+  },
+  {
+   "q": "A seizure lasting more than 5 minutes is:",
+   "o": [
+    "A medical emergency needing urgent treatment",
+    "Normal and can be watched",
+    "A reason to give water",
+    "Harmless"
+   ],
+   "e": "Protect from injury, note the time and call for help."
+  },
+  {
+   "q": "The recommended depth of adult chest compressions is about:",
+   "o": [
+    "5 to 6 cm",
+    "1 to 2 cm",
+    "10 cm",
+    "3 cm"
+   ],
+   "e": "Allow full chest recoil between compressions."
+  },
+  {
+   "q": "Two health workers giving CPR to a child use a ratio of:",
+   "o": [
+    "15 compressions to 2 breaths",
+    "30 to 2",
+    "5 to 1",
+    "3 to 1"
+   ],
+   "e": "A single rescuer uses 30 to 2."
+  },
+  {
+   "q": "A person with suspected heart attack and no allergy can be given:",
+   "o": [
+    "Aspirin 300 mg chewed",
+    "Paracetamol only",
+    "Insulin",
+    "Atropine"
+   ],
+   "e": "Keep at rest and refer urgently."
   }
  ],
  "pairs": [

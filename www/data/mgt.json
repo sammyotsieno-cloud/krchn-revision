@@ -463,6 +463,156 @@
     "Hide them to protect the unit's reputation"
    ],
    "e": "Near misses are free lessons. A no-blame reporting culture prevents harm."
+  },
+  {
+   "q": "The number of staff one manager supervises is called the:",
+   "o": [
+    "Span of control",
+    "Chain of command",
+    "Unity of command",
+    "Delegation"
+   ],
+   "e": "A very wide span can reduce supervision quality."
+  },
+  {
+   "q": "The principle that each worker reports to one supervisor only is:",
+   "o": [
+    "Unity of command",
+    "Span of control",
+    "Decentralisation",
+    "Scalar chain"
+   ],
+   "e": "It prevents conflicting instructions."
+  },
+  {
+   "q": "A statement of why an organisation exists is its:",
+   "o": [
+    "Mission",
+    "Vision",
+    "Objective",
+    "Policy"
+   ],
+   "e": "The vision describes the desired future."
+  },
+  {
+   "q": "A leader who inspires staff toward a shared vision is using which style?",
+   "o": [
+    "Transformational",
+    "Autocratic",
+    "Laissez-faire",
+    "Transactional"
+   ],
+   "e": "Transactional leadership uses rewards and corrections for performance."
+  },
+  {
+   "q": "Laissez-faire leadership is best suited to:",
+   "o": [
+    "Skilled, self-motivated staff",
+    "Inexperienced staff",
+    "Emergencies",
+    "Staff who need close direction"
+   ],
+   "e": "The leader gives little direction."
+  },
+  {
+   "q": "A manager who assumes workers dislike work and must be controlled follows:",
+   "o": [
+    "Theory X",
+    "Theory Y",
+    "Maslow's hierarchy",
+    "Lewin's change model"
+   ],
+   "e": "Theory Y assumes people are self-motivated and want responsibility."
+  },
+  {
+   "q": "Which of the following is a motivator in Herzberg's theory?",
+   "o": [
+    "Recognition and achievement",
+    "Salary",
+    "Job security",
+    "Working conditions"
+   ],
+   "e": "Hygiene factors only prevent dissatisfaction."
+  },
+  {
+   "q": "Which is NOT one of the five rights of delegation?",
+   "o": [
+    "Right salary",
+    "Right task",
+    "Right person",
+    "Right supervision"
+   ],
+   "e": "The five: task, circumstances, person, direction and communication, supervision and feedback."
+  },
+  {
+   "q": "Consent for treatment of a young child is given by:",
+   "o": [
+    "A parent or legal guardian",
+    "The child",
+    "A neighbour",
+    "The nurse"
+   ],
+   "e": "In an emergency with no guardian available, treatment proceeds under implied consent."
+  },
+  {
+   "q": "The principle of 'justice' in ethics means:",
+   "o": [
+    "Fairness in distributing care and resources",
+    "Telling the truth",
+    "Keeping promises",
+    "Avoiding harm"
+   ],
+   "e": "Veracity is truth-telling and fidelity is keeping promises."
+  },
+  {
+   "q": "Telling a patient the truth about their condition upholds:",
+   "o": [
+    "Veracity",
+    "Fidelity",
+    "Justice",
+    "Beneficence only"
+   ],
+   "e": "Do so with compassion and in a way they can understand."
+  },
+  {
+   "q": "In triage, a patient who is deceased or cannot survive is tagged:",
+   "o": [
+    "Black",
+    "Red",
+    "Green",
+    "Yellow"
+   ],
+   "e": "Red is immediate, yellow is urgent and green is minor."
+  },
+  {
+   "q": "In SBAR, the R stands for:",
+   "o": [
+    "Recommendation",
+    "Review",
+    "Record",
+    "Response"
+   ],
+   "e": "Situation, Background, Assessment, Recommendation."
+  },
+  {
+   "q": "A mother demonstrates how to mix ORS correctly. This learning is in the:",
+   "o": [
+    "Psychomotor domain",
+    "Cognitive domain",
+    "Affective domain",
+    "Spiritual domain"
+   ],
+   "e": "Psychomotor means skills, cognitive means knowledge and affective means attitudes."
+  },
+  {
+   "q": "In the Health Belief Model, a reminder phone call or poster is a:",
+   "o": [
+    "Cue to action",
+    "Perceived barrier",
+    "Perceived severity",
+    "Self-efficacy"
+   ],
+   "e": "Cues trigger the person to act."
   }
  ],
  "pairs": [
