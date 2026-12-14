@@ -1,0 +1,441 @@
+{
+ "title": "Mental health nursing",
+ "verified": "Draft, December 2026",
+ "source": "Written from standard mental health nursing and WHO mhGAP teaching, Kenya laws as named; check against your lecturers' notes.",
+ "notes": [
+  {
+   "h": "Mental health, illness and the mental status examination",
+   "why": [
+    "Mental illness is common in every clinic, ward and community, and it is often missed because patients present with headaches, tiredness or aches. A nurse who can describe a person's mental state clearly can pick up illness early and hand over accurately."
+   ],
+   "body": [
+    "**Mental health** is a state of well-being in which a person realises their abilities, copes with the normal stresses of life, works productively and contributes to the community. It is more than the absence of illness.",
+    "**Causes follow the bio-psycho-social model:** biological (genes, brain chemistry, infection, head injury, substances), psychological (trauma, personality, thinking patterns) and social (poverty, conflict, abuse, isolation, loss). Usually several act together.",
+    "**Mental status examination (MSE)** is the mental equivalent of a physical examination. Describe: **appearance and behaviour**, **speech**, **mood** (what the person says they feel) and **affect** (what you observe), **thought** (form: how thoughts flow; content: delusions, suicidal ideas), **perception** (hallucinations), **cognition** (orientation, memory, attention) and **insight and judgement**.",
+    "**Defence mechanisms** are unconscious ways of reducing anxiety. **Denial** refuses to accept reality; **projection** blames one's own feelings on others; **regression** returns to childish behaviour; **rationalisation** gives acceptable reasons for unacceptable behaviour; **displacement** shifts feelings to a safer target; **repression** pushes a painful memory out of awareness; **sublimation** turns an urge into something useful.",
+    "**The law.** Care is governed by the **Mental Health Act, 1989**, amended in 2022. Mental health care should be given in the least restrictive way and a patient keeps their rights and dignity. Admission may be voluntary or involuntary, and involuntary admission follows legal procedure."
+   ],
+   "case": "A man brought by his brother sits with his head down, speaks very slowly and says he feels 'nothing'. He is clean and orderly. On the MSE his mood is low, his affect is flat, there are no hallucinations and he is fully oriented.",
+   "trap": "Mood is what the person reports, affect is what you see. Do not mix them. Also, insight means understanding that one is ill, and it is often lost in psychosis but preserved in depression and anxiety."
+  },
+  {
+   "h": "Depression, mania and bipolar disorder",
+   "why": [
+    "Depression is a leading cause of disability and the most common cause of suicide. It is treatable in primary care, but only if someone asks the right questions."
+   ],
+   "body": [
+    "**Depression.** Core symptoms are low mood, loss of interest or pleasure and tiredness lasting at least **2 weeks**. Other symptoms are poor sleep or oversleeping, change in appetite, guilt or worthlessness, poor concentration, slowed or agitated movement and thoughts of death. The **PHQ-9** screens and grades it: 0 to 4 minimal, 5 to 9 mild, 10 to 14 moderate, 15 to 19 moderately severe and 20 to 27 severe.",
+    "**Treatment** combines counselling or problem-solving therapy with an antidepressant when moderate to severe. **SSRIs** such as fluoxetine are usually first choice and take **2 to 4 weeks** to work, so warn the patient. Continue for several months after recovery, and stop gradually. **Amitriptyline** (a tricyclic) is cheap but causes dry mouth, constipation, blurred vision, sedation and is dangerous in overdose.",
+    "**Mania.** An elevated or irritable mood for at least **1 week** with reduced need for sleep, grandiose ideas, pressured speech, flight of ideas, overspending and risky behaviour. **Bipolar disorder** swings between mania and depression.",
+    "**Lithium** is used to stabilise bipolar disorder. Its therapeutic range is narrow (about **0.6 to 1.2 mmol/L**), so blood levels are monitored. Early toxicity gives tremor, nausea, diarrhoea and thirst, and later confusion and seizures. Advise steady fluid and salt intake, and avoid dehydration.",
+    "**Suicide risk.** Asking directly does not plant the idea. Ask about thoughts, plans and means, remove the means, stay with the person, involve family and arrange urgent specialist review when risk is high."
+   ],
+   "case": "A woman, 28, three months after losing her job, reports low mood for 5 weeks, cannot sleep, has lost 4 kg and says her family would be better off without her. Her PHQ-9 score is 17.",
+   "trap": "A person on an SSRI who feels no better after one week has not failed treatment, because benefit takes 2 to 4 weeks. Also, never leave a patient with active suicidal intent alone."
+  },
+  {
+   "h": "Schizophrenia and the psychoses",
+   "why": [
+    "Psychosis is frightening for the patient and the family. Understanding what is happening, and what to say, keeps both safe and helps the patient stay on treatment."
+   ],
+   "body": [
+    "**Schizophrenia** is a chronic illness with a loss of contact with reality. Symptoms must last at least **1 month** (and the disturbance 6 months) for the diagnosis.",
+    "**Positive symptoms** are added experiences: **hallucinations** (false perceptions, usually hearing voices), **delusions** (fixed false beliefs such as persecution) and disorganised speech or behaviour. **Negative symptoms** are lost functions: flat affect, poverty of speech (alogia), lack of drive (avolition) and social withdrawal.",
+    "**Antipsychotics** such as chlorpromazine, haloperidol and risperidone mainly treat positive symptoms. **Extrapyramidal side effects** include acute dystonia (muscle spasm of neck and eyes), akathisia (restlessness), parkinsonism (tremor and rigidity) and, after long use, **tardive dyskinesia** (involuntary mouth and tongue movements). Acute dystonia is treated with an anticholinergic such as biperiden. **Neuroleptic malignant syndrome** (high fever, severe rigidity, confusion, fast pulse) is an emergency: stop the drug and refer.",
+    "**Long-acting injections** such as fluphenazine decanoate given every few weeks help patients who forget tablets.",
+    "**Nursing approach.** Do not argue with a delusion and do not agree with it. Acknowledge the feeling ('that sounds frightening') and state your own view calmly. Keep a quiet, predictable environment, orient to reality, and encourage routine, medicines, family support and rehabilitation."
+   ],
+   "case": "A young man says neighbours are poisoning his food and refuses to eat. He hears voices commenting on him. After starting haloperidol he develops a stiff neck turned to one side and cannot move it.",
+   "trap": "Never tell a person that voices or beliefs are 'not real' in an argument. And acute dystonia after an antipsychotic is a drug reaction to treat, not a worsening of the illness."
+  },
+  {
+   "h": "Anxiety, trauma and substance use",
+   "why": [
+    "Anxiety and substance use are among the most common reasons people attend, and alcohol and miraa harm families and communities across Kenya."
+   ],
+   "body": [
+    "**Anxiety disorders.** **Generalised anxiety** is persistent worry with tension and poor sleep. A **panic attack** is a sudden surge of fear with palpitations, sweating, trembling and breathlessness that peaks within minutes. **Phobias** are fears of a specific object or situation. **OCD** has unwanted repeated thoughts (obsessions) and rituals (compulsions). Teach slow breathing and grounding, give reassurance and use SSRIs or CBT for lasting treatment. Benzodiazepines are for short courses only because of dependence.",
+    "**PTSD** follows a terrifying event. Re-living (flashbacks, nightmares), avoidance and constant alertness last more than **1 month**. Give safety, support and trauma-focused therapy.",
+    "**Alcohol.** The **CAGE** questions screen for problems: Cut down, Annoyed, Guilty, Eye-opener. **Withdrawal** begins within hours with tremor, sweating and anxiety, may cause seizures at 12 to 48 hours, and **delirium tremens** at 48 to 72 hours with confusion, vivid hallucinations, fever and a fast pulse. Treat with diazepam, fluids, glucose and **thiamine** (to prevent Wernicke's encephalopathy), in a quiet, well-lit room.",
+    "**Other substances.** Cannabis (bhang) can cause anxiety and psychosis. **Miraa (khat)** causes insomnia and agitation. Opioid withdrawal gives yawning, runny nose, aches, dilated pupils, diarrhoea and gooseflesh but is rarely life-threatening. Use **brief intervention**: ask, advise, assist and arrange follow-up. NACADA is the national authority on alcohol and drug abuse."
+   ],
+   "case": "A man admitted for a leg fracture, who drinks heavily, becomes confused on day 3, sees insects crawling on the wall, sweats and has a pulse of 120.",
+   "trap": "Alcohol withdrawal can kill, while opioid withdrawal rarely does. And always give thiamine before or with glucose in a heavy drinker."
+  },
+  {
+   "h": "Childhood, organic and neurological disorders",
+   "why": [
+    "Not every confused or disturbed patient has a psychiatric illness. Separating delirium, dementia and epilepsy from psychosis stops dangerous mistakes."
+   ],
+   "body": [
+    "**Intellectual disability** is low intellectual ability with difficulty coping in daily life, starting in childhood. **Autism** shows poor social interaction, delayed speech and repetitive behaviour. **ADHD** shows inattention, overactivity and impulsiveness. Support the family, early stimulation, education and a protective environment.",
+    "**Delirium** has an **acute onset**, fluctuating course, impaired attention and often visual hallucinations, and it is caused by infection, drugs, withdrawal, metabolic upset or head injury. It is reversible once the cause is treated. **Dementia** begins slowly and progresses, with memory loss first and attention preserved until late. Alzheimer's disease is the commonest cause.",
+    "**Epilepsy.** Seizures can be treated with carbamazepine, valproate or phenobarbital, depending on the type. Teach the family to avoid injury, time the seizure and place the person on the side afterwards. **Status epilepticus** (a seizure of more than 5 minutes, or repeated seizures without recovery) is an emergency: protect the airway, give oxygen and a benzodiazepine such as diazepam.",
+    "**Nursing care for confusion.** Keep the room calm and well lit, a clock and calendar in view, familiar faces and objects, correct glasses and hearing aids, and speak slowly and simply."
+   ],
+   "case": "An 80-year-old woman admitted with a urinary tract infection becomes suddenly confused and agitated in the evening and thinks the nurse is her daughter. She was normal on arrival.",
+   "trap": "Sudden confusion in an older patient is delirium until proven otherwise and should prompt a search for infection. Do not label it dementia."
+  },
+  {
+   "h": "Psychiatric emergencies, therapies and communication",
+   "why": [
+    "Aggression, suicide attempts and refusal of care call for quick, calm and lawful action. The way a nurse speaks can calm or inflame a situation."
+   ],
+   "body": [
+    "**The aggressive patient.** Keep yourself and others safe first: stay calm, keep a safe distance and an exit, speak slowly and softly, do not argue or threaten, remove dangerous objects and call for help. **De-escalation** comes first, then medication (for example a benzodiazepine or antipsychotic) and **restraint only as a last resort**, for the shortest time, with documentation and constant observation.",
+    "**Admission.** Care should be in the **least restrictive** setting. A voluntary patient asks for care. An involuntary patient is admitted under the legal process in the Mental Health Act, and the patient keeps their rights, including humane treatment and review.",
+    "**Therapies.** **Cognitive behavioural therapy** changes unhelpful thoughts and behaviours. **Family therapy** involves relatives. **Group therapy** shares experience. **Occupational therapy** rebuilds skills and routine. **Electroconvulsive therapy (ECT)** is used for severe depression, catatonia and some resistant illness, with consent, an anaesthetic and a muscle relaxant, and the patient fasting beforehand.",
+    "**Therapeutic communication.** Helpful techniques: open questions, active listening, reflection ('you feel angry'), clarification, silence and a calm tone. **Barriers**: false reassurance ('it will be fine'), giving advice too soon, judging, changing the subject and asking 'why' questions that sound accusing.",
+    "**WHO mhGAP** trains non-specialists to assess and manage priority mental, neurological and substance conditions in primary care, and links to the community and referral."
+   ],
+   "case": "A shouting patient in the ward is waving a chair and threatening staff. The nurse stays at a distance, speaks slowly, asks others to move away, offers him water and a quiet room, and calls for help.",
+   "trap": "Restraint is a last resort, never a punishment. And 'don't worry, everything will be fine' is false reassurance and blocks communication."
+  }
+ ],
+ "questions": [
+  {
+   "q": "Mood in the mental status examination is:",
+   "o": [
+    "What the person says they feel",
+    "What the nurse observes in the face",
+    "The way thoughts flow in speech",
+    "The person's understanding of illness"
+   ],
+   "e": "Mood is the reported, sustained feeling. Affect is the observed expression."
+  },
+  {
+   "q": "Which defence mechanism is shown by a man who says 'I am not ill' after a positive diagnosis?",
+   "o": [
+    "Denial",
+    "Projection",
+    "Displacement",
+    "Sublimation"
+   ],
+   "e": "Denial refuses to accept a painful reality."
+  },
+  {
+   "q": "Depression is diagnosed when low mood and related symptoms last at least:",
+   "o": [
+    "2 weeks",
+    "2 days",
+    "1 week",
+    "6 months"
+   ],
+   "e": "The usual duration criterion for a depressive episode is 2 weeks."
+  },
+  {
+   "q": "A PHQ-9 score of 17 indicates:",
+   "o": [
+    "Moderately severe depression",
+    "Mild depression needing no treatment",
+    "No depression, a normal score",
+    "Severe depression needing admission"
+   ],
+   "e": "15 to 19 is moderately severe, and 20 to 27 is severe."
+  },
+  {
+   "q": "An SSRI such as fluoxetine usually takes how long to give benefit?",
+   "o": [
+    "2 to 4 weeks",
+    "1 to 2 days",
+    "6 months",
+    "10 minutes"
+   ],
+   "e": "Warn patients so that they do not stop early."
+  },
+  {
+   "q": "The therapeutic range of lithium is about:",
+   "o": [
+    "0.6 to 1.2 mmol/L",
+    "3 to 5 mmol/L",
+    "6 to 8 mmol/L",
+    "10 to 12 mmol/L"
+   ],
+   "e": "The range is narrow, so blood levels are monitored."
+  },
+  {
+   "q": "Early signs of lithium toxicity include:",
+   "o": [
+    "Coarse tremor, nausea and diarrhoea",
+    "Dry cough and sneezing",
+    "Rash and itching only",
+    "Low blood sugar and sweating"
+   ],
+   "e": "Later signs are confusion, seizures and coma."
+  },
+  {
+   "q": "Elevated or irritable mood for at least a week with reduced need for sleep suggests:",
+   "o": [
+    "Mania",
+    "Panic disorder",
+    "Delirium",
+    "Dysthymia"
+   ],
+   "e": "This is the picture of a manic episode."
+  },
+  {
+   "q": "A positive symptom of schizophrenia is:",
+   "o": [
+    "Hallucinations",
+    "Flat affect",
+    "Lack of drive",
+    "Social withdrawal"
+   ],
+   "e": "Positive symptoms are added experiences. Flat affect, avolition and withdrawal are negative symptoms."
+  },
+  {
+   "q": "Acute dystonia caused by haloperidol is treated with:",
+   "o": [
+    "An anticholinergic such as biperiden",
+    "Extra haloperidol to settle him",
+    "Lithium to stabilise his mood",
+    "Paracetamol for the muscle pain"
+   ],
+   "e": "It is a drug reaction that responds to anticholinergics."
+  },
+  {
+   "q": "High fever, severe muscle rigidity and confusion on an antipsychotic suggest:",
+   "o": [
+    "Neuroleptic malignant syndrome",
+    "Tardive dyskinesia from long use",
+    "Akathisia with restlessness",
+    "Simple acute dystonia of the neck"
+   ],
+   "e": "It is an emergency: stop the drug and refer."
+  },
+  {
+   "q": "The best response to a patient who says the neighbours are poisoning his food is to:",
+   "o": [
+    "Acknowledge his fear and state your view calmly",
+    "Tell him sharply that it is not true at all",
+    "Agree with him and promise to protect him",
+    "Ignore him and leave the room at once"
+   ],
+   "e": "Do not argue and do not collude with a delusion."
+  },
+  {
+   "q": "Delirium tremens usually appears after the last drink at about:",
+   "o": [
+    "48 to 72 hours",
+    "1 to 2 hours",
+    "7 days",
+    "3 weeks"
+   ],
+   "e": "Look for confusion, vivid hallucinations, fever and a fast pulse."
+  },
+  {
+   "q": "The vitamin given to a heavy drinker to prevent Wernicke's encephalopathy is:",
+   "o": [
+    "Thiamine (vitamin B1) by injection",
+    "Vitamin A capsules every day",
+    "Vitamin C tablets every day",
+    "Vitamin K by injection"
+   ],
+   "e": "Thiamine should be given before or with glucose."
+  },
+  {
+   "q": "The CAGE questionnaire screens for:",
+   "o": [
+    "Alcohol problems",
+    "Depression",
+    "Dementia",
+    "Anxiety"
+   ],
+   "e": "Cut down, Annoyed, Guilty, Eye-opener."
+  },
+  {
+   "q": "PTSD symptoms must last longer than:",
+   "o": [
+    "1 month",
+    "1 day",
+    "3 days",
+    "1 week"
+   ],
+   "e": "Re-experiencing, avoidance and hyperarousal for more than a month."
+  },
+  {
+   "q": "A sudden onset of confusion with fluctuating attention in an older patient suggests:",
+   "o": [
+    "Delirium",
+    "Dementia",
+    "Schizophrenia",
+    "Bipolar disorder"
+   ],
+   "e": "Delirium has an acute onset and a medical cause."
+  },
+  {
+   "q": "A seizure lasting longer than how many minutes is status epilepticus?",
+   "o": [
+    "5",
+    "1",
+    "2",
+    "30"
+   ],
+   "e": "Treat as an emergency with airway care and a benzodiazepine."
+  },
+  {
+   "q": "The first step with an aggressive patient is to:",
+   "o": [
+    "Stay calm, keep a distance and de-escalate",
+    "Restrain him at once with several staff",
+    "Give an injection by force straight away",
+    "Confront him loudly to show authority"
+   ],
+   "e": "De-escalation comes before medication and restraint."
+  },
+  {
+   "q": "Which statement is a block to therapeutic communication?",
+   "o": [
+    "Don't worry, everything will be fine",
+    "Tell me more about how you feel",
+    "You seem very upset today",
+    "I am here to listen"
+   ],
+   "e": "False reassurance closes the conversation."
+  },
+  {
+   "q": "ECT is most appropriate for:",
+   "o": [
+    "Severe depression not responding to drugs",
+    "Mild anxiety before an examination",
+    "A fear of snakes in a rural area",
+    "Occasional trouble sleeping at night"
+   ],
+   "e": "It is given with consent, an anaesthetic and a muscle relaxant."
+  },
+  {
+   "q": "Which is the best way to ask about suicide?",
+   "o": [
+    "Directly and calmly, asking about thoughts and plans",
+    "By avoiding the subject to prevent ideas forming",
+    "Only by asking the family and not the patient",
+    "With a joke to ease the tension in the room"
+   ],
+   "e": "Asking directly does not increase risk."
+  },
+  {
+   "q": "Which term describes the observed emotional expression of a patient?",
+   "o": [
+    "Affect",
+    "Mood",
+    "Insight",
+    "Judgement"
+   ],
+   "e": "Affect is observed. Mood is reported."
+  },
+  {
+   "q": "Why is the patient on lithium advised to keep steady salt and fluid intake?",
+   "o": [
+    "Dehydration raises lithium levels",
+    "Salt reduces the dose needed",
+    "Fluids cause tremor",
+    "Salt prevents mania"
+   ],
+   "e": "Low sodium and dehydration cause the kidney to retain lithium."
+  },
+  {
+   "q": "Which diagnosis fits the findings on the MSE?",
+   "o": [
+    "Depression",
+    "Mania",
+    "Schizophrenia",
+    "Delirium"
+   ],
+   "e": "Low mood, flat affect, slow speech and no psychosis point to depression.",
+   "c": "A man sits with his head down, speaks slowly and says he feels 'nothing'. His mood is low, there are no hallucinations and he is fully oriented."
+  },
+  {
+   "q": "What is the most likely cause of this problem?",
+   "o": [
+    "Alcohol withdrawal with delirium tremens",
+    "A urinary tract infection with fever",
+    "Schizophrenia that began in hospital",
+    "A panic attack after the injury"
+   ],
+   "e": "Heavy drinking, confusion on day 3, visual hallucinations, sweating and a fast pulse indicate delirium tremens.",
+   "c": "A man admitted for a leg fracture drinks heavily. On day 3 he is confused, sees insects on the wall, sweats and has a pulse of 120."
+  },
+  {
+   "q": "What is the best action?",
+   "o": [
+    "Give an anticholinergic and reassure him",
+    "Double the dose of haloperidol",
+    "Stop all treatment and discharge him",
+    "Restrain him and observe"
+   ],
+   "e": "Acute dystonia after an antipsychotic responds to an anticholinergic.",
+   "c": "A man started haloperidol two days ago develops a stiff neck turned sharply to one side and cannot straighten it."
+  },
+  {
+   "q": "What is the most likely diagnosis?",
+   "o": [
+    "Delirium due to infection",
+    "Dementia of the Alzheimer type",
+    "Depression with poor sleep",
+    "Schizophrenia in late life"
+   ],
+   "e": "Acute onset in an older patient with infection points to delirium.",
+   "c": "An 80-year-old with a urinary tract infection becomes suddenly confused and agitated in the evening. She was normal on admission."
+  }
+ ],
+ "pairs": [
+  {
+   "t": "Mental health terms and their meaning",
+   "items": [
+    [
+     "Delusion",
+     "A fixed false belief"
+    ],
+    [
+     "Hallucination",
+     "A false perception such as hearing voices"
+    ],
+    [
+     "Affect",
+     "The emotion a nurse observes"
+    ],
+    [
+     "Insight",
+     "Awareness that one is ill"
+    ],
+    [
+     "Denial",
+     "Refusing to accept painful reality"
+    ],
+    [
+     "Projection",
+     "Blaming one's feelings on others"
+    ]
+   ]
+  },
+  {
+   "t": "Drugs and what they treat",
+   "items": [
+    [
+     "Fluoxetine",
+     "Depression"
+    ],
+    [
+     "Lithium",
+     "Bipolar disorder"
+    ],
+    [
+     "Haloperidol",
+     "Psychosis"
+    ],
+    [
+     "Biperiden",
+     "Acute dystonia from antipsychotics"
+    ],
+    [
+     "Thiamine",
+     "Prevents Wernicke's in heavy drinkers"
+    ],
+    [
+     "Diazepam",
+     "Alcohol withdrawal and seizures"
+    ]
+   ]
+  }
+ ]
+}

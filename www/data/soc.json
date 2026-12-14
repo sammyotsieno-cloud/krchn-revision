@@ -1,0 +1,397 @@
+{
+ "title": "Psychology, sociology and communication",
+ "verified": "Draft, December 2026",
+ "source": "Written from standard behavioural and social science teaching for nurses; check against your lecturers' notes.",
+ "notes": [
+  {
+   "h": "Growth and development theories",
+   "why": [
+    "Knowing what is normal at each age lets a nurse judge whether a child, adolescent or older adult is coping, and choose the right way to talk, teach and care."
+   ],
+   "body": [
+    "**Erikson's psychosocial stages** each have a crisis: **trust versus mistrust** (0 to 1 year), **autonomy versus shame and doubt** (1 to 3 years), **initiative versus guilt** (3 to 6), **industry versus inferiority** (6 to 12), **identity versus role confusion** (adolescence), **intimacy versus isolation** (young adult), **generativity versus stagnation** (middle age) and **integrity versus despair** (old age).",
+    "**Piaget's cognitive stages**: **sensorimotor** (0 to 2 years, learning through senses and movement, object permanence), **preoperational** (2 to 7, symbolic play, egocentric thinking), **concrete operational** (7 to 11, logical thinking about real things), **formal operational** (11 and above, abstract thinking).",
+    "**Freud's psychosexual stages**: oral, anal, phallic, latency and genital. **Kohlberg** described moral development from obeying rules to avoid punishment, to following social rules, to personal principles.",
+    "**Nursing use.** A toddler needs to make small choices (autonomy). A school child wants to be useful and to master tasks (industry). An adolescent needs privacy and respect for identity. An older adult reflects on life, and good care helps them find meaning (integrity)."
+   ],
+   "case": "A 2-year-old insists on putting on his own shoes and says 'no' to most requests. The nurse explains to the mother that this is normal autonomy and suggests offering simple choices.",
+   "trap": "Do not mix up Erikson (psychosocial crises) and Piaget (thinking stages). Trust versus mistrust is the first Erikson stage, and sensorimotor is the first Piaget stage."
+  },
+  {
+   "h": "Learning, stress, coping and loss",
+   "why": [
+    "Patients learn health behaviours, react to illness with stress, and grieve losses. A nurse who understands these processes can teach better and support people through hard times."
+   ],
+   "body": [
+    "**Classical conditioning (Pavlov):** a neutral cue becomes linked to a response, which explains why a child cries at the sight of a white coat. **Operant conditioning (Skinner):** behaviour is shaped by rewards (reinforcement) and punishments. **Social learning (Bandura):** people learn by watching and copying role models, so nurses must model good behaviour.",
+    "**Stress** is the body's response to demands. **Selye's general adaptation syndrome** has three stages: **alarm**, **resistance** and **exhaustion**. Coping can be problem-focused (tackling the cause) or emotion-focused (managing feelings). Healthy coping includes talking, exercise and support. Unhealthy coping includes alcohol and withdrawal.",
+    "**Grief.** Kubler-Ross described five reactions to loss: **denial, anger, bargaining, depression and acceptance**. They do not always come in order. Support grieving people by listening, being present, allowing them to cry and not hurrying them. Abnormal grief is prolonged, intense and disabling.",
+    "**Illness behaviour.** The **sick role** (Parsons) excuses a person from normal duties but expects them to want to get well and follow advice. **Stigma** (for example of HIV, TB or mental illness) delays care, so nurses must challenge it.",
+    "**Defence mechanisms** such as denial, regression and projection are common during illness (see the mental health topic)."
+   ],
+   "case": "A man told that he has cancer says 'the laboratory must have mixed up my results' and refuses to discuss treatment. A week later he is angry with the nurses. He is moving through the stages of denial and anger.",
+   "trap": "Grief stages are not a fixed ladder, and a person may move back and forth. Do not tell a grieving person they should be at acceptance by now."
+  },
+  {
+   "h": "Sociology: family, culture and society",
+   "why": [
+    "Health is shaped by the family, community and culture in which people live. A nurse who respects these can plan care that people will accept and follow."
+   ],
+   "body": [
+    "**Family types.** **Nuclear** (parents and children), **extended** (adds grandparents, uncles, aunts), **single-parent**, **polygamous** and **child-headed**. The family is the first unit of care and teaching.",
+    "**Culture** is the learned beliefs, values, customs and practices of a group. **Norms** are expected behaviours, and **values** are what a group regards as important. **Socialisation** is how a person learns the culture, mainly through family, school, peers and media.",
+    "**Social institutions:** family, education, religion, economy and government. **Social stratification** ranks people by wealth, education and status, and poor people have worse health and less access to services.",
+    "**Traditional practices.** Some are helpful (breastfeeding, herbal soothing), some are harmless, and some are harmful (**female genital mutilation**, early marriage, wife inheritance, scarification, uvulectomy and tooth extraction). Nurses show respect, explain the risks, involve elders and report illegal practices.",
+    "**Social determinants of health.** Income, education, housing, water and sanitation, employment, gender and social support all influence health. Reducing poverty and inequality improves health as much as medicine does."
+   ],
+   "case": "A grandmother insists on applying cow dung to a baby's umbilical stump. The nurse listens respectfully, explains the risk of tetanus, offers a safe alternative and shows how to keep the cord clean and dry.",
+   "trap": "Respecting culture does not mean accepting harmful practices. The right approach is to respect the person, explain the harm and offer an alternative."
+  },
+  {
+   "h": "Communication skills",
+   "why": [
+    "Good communication is the basis of nursing. Most complaints, errors and missed treatments come from messages that were not understood."
+   ],
+   "body": [
+    "**The communication process:** sender, message, channel, receiver and **feedback**. Communication can be verbal or non-verbal (tone, facial expression, posture, touch and eye contact), and non-verbal signs often tell more than words.",
+    "**Effective communication.** Greet and introduce yourself, use the language the person understands, keep messages simple, listen actively (sit at the same level, nod, do not interrupt), ask open questions, check understanding by asking the person to repeat, and respect privacy.",
+    "**Barriers.** Noise, language, jargon, anxiety, pain, hearing or sight loss, cultural differences, prejudice, lack of privacy and a nurse in a hurry.",
+    "**Special situations.** With a **child**, get down to their level, use play and simple words. With a **hearing-impaired** person, face them, speak clearly and use writing or an interpreter. With an **interpreter**, speak to the patient, not to the interpreter. With an **angry** person, stay calm and listen. When **breaking bad news**, use the SPIKES steps and give privacy and time.",
+    "**Counselling** is a helping process in which the counsellor listens and guides the client to make their own decision. In HIV testing and counselling, the principles are consent, confidentiality, correct results and connection to care."
+   ],
+   "case": "A nurse explains a drug schedule in medical terms to an older woman who nods but does not understand. The nurse then asks her to explain the schedule back, and discovers the mix-up.",
+   "trap": "Nodding does not mean understanding. Always check by asking the person to repeat in their own words."
+  },
+  {
+   "h": "Behaviour change, community mobilisation and gender",
+   "why": [
+    "Information alone rarely changes behaviour. Nurses who work with communities need to understand motivation, participation and the social barriers behind unhealthy habits."
+   ],
+   "body": [
+    "**Behaviour change models.** The **Health Belief Model** (perceived susceptibility, severity, benefits, barriers, cues to action and self-efficacy) and the **stages of change** (pre-contemplation, contemplation, preparation, action, maintenance) were covered under health promotion and management. Use them to match advice to the person's stage.",
+    "**Community participation.** People support what they help to plan. Steps: **community entry**, **needs assessment** (using meetings, interviews, observation and records), planning with the community, acting together and evaluating. **Participatory rural appraisal (PRA)** tools include mapping, seasonal calendars, transect walks, focus groups and ranking.",
+    "**Advocacy and social mobilisation.** Advocacy aims to influence leaders and policies. Social mobilisation gets groups and networks to act together for a health goal, such as a vaccination campaign.",
+    "**Gender.** Sex is biological and **gender** is the roles society gives to women and men. Gender inequality limits women's decisions about their own health, increases gender-based violence and reduces access to family planning and education. Engage men and boys and support girls' education.",
+    "**Poverty, disability and vulnerability.** Poor people, people with disabilities, older people and orphans face barriers. Equity means giving more help to those with greater need."
+   ],
+   "case": "A village has low latrine coverage. The nurse holds a meeting with elders and women, uses a village map to show where people defecate, lets the community choose solutions and agrees on follow-up. This is participatory community mobilisation.",
+   "trap": "A top-down lecture is rarely enough. Participation, local leaders and practical solutions change behaviour more than information alone."
+  }
+ ],
+ "questions": [
+  {
+   "q": "The first stage of Erikson's psychosocial development is:",
+   "o": [
+    "Trust versus mistrust",
+    "Autonomy versus shame",
+    "Initiative versus guilt",
+    "Industry versus inferiority"
+   ],
+   "e": "Infants learn trust when needs are consistently met."
+  },
+  {
+   "q": "Initiative versus guilt occurs at about:",
+   "o": [
+    "3 to 6 years",
+    "0 to 1 year",
+    "6 to 12 years",
+    "12 to 18 years"
+   ],
+   "e": "Preschoolers explore and plan, and may feel guilty if criticised."
+  },
+  {
+   "q": "Identity versus role confusion is the crisis of:",
+   "o": [
+    "Adolescence",
+    "Infancy",
+    "Old age",
+    "Toddlerhood"
+   ],
+   "e": "Adolescents ask 'who am I?'."
+  },
+  {
+   "q": "In Piaget's theory, object permanence develops in the:",
+   "o": [
+    "Sensorimotor stage",
+    "Preoperational stage",
+    "Concrete operational stage",
+    "Formal operational stage"
+   ],
+   "e": "Infants learn that objects exist when out of sight."
+  },
+  {
+   "q": "Abstract thinking begins in the:",
+   "o": [
+    "Formal operational stage",
+    "Concrete operational stage",
+    "Preoperational stage",
+    "Sensorimotor stage"
+   ],
+   "e": "This appears from about 11 years."
+  },
+  {
+   "q": "A child who cries on seeing a white coat is showing:",
+   "o": [
+    "Classical conditioning",
+    "Operant conditioning",
+    "Social learning",
+    "Insight learning"
+   ],
+   "e": "A neutral cue has been paired with an unpleasant experience."
+  },
+  {
+   "q": "Learning by watching and copying a role model is:",
+   "o": [
+    "Social learning",
+    "Classical conditioning",
+    "Operant conditioning",
+    "Trial and error"
+   ],
+   "e": "This is Bandura's social learning theory."
+  },
+  {
+   "q": "The stages of Selye's general adaptation syndrome are:",
+   "o": [
+    "Alarm, resistance and exhaustion",
+    "Shock, denial and acceptance",
+    "Anger, bargaining and calm",
+    "Fight, flight and freeze"
+   ],
+   "e": "The body mobilises, adapts and then runs out of resources."
+  },
+  {
+   "q": "Which is the FIRST reaction in the Kubler-Ross model of grief?",
+   "o": [
+    "Denial",
+    "Anger",
+    "Bargaining",
+    "Acceptance"
+   ],
+   "e": "The stages are denial, anger, bargaining, depression, acceptance."
+  },
+  {
+   "q": "A grieving person says 'if only I had brought him earlier'. This is mostly:",
+   "o": [
+    "Bargaining",
+    "Acceptance",
+    "Denial",
+    "Depression"
+   ],
+   "e": "Bargaining includes guilt and 'if only' statements."
+  },
+  {
+   "q": "A family of parents and their children only is called:",
+   "o": [
+    "Nuclear",
+    "Extended",
+    "Polygamous",
+    "Blended"
+   ],
+   "e": "Nuclear families have two generations."
+  },
+  {
+   "q": "Learned beliefs, values and customs of a group are called:",
+   "o": [
+    "Culture",
+    "Norms",
+    "Roles",
+    "Status"
+   ],
+   "e": "Culture is learned and shared."
+  },
+  {
+   "q": "Which traditional practice is harmful and illegal in Kenya?",
+   "o": [
+    "Female genital mutilation",
+    "Breastfeeding on demand",
+    "Using herbal tea for a cough",
+    "Naming ceremonies"
+   ],
+   "e": "FGM is banned under the 2011 Act."
+  },
+  {
+   "q": "Which is a social determinant of health?",
+   "o": [
+    "Income and education",
+    "Blood group and eye colour",
+    "Height and shoe size",
+    "Birth month and hair type"
+   ],
+   "e": "Income, housing, education and water strongly shape health."
+  },
+  {
+   "q": "In the communication process, the response of the receiver is:",
+   "o": [
+    "Feedback",
+    "Channel",
+    "Noise",
+    "Encoding"
+   ],
+   "e": "Feedback shows whether the message was understood."
+  },
+  {
+   "q": "Which is a barrier to communication?",
+   "o": [
+    "Use of medical jargon",
+    "Sitting at the same level",
+    "Active listening",
+    "Asking open questions"
+   ],
+   "e": "The patient may not understand technical terms."
+  },
+  {
+   "q": "When using an interpreter, the nurse should:",
+   "o": [
+    "Speak to the patient, not the interpreter",
+    "Speak only to the interpreter",
+    "Avoid eye contact with the patient",
+    "Let the interpreter decide what to say"
+   ],
+   "e": "Keep your attention on the patient."
+  },
+  {
+   "q": "The best way to check that a patient understood is to:",
+   "o": [
+    "Ask them to explain it back",
+    "Ask 'do you understand?' only",
+    "Repeat louder",
+    "Assume they did if they nod"
+   ],
+   "e": "Teach-back reveals gaps."
+  },
+  {
+   "q": "Participatory rural appraisal involves:",
+   "o": [
+    "Members map and analyse their own situation",
+    "A nurse deciding the plan alone in her office",
+    "Only a long questionnaire survey of homes",
+    "A hospital committee meeting once a year"
+   ],
+   "e": "Communities share and analyse their own information."
+  },
+  {
+   "q": "Gender refers to:",
+   "o": [
+    "Roles society gives women and men",
+    "Biological differences between the sexes",
+    "Differences in blood group between people",
+    "Differences in age between people"
+   ],
+   "e": "Sex is biological, gender is social."
+  },
+  {
+   "q": "Which first step comes before a community needs assessment?",
+   "o": [
+    "Community entry",
+    "Evaluation",
+    "Reporting",
+    "Budgeting"
+   ],
+   "e": "Meet leaders and build trust first."
+  },
+  {
+   "q": "A toddler says 'no' to everything and wants to dress himself. This shows:",
+   "o": [
+    "Normal autonomy at this age",
+    "A behaviour disorder",
+    "Poor parenting",
+    "Attention seeking"
+   ],
+   "e": "Offer simple choices and praise.",
+   "c": "A 2-year-old insists on putting on his own shoes and says 'no' to most requests. His mother is worried."
+  },
+  {
+   "q": "What is the best approach?",
+   "o": [
+    "Listen, explain the risk and offer an alternative",
+    "Forbid it firmly and report her to the chief",
+    "Ignore the practice to keep the peace",
+    "Laugh at her beliefs in front of the family"
+   ],
+   "e": "Respect the person, explain the harm and offer an alternative.",
+   "c": "A grandmother applies cow dung to a newborn's umbilical stump."
+  },
+  {
+   "q": "Which grief stage is the man showing when he is angry with the nurses?",
+   "o": [
+    "Anger",
+    "Acceptance",
+    "Denial",
+    "Bargaining"
+   ],
+   "e": "Anger is often directed at carers.",
+   "c": "A man told he has cancer first denied the result, and now shouts at the nurses."
+  },
+  {
+   "q": "What is the nurse doing that shows good communication?",
+   "o": [
+    "Using teach-back to check understanding",
+    "Talking faster so the visit ends sooner",
+    "Using more medical terms to sound clear",
+    "Ending the visit early to save time"
+   ],
+   "e": "Asking the person to repeat shows if the message was understood.",
+   "c": "A nurse explains a drug schedule to an older woman, then asks her to explain it back."
+  }
+ ],
+ "pairs": [
+  {
+   "t": "Erikson stages and ages",
+   "items": [
+    [
+     "Trust versus mistrust",
+     "Infancy"
+    ],
+    [
+     "Autonomy versus shame",
+     "Toddler years"
+    ],
+    [
+     "Initiative versus guilt",
+     "Preschool"
+    ],
+    [
+     "Industry versus inferiority",
+     "School age"
+    ],
+    [
+     "Identity versus confusion",
+     "Adolescence"
+    ],
+    [
+     "Integrity versus despair",
+     "Old age"
+    ]
+   ]
+  },
+  {
+   "t": "Theory and its key idea",
+   "items": [
+    [
+     "Pavlov",
+     "Classical conditioning"
+    ],
+    [
+     "Skinner",
+     "Operant conditioning"
+    ],
+    [
+     "Bandura",
+     "Social learning"
+    ],
+    [
+     "Piaget",
+     "Cognitive stages"
+    ],
+    [
+     "Kubler-Ross",
+     "Stages of grief"
+    ],
+    [
+     "Selye",
+     "Alarm, resistance, exhaustion"
+    ]
+   ]
+  }
+ ]
+}

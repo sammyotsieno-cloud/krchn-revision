@@ -61,6 +61,11 @@ function icon(id,size){
     phc:'<path d="M7 25 24 9l17 16v14H7z" fill="#fff"/><path d="M24 24v10M19 29h10" stroke="'+c+'" stroke-width="3.500" stroke-linecap="round"/>',
     env:'<path d="M24 8q13 15 13 24a13 13 0 0 1-26 0q0-9 13-24z" fill="#fff"/>',
     ncd:heart,
+    ment:'<circle cx="18" cy="22" r="8" fill="#fff"/><circle cx="30" cy="22" r="8" fill="#fff"/><rect x="20" y="28" width="8" height="10" rx="3" fill="#fff"/>',
+    nut:'<path d="M24 16c-8-5-15 1-12 11 2 8 8 12 12 9 4 3 10-1 12-9 3-10-4-16-12-11z" fill="#fff"/><path d="M24 15c0-4 2-7 6-8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>',
+    soc:'<circle cx="17" cy="18" r="5" fill="#fff"/><circle cx="31" cy="18" r="5" fill="#fff"/><path d="M8 38c0-8 4-11 9-11s9 3 9 11zM22 38c0-8 4-11 9-11s9 3 9 11z" fill="#fff"/>',
+    res:'<circle cx="21" cy="21" r="9" fill="none" stroke="#fff" stroke-width="4"/><path d="M28 28l10 10" stroke="#fff" stroke-width="5" stroke-linecap="round"/>',
+    law:'<path d="M24 9v30M14 39h20M24 14H12M24 14h12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M8 26l4-12 4 12a4.500 4.500 0 0 1-8 0zM32 26l4-12 4 12a4.500 4.500 0 0 1-8 0z" fill="#fff"/>',
     mgt:'<rect x="12" y="11" width="24" height="29" rx="4" fill="#fff"/><rect x="18" y="8" width="12" height="7" rx="3" fill="rgba(0,0,0,.25)"/><path d="M17 23h14M17 29h14M17 35h8" stroke="'+c+'" stroke-width="2.500" stroke-linecap="round"/>'
   };
   return '<svg class="ticon" width="'+size+'" height="'+size+'" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="'+c+'"/>'+(g[id]||heart)+'</svg>';

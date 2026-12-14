@@ -1,0 +1,424 @@
+{
+ "title": "Research and health information",
+ "verified": "Draft, December 2026",
+ "source": "Written from standard nursing research teaching; check against your lecturers' notes.",
+ "notes": [
+  {
+   "h": "The research process",
+   "why": [
+    "Research turns a question into evidence. Nurses read studies, collect data in clinics and use evidence to improve care, so the steps and the language of research appear in every examination."
+   ],
+   "body": [
+    "**Research** is a systematic search for answers to a question. The main steps are: **identify the problem**, **review the literature**, state the **objectives or hypothesis**, choose the **design and methods**, define the **population and sample**, **collect data**, **analyse**, **interpret and present** the findings, and **disseminate** them so they are used.",
+    "**Research problem and question.** A good problem is important, specific and researchable. The **purpose** says why, the **objectives** say exactly what will be done (use measurable verbs such as determine, describe, compare), and a **hypothesis** is a testable prediction.",
+    "**Hypotheses.** The **null hypothesis (H0)** states there is no difference or relationship. The **alternative hypothesis** states there is. A study tries to find evidence to reject the null.",
+    "**Variables.** The **independent variable** is the cause or exposure (for example, smoking). The **dependent variable** is the effect or outcome (for example, lung disease). A **confounding variable** is linked to both and can mislead.",
+    "**Literature review** shows what is already known, prevents duplication and sharpens the question. Sources should be recent, relevant and reliable, and every source must be cited."
+   ],
+   "case": "A nurse wants to know whether handwashing training reduces diarrhoea in her ward. Handwashing training is the independent variable and the number of diarrhoea cases is the dependent variable. The null hypothesis states that the training makes no difference.",
+   "trap": "Do not swap independent and dependent variables. The independent variable is what is changed or exposed, and the dependent variable is what is measured as the result."
+  },
+  {
+   "h": "Research designs and data collection",
+   "why": [
+    "The design decides what a study can prove. Choosing the wrong design is the commonest reason a study cannot answer its own question."
+   ],
+   "body": [
+    "**Quantitative research** uses numbers and statistics to measure and test. **Qualitative research** explores experiences, meanings and opinions in words, using interviews, focus groups and observation.",
+    "**Designs.** **Descriptive** studies describe a situation and include the cross-sectional survey. **Analytical** studies compare groups: case-control and cohort. **Experimental** designs, such as the randomised controlled trial, test an intervention with a control group. **Quasi-experimental** designs lack random allocation.",
+    "**Data collection tools.** A **questionnaire** is written and can be self-administered. An **interview** is spoken, either structured or open. A **focus group discussion (FGD)** brings together about 6 to 12 people with a facilitator to discuss a topic. **Observation** watches behaviour using a checklist. **Records review** uses existing documents.",
+    "**Pilot study.** A small trial run of the tools on a few people who are not in the main study, to test clarity, time and feasibility.",
+    "**Validity** is whether a tool measures what it is meant to measure. **Reliability** is whether it gives consistent results when repeated.",
+    "**Bias** is a systematic error. **Selection bias** comes from how participants are chosen. **Recall bias** comes from poor memory of past events. **Interviewer bias** comes from the way questions are asked."
+   ],
+   "case": "A researcher wants to explore why women in a village avoid facility delivery. She chooses focus group discussions with mothers, because the aim is to understand reasons and feelings, not to count numbers.",
+   "trap": "Reliability and validity are not the same. A scale that is always 2 kg off is reliable (consistent) but not valid (accurate)."
+  },
+  {
+   "h": "Sampling and sample size",
+   "why": [
+    "A study cannot include everyone. A good sample lets you apply results to the whole population, and a poor one misleads."
+   ],
+   "body": [
+    "**Population** is everyone the study concerns. The **sampling frame** is the list from which the sample is drawn. A **sample** is the part chosen. **Representative** means the sample reflects the population.",
+    "**Probability sampling** gives each member a known chance of selection: **simple random**, **systematic**, **stratified** and **cluster** sampling (see epidemiology). **Non-probability sampling** does not: **convenience**, **purposive** (the researcher picks people with certain features, common in qualitative research), **quota** and **snowball** (participants lead to others, useful for hidden groups).",
+    "**Sample size.** A larger sample reduces random error. It depends on the expected proportion, the precision wanted (margin of error) and the confidence level. Use a formula such as Fisher's or a calculator and add an allowance for non-response.",
+    "**Inclusion and exclusion criteria** state who can and cannot join the study."
+   ],
+   "case": "A study of injecting drug users, a hidden group, asks each participant to introduce others in the same group. This is snowball sampling, a non-probability method.",
+   "trap": "Convenience sampling is easy but biased and cannot be generalised. Random methods are needed to generalise results."
+  },
+  {
+   "h": "Analysis, statistics and presenting findings",
+   "why": [
+    "Numbers must be understood before they can be trusted. A few statistical ideas, p-values and confidence intervals in particular, are tested again and again."
+   ],
+   "body": [
+    "**Types of data.** **Nominal** (categories with no order: sex, blood group), **ordinal** (ordered categories: mild, moderate, severe), **interval** (equal steps with no true zero: temperature in degrees Celsius) and **ratio** (equal steps with a true zero: weight, height, age).",
+    "**Descriptive statistics** summarise: mean, median, mode, range and standard deviation. **Inferential statistics** draw conclusions about a population from a sample.",
+    "**p-value.** The probability of getting the observed result if the null hypothesis were true. By convention **p below 0.05** is called statistically significant and the null hypothesis is rejected. Significance does not mean the difference is important in practice.",
+    "**Confidence interval (CI).** A range likely to contain the true value. A **95% CI** means that if the study were repeated many times, about 95% of such intervals would contain the true value. A CI for a risk ratio that includes 1 means no significant difference.",
+    "**Common tests.** The **chi-square test** compares proportions in categories. The **t-test** compares two means. **Correlation** measures the strength of a relationship between two measurements.",
+    "**Presenting results.** Use tables, bar charts, histograms, line graphs and pie charts that are clearly labelled. **Writing a report:** title, abstract, introduction, methods, results, discussion, conclusion and recommendations, and references."
+   ],
+   "case": "A trial finds that a new dressing heals wounds in 8 days against 10 days for the old one, with p = 0.03. The result is statistically significant, so the null hypothesis of no difference is rejected.",
+   "trap": "A p-value above 0.05 does not prove there is no effect. It only means the study did not find enough evidence of one."
+  },
+  {
+   "h": "Research ethics and approval",
+   "why": [
+    "Research involves real people who may be harmed. Ethical rules protect participants and the honesty of science, and a study without approval cannot be published."
+   ],
+   "body": [
+    "**Core principles.** **Respect for persons** (voluntary participation and informed consent), **beneficence** (benefits outweigh risks and do no harm), and **justice** (fair selection and sharing of benefits). Also **confidentiality** and **anonymity**.",
+    "**Informed consent** requires the participant to be told the purpose, procedures, risks, benefits and their right to refuse or withdraw at any time without penalty, to understand this and to agree voluntarily. For children, a parent or guardian consents and the child gives **assent**.",
+    "**Vulnerable groups** (children, prisoners, pregnant women, people with mental illness) need extra protection.",
+    "**Approval in Kenya.** A research ethics committee, such as an institutional review board, reviews the protocol, and a research licence is obtained from the **National Commission for Science, Technology and Innovation (NACOSTI)**. Many studies also need permission from the county or the facility.",
+    "**The Declaration of Helsinki** guides ethical medical research on people. **Plagiarism** (using others' work without credit) and falsifying data are misconduct. Cite sources using a recognised style such as Vancouver or APA."
+   ],
+   "case": "A nurse collecting data in a clinic tells each mother that taking part is voluntary, that names will not be recorded and that refusing will not change her care. A mother declines and is still treated normally.",
+   "trap": "Anonymity (no name can be linked) and confidentiality (information is protected) are different. Also, a participant may withdraw at any time without giving a reason."
+  },
+  {
+   "h": "Health information systems and evidence-based practice",
+   "why": [
+    "Good decisions need good data. Nurses fill registers and reports every day and are expected to use evidence in the care they give."
+   ],
+   "body": [
+    "**Health management information system (HMIS).** Facilities record data in registers and tally sheets, summarise it in monthly reports and send it to the county and national level through **DHIS2**. Good data are **accurate, complete, timely and consistent**. Data quality is checked by comparing registers with reports.",
+    "**Uses of health information:** planning, monitoring, resource allocation, detecting outbreaks, evaluating programmes and accountability.",
+    "**Evidence-based practice** combines the best research evidence, clinical expertise and the patient's values. Steps: **ask** a clear question, **acquire** the evidence, **appraise** its quality, **apply** it, and **assess** the result.",
+    "**Levels of evidence** from strongest to weakest: systematic reviews and meta-analyses, randomised controlled trials, cohort studies, case-control studies, case series and reports, then expert opinion.",
+    "**Dissemination** shares results through reports, journals, conferences and feedback to the community and policy makers."
+   ],
+   "case": "A nurse reads that early skin-to-skin contact improves breastfeeding, a systematic review of many trials. After checking that it suits her ward, she introduces it and measures how many mothers breastfeed within the first hour.",
+   "trap": "A single case report or an expert's opinion is the weakest level of evidence, and a systematic review of trials is among the strongest."
+  }
+ ],
+ "questions": [
+  {
+   "q": "The first step in the research process is to:",
+   "o": [
+    "Identify the research problem",
+    "Collect the data in the field",
+    "Write up the final report",
+    "Choose the sample for the study"
+   ],
+   "e": "Everything else depends on a clear problem."
+  },
+  {
+   "q": "A prediction that can be tested is a:",
+   "o": [
+    "Hypothesis",
+    "Conclusion",
+    "Variable",
+    "Sample"
+   ],
+   "e": "A hypothesis states an expected relationship."
+  },
+  {
+   "q": "The null hypothesis states that:",
+   "o": [
+    "There is no difference or relationship",
+    "There is a large difference between groups",
+    "The sample was chosen with bias",
+    "The study breaks ethical rules"
+   ],
+   "e": "The study seeks evidence to reject it."
+  },
+  {
+   "q": "The independent variable is the:",
+   "o": [
+    "Cause or exposure",
+    "Outcome measured",
+    "Sample size",
+    "Source of bias"
+   ],
+   "e": "It is the factor that is changed or exposed."
+  },
+  {
+   "q": "Smoking and lung cancer: lung cancer is the:",
+   "o": [
+    "Dependent variable",
+    "Independent variable",
+    "Confounder",
+    "Hypothesis"
+   ],
+   "e": "It is the outcome being measured."
+  },
+  {
+   "q": "Research that explores experiences and opinions in words is:",
+   "o": [
+    "Qualitative",
+    "Quantitative",
+    "Experimental",
+    "Cross-sectional"
+   ],
+   "e": "Interviews and focus groups are typical tools."
+  },
+  {
+   "q": "A focus group discussion usually has about:",
+   "o": [
+    "6 to 12 people",
+    "1 person",
+    "30 to 40 people",
+    "100 people"
+   ],
+   "e": "Small enough for everyone to speak."
+  },
+  {
+   "q": "A pilot study is done to:",
+   "o": [
+    "Test the tools and procedures",
+    "Prove the main hypothesis",
+    "Replace the main study",
+    "Obtain ethical approval"
+   ],
+   "e": "Pilot participants are not in the main study."
+  },
+  {
+   "q": "A tool that gives consistent results when repeated is:",
+   "o": [
+    "Reliable",
+    "Valid",
+    "Biased",
+    "Random"
+   ],
+   "e": "Reliability is consistency."
+  },
+  {
+   "q": "Poor memory of past events causes:",
+   "o": [
+    "Recall bias",
+    "Selection bias",
+    "Interviewer bias",
+    "Sampling error"
+   ],
+   "e": "Cases remember exposure differently from controls."
+  },
+  {
+   "q": "Participants who introduce other participants is:",
+   "o": [
+    "Snowball sampling",
+    "Stratified sampling",
+    "Systematic sampling",
+    "Cluster sampling"
+   ],
+   "e": "It is useful for hidden groups."
+  },
+  {
+   "q": "Which is a probability sampling method?",
+   "o": [
+    "Simple random sampling",
+    "Convenience sampling",
+    "Purposive sampling",
+    "Quota sampling"
+   ],
+   "e": "Each member has a known chance of selection."
+  },
+  {
+   "q": "Blood group is an example of which type of data?",
+   "o": [
+    "Nominal",
+    "Ordinal",
+    "Interval",
+    "Ratio"
+   ],
+   "e": "Categories without order."
+  },
+  {
+   "q": "Mild, moderate and severe pain are:",
+   "o": [
+    "Ordinal data",
+    "Nominal data",
+    "Ratio data",
+    "Interval data"
+   ],
+   "e": "The categories have an order, but the gaps are not equal."
+  },
+  {
+   "q": "A p-value of 0.03 is usually interpreted as:",
+   "o": [
+    "Statistically significant",
+    "Not significant",
+    "Proving no effect",
+    "A mistake"
+   ],
+   "e": "p below 0.05 is the conventional cut-off."
+  },
+  {
+   "q": "A risk ratio with a 95% confidence interval of 0.8 to 1.4 means:",
+   "o": [
+    "No significant difference, as the interval includes 1",
+    "A significant increase in risk of the outcome",
+    "A significant reduction in risk of the outcome",
+    "The study must have been done wrongly"
+   ],
+   "e": "An interval that includes 1 is not significant."
+  },
+  {
+   "q": "Which test compares the proportions in categories?",
+   "o": [
+    "Chi-square test",
+    "t-test",
+    "Correlation",
+    "Range"
+   ],
+   "e": "The t-test compares means."
+  },
+  {
+   "q": "Informed consent includes all of these EXCEPT:",
+   "o": [
+    "Forcing participation",
+    "Explaining risks",
+    "Explaining benefits",
+    "The right to withdraw"
+   ],
+   "e": "Consent must be voluntary."
+  },
+  {
+   "q": "Research licences in Kenya are issued by:",
+   "o": [
+    "NACOSTI",
+    "KEMSA",
+    "The Ministry of Roads",
+    "KEBS"
+   ],
+   "e": "The National Commission for Science, Technology and Innovation."
+  },
+  {
+   "q": "The DHIS2 is used to:",
+   "o": [
+    "Collect and report routine health data",
+    "Order drugs from the central store",
+    "Pay hospital bills for patients",
+    "Train nurses in the county"
+   ],
+   "e": "Facilities enter monthly reports into it."
+  },
+  {
+   "q": "Which is the strongest level of evidence?",
+   "o": [
+    "Systematic review of randomised trials",
+    "A senior doctor's expert opinion",
+    "A single case report from one ward",
+    "A personal experience from practice"
+   ],
+   "e": "Combining several good trials gives the strongest evidence."
+  },
+  {
+   "q": "Which is the correct order of evidence-based practice?",
+   "o": [
+    "Ask, acquire, appraise, apply, assess",
+    "Apply, ask, assess, acquire, appraise",
+    "Assess, apply, ask, acquire, appraise",
+    "Acquire, assess, ask, apply, appraise"
+   ],
+   "e": "Start with a clear question."
+  },
+  {
+   "q": "Which design is suitable for this aim?",
+   "o": [
+    "Focus group discussions with mothers",
+    "A randomised controlled trial",
+    "A cohort study",
+    "A laboratory test"
+   ],
+   "e": "Qualitative methods explore reasons and feelings.",
+   "c": "A researcher wants to understand why women in a village avoid delivering in health facilities."
+  },
+  {
+   "q": "Which variable is the dependent variable?",
+   "o": [
+    "Number of diarrhoea cases",
+    "The handwashing training",
+    "The ward",
+    "The nurse"
+   ],
+   "e": "It is the outcome that is measured.",
+   "c": "A nurse wants to know whether handwashing training reduces diarrhoea cases on her ward."
+  },
+  {
+   "q": "What is the correct interpretation?",
+   "o": [
+    "The difference is statistically significant",
+    "There is no difference between dressings",
+    "The study results are not valid",
+    "The result is due to chance alone"
+   ],
+   "e": "p below 0.05 is significant.",
+   "c": "A trial shows a new dressing heals wounds in 8 days and the old one in 10 days, p = 0.03."
+  },
+  {
+   "q": "What should the nurse do?",
+   "o": [
+    "Respect her refusal and treat her normally",
+    "Ask her to explain her reasons in writing",
+    "Stop her care until she agrees",
+    "Record her name as a refusal"
+   ],
+   "e": "Refusal must not affect care.",
+   "c": "A mother declines to take part in a clinic study after the nurse explains it."
+  }
+ ],
+ "pairs": [
+  {
+   "t": "Research terms and meaning",
+   "items": [
+    [
+     "Hypothesis",
+     "A testable prediction"
+    ],
+    [
+     "Independent variable",
+     "The cause or exposure"
+    ],
+    [
+     "Dependent variable",
+     "The outcome measured"
+    ],
+    [
+     "Reliability",
+     "Consistent results"
+    ],
+    [
+     "Validity",
+     "Measures what it should"
+    ],
+    [
+     "Confounder",
+     "Linked to both exposure and outcome"
+    ]
+   ]
+  },
+  {
+   "t": "Sampling and data types",
+   "items": [
+    [
+     "Snowball",
+     "Participants refer others"
+    ],
+    [
+     "Purposive",
+     "Chosen for specific features"
+    ],
+    [
+     "Nominal",
+     "Categories with no order"
+    ],
+    [
+     "Ordinal",
+     "Ordered categories"
+    ],
+    [
+     "Ratio",
+     "Has a true zero"
+    ],
+    [
+     "p below 0.05",
+     "Statistically significant"
+    ]
+   ]
+  }
+ ]
+}

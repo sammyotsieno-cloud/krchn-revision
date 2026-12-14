@@ -1,0 +1,412 @@
+{
+ "title": "Nutrition and community nutrition",
+ "verified": "Draft, December 2026",
+ "source": "Written from WHO and Kenya nutrition teaching; check numbers against your lecturers' notes.",
+ "notes": [
+  {
+   "h": "Nutrients, energy and the balanced diet",
+   "why": [
+    "Food is the first medicine. Most community health problems, from anaemia to infection to poor growth, are tied to what people eat, so a nurse needs to know what each nutrient does and where to find it cheaply."
+   ],
+   "body": [
+    "**Macronutrients** give energy. **Carbohydrates** give 4 kcal per gram (ugali, rice, bread, sweet potato). **Proteins** give 4 kcal per gram and build and repair the body (meat, fish, eggs, milk, beans, groundnuts). **Fats** give 9 kcal per gram, more than double, and carry vitamins A, D, E and K.",
+    "**Micronutrients** are needed in tiny amounts but are essential: vitamins and minerals such as iron, iodine, zinc and vitamin A. **Water** and **fibre** also matter.",
+    "**Balanced diet.** A meal should combine energy foods (staples), body-building foods (proteins) and protective foods (fruits and vegetables), with enough water. Local examples: ugali with sukuma wiki and beans, or rice with fish and a fruit.",
+    "**Dietary habits.** Eat a variety, keep fats and sugar low, limit salt to under 5 g a day, and avoid overcooking vegetables, which destroys vitamin C and folate."
+   ],
+   "case": "A mother asks what to feed her child cheaply. The nurse suggests ugali, beans, sukuma wiki and a fruit such as a mango or orange: an energy food, a body-building food and protective foods in one meal.",
+   "trap": "Fats give 9 kcal per gram while carbohydrates and proteins give 4. The exam often asks which nutrient is most energy-dense."
+  },
+  {
+   "h": "Assessing nutritional status",
+   "why": [
+    "Before treating malnutrition you must measure it. Simple tools such as MUAC and the growth chart allow a nurse or community health promoter to find children at risk in minutes."
+   ],
+   "body": [
+    "**BMI** is weight in kg divided by height in metres squared. For adults: below 18.5 underweight, 18.5 to 24.9 normal, 25 to 29.9 overweight, and 30 or more obese.",
+    "**Children.** **Weight-for-height** shows **wasting** (acute malnutrition). **Height-for-age** shows **stunting** (chronic malnutrition). **Weight-for-age** shows **underweight** (either). A Z-score below -2 is moderate and below -3 is severe.",
+    "**MUAC** (mid-upper arm circumference) in children aged 6 to 59 months: **below 11.5 cm is severe acute malnutrition**, **11.5 to under 12.5 cm is moderate** and 12.5 cm or more is normal. Bilateral pitting oedema means severe acute malnutrition whatever the MUAC.",
+    "**Other tools.** The growth chart, a 24-hour food recall, a food frequency questionnaire, clinical signs (pallor, hair changes, oedema, skin) and laboratory tests such as haemoglobin."
+   ],
+   "case": "A 14-month-old has a MUAC of 11.2 cm, a good appetite, no oedema and is alert. This is severe acute malnutrition without complications, and she can be treated at home with RUTF and weekly review.",
+   "trap": "Wasting, stunting and underweight are three different things. Stunting is low height-for-age and means long-term deprivation."
+  },
+  {
+   "h": "Micronutrient deficiencies",
+   "why": [
+    "Hidden hunger from missing vitamins and minerals harms millions of children, and each deficiency has a classic sign the examiner loves to test."
+   ],
+   "body": [
+    "**Vitamin A.** Night blindness, then dry eyes, **Bitot's spots** and corneal ulcers (xerophthalmia), plus more infections. Sources: liver, eggs, milk, orange fruit, dark green leaves and orange-fleshed sweet potato. Supplement children every 6 months from 6 to 59 months.",
+    "**Iron.** Anaemia: pallor, tiredness, poor concentration. Sources: meat, liver, beans, dark green leaves. Vitamin C helps absorption and tea reduces it. Give iron to pregnant women.",
+    "**Iodine.** Goitre in children and adults, and cretinism and brain damage when a mother is deficient in pregnancy. Prevent with **iodised salt**.",
+    "**Vitamin D.** Rickets in children (bowed legs, swollen wrists) and osteomalacia in adults. Sources: sunlight, fish, eggs.",
+    "**Vitamin C.** Scurvy: bleeding gums, poor wound healing. **Thiamine (B1)**: beriberi. **Niacin (B3)**: pellagra with dermatitis, diarrhoea and dementia, common where maize is the staple. **Zinc**: poor growth, diarrhoea. **Folate**: neural tube defects and megaloblastic anaemia.",
+    "**Food fortification** adds nutrients to common foods such as maize flour, wheat flour, oil and salt, reaching people without changing their habits."
+   ],
+   "case": "A child in a dry area cannot see well at dusk and has white foamy patches on the white of the eye. The nurse gives a high dose of vitamin A, counsels the family on foods and refers.",
+   "trap": "Do not mix up the deficiency diseases: night blindness is vitamin A, goitre iodine, rickets vitamin D, scurvy vitamin C, pellagra niacin."
+  },
+  {
+   "h": "Infant and young child feeding",
+   "why": [
+    "The first two years decide a child's growth and brain for life. Getting feeding right is one of the cheapest and most effective child survival measures."
+   ],
+   "body": [
+    "**Breastfeed within the first hour** and give **exclusive breastfeeding for 6 months**, which means only breast milk with no water, porridge or formula. Continue breastfeeding with complementary food up to **2 years or beyond**.",
+    "**Complementary feeding** starts at **6 months** with thick, varied foods. **6 to 8 months:** 2 to 3 meals a day plus breastfeeding. **9 to 23 months:** 3 to 4 meals plus 1 to 2 snacks. Add foods one at a time, include animal-source foods, and feed actively and patiently (responsive feeding).",
+    "**Hygiene.** Wash hands, use a clean cup and spoon, and avoid feeding bottles, which are difficult to clean.",
+    "**Baby-friendly hospital initiative.** Its 10 steps support breastfeeding: policy, trained staff, antenatal education, skin-to-skin and early feeding, rooming-in and no formula or dummies without a reason.",
+    "**Breast milk substitutes.** Kenya regulates their marketing under the Breast Milk Substitutes (Regulation and Control) Act, 2012. **HIV.** A mother on ART with good adherence is advised to breastfeed exclusively for 6 months."
+   ],
+   "case": "A mother of a 7-month-old gives only thin porridge three times a day. The nurse advises thicker porridge enriched with groundnut paste, mashed beans, egg, vegetables and fruit, with continued breastfeeding.",
+   "trap": "Thin watery porridge fills a baby's small stomach but gives too little energy and protein. Also, exclusive breastfeeding means no water at all."
+  },
+  {
+   "h": "Managing malnutrition and nutrition programmes",
+   "why": [
+    "Malnutrition underlies almost half of child deaths. Knowing who to treat at home and who to admit is life-saving."
+   ],
+   "body": [
+    "**Acute malnutrition types.** **Marasmus** is severe wasting with an old-man face and no oedema. **Kwashiorkor** has bilateral pitting oedema, skin and hair changes and a swollen belly. **Marasmic kwashiorkor** has both.",
+    "**SAM without complications** (good appetite, alert, no oedema or only mild): treat at home with **RUTF** (ready-to-use therapeutic food) and review weekly. **SAM with complications** (no appetite, vomiting, oedema, fever, convulsions, severe anaemia, dehydration): admit.",
+    "**Inpatient phases.** **Stabilisation** uses **F-75** to treat hypoglycaemia, hypothermia, infection and dehydration (ReSoMal oral fluids). **Transition** gradually raises energy. **Rehabilitation** uses **F-100** or RUTF for catch-up growth. Give antibiotics, vitamin A, folic acid and treat malaria.",
+    "**Moderate acute malnutrition (MAM)** is treated with supplementary feeding, counselling and follow-up.",
+    "**Community programmes.** Integrated management of acute malnutrition (IMAM), growth monitoring and promotion, vitamin A and deworming, school feeding, food fortification and nutrition education. **Food security** has four pillars: availability, access, utilisation and stability."
+   ],
+   "case": "A 2-year-old with swollen feet, sores on the legs and thin hair has no appetite and vomits. He has kwashiorkor with complications and is admitted for F-75 feeds, antibiotics and careful monitoring.",
+   "trap": "Do not give a large amount of fluid or a high-protein diet at first to a severely malnourished child. Start with F-75 in small, frequent amounts and give IV fluids only for shock."
+  },
+  {
+   "h": "Nutrition across life and food safety",
+   "why": [
+    "Needs change with age and illness. A nurse advises pregnant women, people with chronic disease and older adults, and also protects families from foodborne illness."
+   ],
+   "body": [
+    "**Pregnancy and lactation.** Extra energy is needed, about 350 kcal a day in the second and third trimesters and about 500 kcal a day when breastfeeding, plus iron, folic acid, iodine and fluids.",
+    "**Adolescents** need extra iron (especially girls), calcium and energy for growth. **Older adults** need fewer calories but the same protein and nutrients, fibre and fluids.",
+    "**Chronic disease diets.** Hypertension: limit salt and eat fruit and vegetables. Diabetes: regular meals of complex carbohydrates, less sugar, and weight control. Kidney disease: individualised protein and fluid limits.",
+    "**People with HIV and TB** have higher needs and are prone to weight loss, so assess nutrition at every visit and give supplementary food where needed.",
+    "**Food safety.** Wash hands, separate raw and cooked food, cook thoroughly (core temperature at least 70 C), keep food at safe temperatures and use clean water. Store grains dry to avoid **aflatoxin** from mould."
+   ],
+   "case": "A breastfeeding mother of a 4-month-old asks if she should eat less to regain her figure. The nurse explains that she needs more food, not less, with extra energy, protein, fruit and vegetables, and plenty of fluids.",
+   "trap": "Breastfeeding women need more energy than pregnant women do in the second trimester. And older adults need fewer calories but not less protein."
+  }
+ ],
+ "questions": [
+  {
+   "q": "Which nutrient gives the most energy per gram?",
+   "o": [
+    "Fat",
+    "Carbohydrate",
+    "Protein",
+    "Fibre"
+   ],
+   "e": "Fat gives 9 kcal per gram. Carbohydrate and protein give 4."
+  },
+  {
+   "q": "Which food group mainly builds and repairs the body?",
+   "o": [
+    "Proteins",
+    "Starches",
+    "Fats",
+    "Sugars"
+   ],
+   "e": "Proteins from meat, fish, eggs, milk and beans build and repair tissue."
+  },
+  {
+   "q": "An adult has a BMI of 27. This is classified as:",
+   "o": [
+    "Overweight",
+    "Normal weight",
+    "Obese",
+    "Underweight"
+   ],
+   "e": "25 to 29.9 is overweight."
+  },
+  {
+   "q": "Low height-for-age in a child is called:",
+   "o": [
+    "Stunting",
+    "Wasting",
+    "Underweight",
+    "Obesity"
+   ],
+   "e": "Stunting reflects chronic malnutrition."
+  },
+  {
+   "q": "A MUAC below what value in a child aged 6 to 59 months indicates SAM?",
+   "o": [
+    "11.5 cm",
+    "13.5 cm",
+    "12.5 cm",
+    "10.0 cm"
+   ],
+   "e": "Below 11.5 cm is severe, 11.5 to under 12.5 cm is moderate."
+  },
+  {
+   "q": "Bitot's spots are a sign of deficiency of:",
+   "o": [
+    "Vitamin A",
+    "Vitamin C",
+    "Vitamin D",
+    "Iodine"
+   ],
+   "e": "Foamy white spots on the conjunctiva occur in vitamin A deficiency."
+  },
+  {
+   "q": "Goitre is mainly prevented by:",
+   "o": [
+    "Iodised salt",
+    "Vitamin A capsules",
+    "Iron tablets",
+    "Zinc syrup"
+   ],
+   "e": "Iodine is added to salt."
+  },
+  {
+   "q": "Bowed legs and swollen wrists in a toddler suggest:",
+   "o": [
+    "Rickets",
+    "Scurvy",
+    "Beriberi",
+    "Pellagra"
+   ],
+   "e": "Rickets results from a shortage of vitamin D or calcium."
+  },
+  {
+   "q": "Pellagra, common in maize-eating communities, is caused by lack of:",
+   "o": [
+    "Niacin",
+    "Thiamine",
+    "Folate",
+    "Riboflavin"
+   ],
+   "e": "The three Ds: dermatitis, diarrhoea and dementia."
+  },
+  {
+   "q": "Which substance reduces iron absorption?",
+   "o": [
+    "Tea taken with the meal",
+    "Vitamin C",
+    "Meat in the same meal",
+    "Orange juice"
+   ],
+   "e": "Tannins in tea bind iron."
+  },
+  {
+   "q": "Exclusive breastfeeding is recommended for the first:",
+   "o": [
+    "6 months",
+    "4 months",
+    "2 months",
+    "12 months"
+   ],
+   "e": "Nothing but breast milk, not even water, for 6 months."
+  },
+  {
+   "q": "Complementary feeding for an infant should start at:",
+   "o": [
+    "6 months",
+    "2 months",
+    "4 months",
+    "9 months"
+   ],
+   "e": "Start thick, varied foods at 6 months with continued breastfeeding."
+  },
+  {
+   "q": "Meal frequency for a child aged 9 to 23 months is:",
+   "o": [
+    "3 to 4 meals plus 1 to 2 snacks",
+    "1 meal a day",
+    "2 meals and no snacks",
+    "6 meals and no breast milk"
+   ],
+   "e": "Add snacks as needed and continue breastfeeding."
+  },
+  {
+   "q": "The Kenyan law that regulates marketing of infant formula is the:",
+   "o": [
+    "The Breast Milk Substitutes Act, 2012",
+    "The Public Health Act of 1921 only",
+    "The Children Act of 1930 only",
+    "The Food Hygiene Act of 1984"
+   ],
+   "e": "The BMS Act aims to protect breastfeeding."
+  },
+  {
+   "q": "Which sign is typical of kwashiorkor?",
+   "o": [
+    "Bilateral pitting oedema",
+    "Severe wasting without oedema",
+    "A MUAC of 14 cm",
+    "Unusual strength"
+   ],
+   "e": "Oedema of both feet is the key sign."
+  },
+  {
+   "q": "A child with SAM, good appetite and no complications is treated with:",
+   "o": [
+    "RUTF at home and weekly review",
+    "F-75 as an inpatient for two weeks",
+    "IV fluids and a blood transfusion",
+    "Vitamin A and discharge with advice"
+   ],
+   "e": "Uncomplicated SAM is managed as an outpatient."
+  },
+  {
+   "q": "F-75 is used during which phase of inpatient care?",
+   "o": [
+    "Stabilisation",
+    "Rehabilitation",
+    "Discharge",
+    "Outpatient follow-up"
+   ],
+   "e": "F-75 gives modest energy while treating complications."
+  },
+  {
+   "q": "In a severely malnourished child, IV fluids are given only for:",
+   "o": [
+    "Shock",
+    "Mild dehydration",
+    "Poor appetite",
+    "Oedema"
+   ],
+   "e": "Over-hydration can cause heart failure."
+  },
+  {
+   "q": "The extra energy needed during breastfeeding is about:",
+   "o": [
+    "500 kcal a day",
+    "50 kcal a day",
+    "1500 kcal a day",
+    "None"
+   ],
+   "e": "Lactation increases energy needs more than pregnancy."
+  },
+  {
+   "q": "Aflatoxin in stored maize can be reduced by:",
+   "o": [
+    "Drying grain well and storing it off the ground",
+    "Storing it while still damp in closed sacks",
+    "Adding extra salt to the sacks of grain",
+    "Leaving the grain uncovered in the rain"
+   ],
+   "e": "Mould grows in damp grain."
+  },
+  {
+   "q": "Food security includes all of these EXCEPT:",
+   "o": [
+    "Fashion",
+    "Availability",
+    "Access",
+    "Utilisation"
+   ],
+   "e": "The four pillars are availability, access, utilisation and stability."
+  },
+  {
+   "q": "The best advice for a mother who gives only thin porridge to her 7-month-old is to:",
+   "o": [
+    "Make it thicker and add protein foods",
+    "Give extra water between the feeds",
+    "Stop breastfeeding from this month",
+    "Give the same porridge more often"
+   ],
+   "e": "Thick, varied foods give more energy and nutrients.",
+   "c": "A mother gives her 7-month-old only thin porridge three times a day. The child is slightly underweight."
+  },
+  {
+   "q": "What is the correct plan?",
+   "o": [
+    "Treat at home with RUTF and review weekly",
+    "Admit for F-75 feeds and monitoring",
+    "Give vitamin A only and reassure",
+    "Reassure the mother and discharge him"
+   ],
+   "e": "Uncomplicated SAM with a good appetite is managed at home.",
+   "c": "A 14-month-old has a MUAC of 11.2 cm, a good appetite, no oedema and is alert."
+  },
+  {
+   "q": "What is the best advice for the mother?",
+   "o": [
+    "Eat more, with extra energy and fluids",
+    "Eat less so that she loses weight",
+    "Stop eating any protein foods",
+    "Fast on alternate days of the week"
+   ],
+   "e": "Lactation needs about 500 extra kcal a day.",
+   "c": "A breastfeeding mother of a 4-month-old asks whether she should eat less to regain her figure."
+  },
+  {
+   "q": "What is the likely diagnosis?",
+   "o": [
+    "Kwashiorkor with complications",
+    "Marasmus without oedema",
+    "Normal nutritional status",
+    "Rickets from low vitamin D"
+   ],
+   "e": "Oedema, skin and hair changes and poor appetite point to complicated kwashiorkor.",
+   "c": "A 2-year-old has swollen feet, sores on the legs, thin hair, no appetite and vomiting."
+  }
+ ],
+ "pairs": [
+  {
+   "t": "Deficiency and its classic sign",
+   "items": [
+    [
+     "Vitamin A",
+     "Night blindness"
+    ],
+    [
+     "Iodine",
+     "Goitre"
+    ],
+    [
+     "Vitamin D",
+     "Rickets"
+    ],
+    [
+     "Vitamin C",
+     "Bleeding gums (scurvy)"
+    ],
+    [
+     "Niacin",
+     "Pellagra"
+    ],
+    [
+     "Iron",
+     "Pallor and anaemia"
+    ]
+   ]
+  },
+  {
+   "t": "Feeding and nutrition numbers",
+   "items": [
+    [
+     "Exclusive breastfeeding",
+     "6 months"
+    ],
+    [
+     "MUAC for SAM",
+     "Below 11.5 cm"
+    ],
+    [
+     "Fat energy",
+     "9 kcal per gram"
+    ],
+    [
+     "Salt limit",
+     "Under 5 g a day"
+    ],
+    [
+     "BMI overweight",
+     "25 to 29.9"
+    ],
+    [
+     "Complementary food starts",
+     "6 months"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "title": "Nursing law, professional practice and health policy",
+ "verified": "Draft, December 2026",
+ "source": "Written from Kenyan law and policy as commonly taught; laws are amended often, so check names and dates against your lecturers' notes.",
+ "notes": [
+  {
+   "h": "The nursing profession and the Nursing Council of Kenya",
+   "why": [
+    "A nurse who practises without a licence or outside the scope of practice risks patients and a career. The Council's rules decide who may practise, how, and what happens when standards are broken."
+   ],
+   "body": [
+    "The **Nurses Act (Cap 257)** establishes the **Nursing Council of Kenya (NCK)**. Its main functions are to set **training standards**, approve and inspect training institutions, **examine, register and license** nurses and midwives, regulate **professional conduct** and **discipline**, and keep the register.",
+    "**Registration and licensing.** After qualifying and passing the licensing examination, a nurse is **registered** and must hold a valid **annual practising licence**. Practising without a licence is an offence. Licences are renewed every year with proof of continuing professional development.",
+    "**Scope of practice** defines what a nurse is trained and authorised to do. Acting beyond it, for example prescribing outside agreed protocols, is professional misconduct. A nurse should refuse tasks outside their competence and ask for supervision.",
+    "**Professional conduct.** Nurses must act with honesty, respect confidentiality, keep accurate records, protect patients, avoid exploiting them, maintain competence through **continuing professional development (CPD)**, and report unsafe practice. The **Code of Conduct and Ethics** lists duties and sanctions.",
+    "**Discipline.** Complaints are heard by the Council's disciplinary committee. Outcomes include a warning, suspension, restriction or **removal from the register**. The nurse has a right to be heard and to appeal.",
+    "**Professional bodies and unions** such as the Kenya National Union of Nurses protect members' welfare, but only the Council regulates practice."
+   ],
+   "case": "A nurse working in a dispensary is asked to perform a procedure that she has never been trained to do. She explains that it is outside her competence and arranges for a qualified colleague to do it.",
+   "trap": "The Nursing Council regulates the profession (registration, licensing, discipline). A trade union protects workers' welfare. Do not mix the two."
+  },
+  {
+   "h": "Rights, the Constitution and ethical decisions",
+   "why": [
+    "Patients have rights recognised in the Constitution. Ethical dilemmas, such as refusal of treatment or a conflict between duties, are best handled with a clear method."
+   ],
+   "body": [
+    "**The Constitution of Kenya, 2010.** Article 43 gives every person the **right to the highest attainable standard of health**, including **reproductive health care**, and the right to **emergency medical treatment**. Article 53 covers children's rights, including basic nutrition, shelter and health care. Article 26 protects the right to life and says abortion is not permitted unless, in the opinion of a trained health professional, there is a need for emergency treatment, or the life or health of the mother is in danger, or any other written law permits it.",
+    "**Patients' rights** include respect and dignity, information, informed consent, privacy and confidentiality, safe care, access to records, refusal of treatment and complaint without fear. The **Health Act, 2017** sets out rights and duties in the health system.",
+    "**Ethical principles:** **autonomy**, **beneficence**, **non-maleficence**, **justice**, **veracity** (truth-telling), **fidelity** (keeping promises) and **confidentiality**.",
+    "**An ethical dilemma** is a situation with two competing right options. Method: identify the problem, gather facts, consider the principles and the law, list options, discuss with the team or ethics committee, act, and review.",
+    "**Advocacy and whistleblowing.** A nurse speaks up for a patient who cannot, and reports unsafe care through the right channels. **Conscientious objection** is allowed for personal beliefs, but not when the patient's life is in danger, and the nurse must arrange care by someone else."
+   ],
+   "case": "A teenager asks the nurse for family planning and says her mother must not know. The nurse offers confidential, youth-friendly services, assesses her ability to understand and encourages her to involve a trusted adult.",
+   "trap": "Confidentiality is not absolute. It can be broken when the law requires it, for example to report notifiable diseases or abuse, or to prevent serious harm."
+  },
+  {
+   "h": "Key laws every nurse should know",
+   "why": [
+    "Many examination questions ask which law covers which situation. Learn the main laws by what they protect, and check each name against your notes."
+   ],
+   "body": [
+    "**Public Health Act (Cap 242):** public health controls, notifiable diseases, sanitation and quarantine. **Mental Health Act, 1989** (amended 2022): care of people with mental illness. **Sexual Offences Act, 2006:** defines sexual offences, protects survivors and requires treatment and evidence collection, often with the P3 form.",
+    "**Children Act, 2022:** the rights and protection of children, including their best interests, care and protection from abuse. **HIV and AIDS Prevention and Control Act, 2006:** informed consent, confidentiality of HIV status and protection against discrimination. **Prohibition of Female Genital Mutilation Act, 2011:** bans FGM.",
+    "**Occupational Safety and Health Act, 2007** and **Work Injury Benefits Act, 2007:** workplace safety and compensation. **Employment Act, 2007:** conditions of work. **Births and Deaths Registration Act:** requires registration of births and deaths and certification of cause of death. **Data Protection Act, 2019:** protects personal data, including health records.",
+    "**Persons with Disabilities Act, 2003** protects the rights of people with disabilities, and has been updated, so check the latest. **Breast Milk Substitutes (Regulation and Control) Act, 2012** protects breastfeeding.",
+    "**Negligence** needs four elements: **duty of care, breach of that duty, causation and damage**. **Assault and battery** occur when treatment is given without consent. **Defamation** is damaging a person's reputation, and **breach of confidentiality** is disclosure without consent or legal reason. A nurse is personally liable for her own acts.",
+    "**Documentation** is legal evidence: record accurately, in ink, with dates, times and signatures, correct errors with a single line, and never alter records later. Complete **incident reports** for adverse events."
+   ],
+   "case": "A nurse gives an injection to a competent adult who refused it. Because there was no consent, this may amount to assault or battery, even if the drug was beneficial.",
+   "trap": "Consent matters even when treatment is helpful. Treating a competent adult against their wishes is wrong, except in a genuine emergency when the patient cannot consent."
+  },
+  {
+   "h": "Health policy, devolution and financing",
+   "why": [
+    "The nurse works in a system shaped by policy. Knowing the main documents explains why services are organised and funded the way they are."
+   ],
+   "body": [
+    "**Kenya Vision 2030** is the national development plan. The **Kenya Health Policy 2014 to 2030** aims at the highest attainable standard of health and sets objectives for six levels of care and the **Kenya Essential Package for Health (KEPH)**, organised by life stages.",
+    "**Devolution** (Constitution 2010) places health service delivery with the 47 county governments. The national government handles policy, national referral hospitals and standards. Counties employ most health workers in levels 2 to 5.",
+    "**Universal health coverage (UHC)** means everyone can get the services they need without financial hardship. Four major laws passed in 2023 are central: the **Primary Health Care Act**, the **Social Health Insurance Act** (creating the Social Health Authority), the **Digital Health Act** and the **Facility Improvement Financing Act**. Check the details in your notes, as implementation keeps changing.",
+    "**Global goals.** The **Sustainable Development Goals (SDGs)**, especially **SDG 3** (good health and well-being), set targets to 2030, including lower maternal and child mortality and UHC.",
+    "**Financing sources:** taxes, insurance contributions, out-of-pocket payments, donors and facility revenue. **Pooled** funds, as in insurance and taxes, are fairer than out-of-pocket spending."
+   ],
+   "case": "A county government builds a new level 3 health centre and posts nurses there under the national standards. This shows devolution: the county delivers services while the national level sets standards.",
+   "trap": "Do not confuse who does what. National government makes policy and runs national referral hospitals, and county governments deliver most health services."
+  },
+  {
+   "h": "Professional roles, delegation and wellbeing at work",
+   "why": [
+    "A nurse wears many hats. Understanding roles, delegation and professional growth protects patients and keeps nurses from burning out."
+   ],
+   "body": [
+    "**Roles of the nurse:** carer, educator, counsellor, advocate, leader and manager, coordinator, researcher, and member of the team.",
+    "**Delegation.** A nurse can delegate a task but not accountability. Use the five rights: **right task, right circumstance, right person, right direction and communication, and right supervision and evaluation**.",
+    "**Continuing professional development** keeps skills up to date through courses, supervised practice, conferences, reading and reflection. It is a requirement for licence renewal.",
+    "**Teamwork** means clear roles, respect, communication using SBAR, and handover at every shift change.",
+    "**Nurse wellbeing.** Long hours, violence, infection risk, moral distress and low pay cause **burnout**: exhaustion, cynicism and reduced effectiveness. Prevention includes rest, teamwork, supervision support, boundaries, hepatitis B vaccination, safe staffing and access to counselling.",
+    "**Reflection** means thinking critically about one's practice to learn. A **portfolio** keeps evidence of learning."
+   ],
+   "case": "A nurse in charge asks a student to take blood pressure for a stable patient, tells her what to report, and later checks the result. The nurse remains accountable for the care.",
+   "trap": "Accountability cannot be delegated. The delegating nurse remains responsible for the outcome and must supervise."
+  }
+ ],
+ "questions": [
+  {
+   "q": "The Nursing Council of Kenya is established by the:",
+   "o": [
+    "Nurses Act",
+    "Public Health Act",
+    "Mental Health Act",
+    "Employment Act"
+   ],
+   "e": "The Nurses Act governs training, registration and discipline."
+  },
+  {
+   "q": "Which is a function of the Nursing Council of Kenya?",
+   "o": [
+    "Registering and licensing nurses",
+    "Negotiating nurses' salaries",
+    "Running referral hospitals",
+    "Supplying essential medicines"
+   ],
+   "e": "Salaries are handled by unions and employers."
+  },
+  {
+   "q": "A nurse must renew her practising licence:",
+   "o": [
+    "Every year",
+    "Every 10 years",
+    "Only once in a lifetime",
+    "Only when changing jobs"
+   ],
+   "e": "Annual renewal requires proof of CPD."
+  },
+  {
+   "q": "Acting beyond one's trained competence is:",
+   "o": [
+    "Professional misconduct",
+    "Good practice",
+    "An ethical duty",
+    "A form of advocacy"
+   ],
+   "e": "Refuse and seek supervision."
+  },
+  {
+   "q": "Article 43 of the Constitution gives the right to:",
+   "o": [
+    "The highest attainable standard of health",
+    "Free housing for every family",
+    "Free university education for all",
+    "Freedom of movement across counties"
+   ],
+   "e": "It includes reproductive health care and emergency treatment."
+  },
+  {
+   "q": "Under the Constitution, abortion is permitted when:",
+   "o": [
+    "The life or health of the mother is in danger",
+    "The husband requests it in writing",
+    "The mother is afraid of going into labour",
+    "It is requested for any reason at all"
+   ],
+   "e": "A trained professional must judge that emergency treatment is needed or life or health is in danger."
+  },
+  {
+   "q": "The ethical principle of doing no harm is:",
+   "o": [
+    "Non-maleficence",
+    "Beneficence",
+    "Veracity",
+    "Justice"
+   ],
+   "e": "Primum non nocere."
+  },
+  {
+   "q": "Which principle means telling the truth?",
+   "o": [
+    "Veracity",
+    "Fidelity",
+    "Autonomy",
+    "Justice"
+   ],
+   "e": "Fidelity is keeping promises."
+  },
+  {
+   "q": "Confidentiality may be broken when:",
+   "o": [
+    "The law requires it or serious harm is likely",
+    "A close relative asks out of worry",
+    "A colleague on another ward is curious",
+    "A journalist asks for a news story"
+   ],
+   "e": "For example, reporting notifiable diseases or abuse."
+  },
+  {
+   "q": "Which law protects confidentiality of HIV status and requires informed consent for testing?",
+   "o": [
+    "The HIV and AIDS Act of 2006",
+    "The Public Health Act of Kenya",
+    "The Employment Act of Kenya",
+    "The Children Act of Kenya"
+   ],
+   "e": "It also protects against discrimination."
+  },
+  {
+   "q": "Which law defines sexual offences and protects survivors?",
+   "o": [
+    "Sexual Offences Act, 2006",
+    "Mental Health Act",
+    "Births and Deaths Act",
+    "Pharmacy and Poisons Act"
+   ],
+   "e": "The P3 form is often used in these cases."
+  },
+  {
+   "q": "Which law governs notifiable diseases and sanitation?",
+   "o": [
+    "Public Health Act",
+    "Employment Act",
+    "Data Protection Act",
+    "Children Act"
+   ],
+   "e": "Cap 242."
+  },
+  {
+   "q": "Registration of births and deaths is governed by the:",
+   "o": [
+    "The Births and Deaths Act",
+    "The Public Health Act, Cap 242",
+    "The Children Act of 2022",
+    "The Mental Health Act of 1989"
+   ],
+   "e": "Deaths need a certificate of the cause."
+  },
+  {
+   "q": "Which are the four elements of negligence?",
+   "o": [
+    "Duty, breach, causation and damage",
+    "Intent, motive, harm and profit",
+    "Consent, record, harm and fine",
+    "Duty, license, fee and harm"
+   ],
+   "e": "All four must be proved."
+  },
+  {
+   "q": "Giving treatment to a competent adult who refused it may amount to:",
+   "o": [
+    "Assault and battery",
+    "Negligence only",
+    "Defamation",
+    "Libel"
+   ],
+   "e": "Consent is required except in emergencies."
+  },
+  {
+   "q": "Documentation errors should be corrected by:",
+   "o": [
+    "Drawing one line, writing 'error' and signing",
+    "Covering it with correction fluid",
+    "Scribbling over it until unreadable",
+    "Tearing out the page and rewriting it"
+   ],
+   "e": "The original entry must remain readable."
+  },
+  {
+   "q": "Health service delivery in Kenya is largely the responsibility of:",
+   "o": [
+    "County governments",
+    "The Ministry of Roads",
+    "Parliament",
+    "The courts"
+   ],
+   "e": "Under devolution."
+  },
+  {
+   "q": "The Kenya Essential Package for Health is arranged by:",
+   "o": [
+    "Life stage and level of care",
+    "Alphabetical order of diseases",
+    "The owner of each hospital",
+    "Disease names only"
+   ],
+   "e": "Services are grouped by stages of the life cycle."
+  },
+  {
+   "q": "SDG 3 is about:",
+   "o": [
+    "Good health and well-being",
+    "Quality education for all",
+    "Affordable and clean energy",
+    "Zero hunger and food security"
+   ],
+   "e": "It includes UHC and reducing maternal and child deaths."
+  },
+  {
+   "q": "Which statement about delegation is correct?",
+   "o": [
+    "The delegating nurse remains accountable",
+    "Accountability passes to the person",
+    "No supervision is needed",
+    "Any task can be delegated to anyone"
+   ],
+   "e": "Responsibility for the outcome stays with the delegator."
+  },
+  {
+   "q": "Burnout is best described as:",
+   "o": [
+    "Exhaustion, cynicism and low effectiveness",
+    "A sudden infection caught at work",
+    "A rare allergy to hospital drugs",
+    "Poor handwriting under pressure"
+   ],
+   "e": "It comes from prolonged work stress."
+  },
+  {
+   "q": "What should the nurse do?",
+   "o": [
+    "Decline, explain her limits, call a colleague",
+    "Attempt it anyway to avoid delay",
+    "Pretend to be sick and leave the ward",
+    "Ask the patient to do it himself"
+   ],
+   "e": "Practising beyond competence endangers patients.",
+   "c": "A nurse in a dispensary is asked to perform a procedure she has never been trained to do."
+  },
+  {
+   "q": "What is the best approach?",
+   "o": [
+    "Offer private care and encourage a trusted adult",
+    "Refuse because she is below 18 years old",
+    "Tell her mother so that she is protected",
+    "Give advice with no privacy in the room"
+   ],
+   "e": "Respect confidentiality while supporting the teenager.",
+   "c": "A teenager asks for family planning and says her mother must not know."
+  },
+  {
+   "q": "Which legal wrong may have occurred?",
+   "o": [
+    "Assault and battery",
+    "Defamation of the patient",
+    "Perjury in court",
+    "Fraud against the hospital"
+   ],
+   "e": "Treatment without consent can be assault.",
+   "c": "A nurse gives an injection to a competent adult who refused it."
+  },
+  {
+   "q": "Which feature of the system does this show?",
+   "o": [
+    "Devolution",
+    "Privatisation",
+    "Centralisation",
+    "Franchising"
+   ],
+   "e": "Counties deliver services under national standards.",
+   "c": "A county government builds a level 3 health centre and posts nurses under national standards."
+  }
+ ],
+ "pairs": [
+  {
+   "t": "Law and what it covers",
+   "items": [
+    [
+     "Public Health Act",
+     "Notifiable diseases and sanitation"
+    ],
+    [
+     "Sexual Offences Act, 2006",
+     "Sexual offences and survivor care"
+    ],
+    [
+     "HIV and AIDS Act, 2006",
+     "Consent and confidentiality of HIV status"
+    ],
+    [
+     "Children Act, 2022",
+     "Rights and protection of children"
+    ],
+    [
+     "Data Protection Act, 2019",
+     "Personal and health data"
+    ],
+    [
+     "Work Injury Benefits Act",
+     "Compensation for work injuries"
+    ]
+   ]
+  },
+  {
+   "t": "Ethical principles",
+   "items": [
+    [
+     "Autonomy",
+     "Respecting a person's choices"
+    ],
+    [
+     "Beneficence",
+     "Doing good"
+    ],
+    [
+     "Non-maleficence",
+     "Doing no harm"
+    ],
+    [
+     "Justice",
+     "Fair distribution of care"
+    ],
+    [
+     "Veracity",
+     "Telling the truth"
+    ],
+    [
+     "Fidelity",
+     "Keeping promises"
+    ]
+   ]
+  }
+ ]
+}
