@@ -168,10 +168,10 @@
   {
    "q": "Which drug group should be avoided for hypertension in pregnancy?",
    "o": [
-    "ACE inhibitors and ARBs",
-    "Methyldopa",
-    "Labetalol",
-    "Nifedipine"
+    "ACE inhibitors such as enalapril, and ARBs",
+    "Methyldopa, which is widely used in pregnancy",
+    "Labetalol, given by mouth in divided doses",
+    "Nifedipine, as the slow-release preparation"
    ],
    "e": "ACE inhibitors and ARBs can harm the developing fetus."
   },
@@ -179,9 +179,9 @@
    "q": "A diagnosis of diabetes mellitus is made with a fasting plasma glucose of:",
    "o": [
     "7.0 mmol/L or higher",
-    "5.0 mmol/L",
-    "6.0 mmol/L",
-    "4.0 mmol/L"
+    "5.0 mmol/L or higher",
+    "6.0 mmol/L or higher",
+    "4.0 mmol/L or higher"
    ],
    "e": "A random glucose of 11.1 mmol/L or more with symptoms also confirms it."
   },
@@ -198,10 +198,10 @@
   {
    "q": "A conscious diabetic patient has hypoglycaemia. The first treatment is:",
    "o": [
-    "15 to 20 g of fast-acting carbohydrate such as sweetened water",
-    "Insulin",
-    "Nothing by mouth",
-    "A large meal only"
+    "15 to 20 g of fast-acting sugar by mouth",
+    "A subcutaneous dose of the usual insulin",
+    "Nothing by mouth until the doctor arrives",
+    "A large meal, then recheck in two hours"
    ],
    "e": "Recheck glucose in 15 minutes. If unconscious give IV dextrose."
   },
@@ -238,10 +238,10 @@
   {
    "q": "Which statement about COPD is correct?",
    "o": [
-    "It is mainly caused by smoking and is not fully reversible",
-    "It is completely reversible",
-    "It is caused by a virus",
-    "It only affects children"
+    "Smoking is the main cause and it is not fully reversible",
+    "It is completely reversible if treated early enough",
+    "It is caused by a virus spread by droplets from coughs",
+    "It affects only young children, never adults over 40"
    ],
    "e": "Stopping smoking is the most important treatment."
   },
@@ -249,9 +249,9 @@
    "q": "The WHO analgesic ladder for cancer pain starts with:",
    "o": [
     "Non-opioid analgesics such as paracetamol",
-    "Morphine",
-    "Surgery",
-    "Radiotherapy"
+    "Oral morphine given at a low dose",
+    "Surgery to remove the nerve supply",
+    "Radiotherapy to the painful site"
    ],
    "e": "Then weak opioids, then strong opioids. Give by mouth and by the clock."
   },
@@ -259,9 +259,9 @@
    "q": "In the CAUTION warning signs of cancer, the letter C stands for:",
    "o": [
     "Change in bowel or bladder habits",
-    "Cough in children",
-    "Chest pain",
-    "Cold hands"
+    "Chest pain on climbing stairs",
+    "Cold hands and feet in the evening",
+    "Cough that lasts more than a week"
    ],
    "e": "A sore that does not heal, Unusual bleeding, Thickening or lump, Indigestion, Obvious change in a wart or mole, Nagging cough."
   },
@@ -309,19 +309,19 @@
    "q": "First aid for a burn includes:",
    "o": [
     "Cooling with running water for at least 10 minutes",
-    "Applying butter",
-    "Bursting the blisters",
-    "Covering with ice"
+    "Applying butter or toothpaste to the burn",
+    "Bursting the blisters to let the fluid out",
+    "Covering the burn directly with ice packs"
    ],
    "e": "Ideally cool for 20 minutes, remove rings and cover loosely."
   },
   {
    "q": "A person has a seizure. The correct first aid is to:",
    "o": [
-    "Protect from injury, time it and place on the side afterwards",
-    "Put an object in the mouth",
-    "Restrain the limbs firmly",
-    "Pour water on the face"
+    "Protect from injury, time it and turn onto the side after",
+    "Put an object in the mouth to protect the tongue",
+    "Hold the limbs down firmly until the jerking stops",
+    "Pour cold water on the face to wake the person"
    ],
    "e": "Call for help if the seizure lasts more than 5 minutes or repeats."
   },
@@ -338,10 +338,10 @@
   {
    "q": "The first aid advice for a snake bite is to:",
    "o": [
-    "Keep the person calm and still, immobilise the limb and go to hospital",
-    "Cut the bite and suck out the venom",
-    "Apply a tight tourniquet",
-    "Apply ice to the bite"
+    "Keep calm and still, immobilise the limb and go to hospital",
+    "Cut across the bite and suck out the venom by mouth",
+    "Tie a tight tourniquet above the bite for an hour",
+    "Apply ice packs to the bitten limb for an hour"
    ],
    "e": "Cutting, sucking and tight tourniquets cause more harm."
   },
@@ -359,10 +359,10 @@
    "c": "A 45-year-old man who takes insulin is sweating, shaking and confused after missing lunch. He can swallow.",
    "q": "What is the first action?",
    "o": [
-    "Give 15 to 20 g of fast sugar such as a sweet drink and recheck glucose in 15 minutes",
-    "Give his usual insulin dose",
-    "Give nothing by mouth",
-    "Give a large meal after an hour"
+    "Give 15 to 20 g of fast sugar and recheck in 15 minutes",
+    "Give his usual insulin dose and watch him closely",
+    "Give nothing by mouth and call for the doctor now",
+    "Give a large meal and recheck glucose in one hour"
    ],
    "e": "This is hypoglycaemia. If he cannot swallow or is unconscious, give IV dextrose."
   },
@@ -370,10 +370,10 @@
    "c": "At a market a woman has collapsed. She does not respond and is not breathing normally. The area is safe and you have shouted for help.",
    "q": "What do you do next?",
    "o": [
-    "Start chest compressions at 100 to 120 per minute, 30 compressions to 2 breaths",
-    "Check the pulse for 2 minutes first",
-    "Give her water",
-    "Place her in the recovery position and wait"
+    "Start compressions at 100 to 120 per minute, 30 to 2",
+    "Check for a pulse for 2 full minutes before acting",
+    "Give her sips of water and let her sit up slowly",
+    "Place her in the recovery position and wait for help"
    ],
    "e": "Send someone for an AED and emergency help. Do not delay compressions."
   },
@@ -381,10 +381,10 @@
    "c": "A 55-year-old man has BP 168/104 on three visits over 2 weeks and no symptoms.",
    "q": "What is the plan?",
    "o": [
-    "Diagnose hypertension, give lifestyle advice, start treatment per guideline and arrange follow-up",
-    "Reassure him that BP normally rises with age",
-    "Refer only if he develops a headache",
-    "Give IV antihypertensives immediately"
+    "Diagnose hypertension, give lifestyle advice, treat and follow up",
+    "Reassure him that blood pressure normally rises with age",
+    "Refer him only if he later develops a bad headache",
+    "Give intravenous antihypertensives immediately to lower it"
    ],
    "e": "Persistent BP of 140/90 or more is hypertension. Most people have no symptoms."
   },
@@ -392,10 +392,10 @@
    "c": "A 12-year-old known asthmatic is wheezing, cannot complete a sentence, is breathing fast and has SpO2 of 90%.",
    "q": "What is the first treatment?",
    "o": [
-    "Oxygen and repeated salbutamol, then steroids, and refer",
-    "Antibiotics only",
-    "Paracetamol",
-    "Wait and observe"
+    "Oxygen, repeated salbutamol, steroids, then refer",
+    "Antibiotics alone, then review at the clinic tomorrow",
+    "Paracetamol and fluids, then watch at home",
+    "Wait and observe for an hour before treating"
    ],
    "e": "This is an acute severe attack. Treat quickly and arrange referral."
   },
@@ -403,10 +403,10 @@
    "c": "A man suddenly has a drooping face, a weak right arm and slurred speech that started 30 minutes ago.",
    "q": "What do you do?",
    "o": [
-    "Recognise stroke using FAST, note the time of onset, keep him safe and arrange urgent transfer",
-    "Give him water and let him sleep",
-    "Wait to see if it settles",
-    "Give oral aspirin and send him home"
+    "Recognise stroke with FAST, note the time and arrange transfer",
+    "Give him sips of water and let him sleep it off",
+    "Wait two hours to see if the weakness settles by itself",
+    "Give oral aspirin and send him home to rest in bed"
    ],
    "e": "Time matters. Do not give food or drink if swallowing may be affected."
   },
@@ -544,9 +544,9 @@
    "q": "Two health workers giving CPR to a child use a ratio of:",
    "o": [
     "15 compressions to 2 breaths",
-    "30 to 2",
-    "5 to 1",
-    "3 to 1"
+    "30 compressions to 2 breaths",
+    "5 compressions to 1 breath",
+    "10 compressions to 1 breath"
    ],
    "e": "A single rescuer uses 30 to 2."
   },
@@ -559,6 +559,46 @@
     "Atropine"
    ],
    "e": "Keep at rest and refer urgently."
+  },
+  {
+   "q": "Which of these is a modifiable risk factor for hypertension?",
+   "o": [
+    "A high-salt diet and physical inactivity",
+    "Being over 60 years of age",
+    "Having a family history of the disease",
+    "Being of the male sex"
+   ],
+   "e": "Diet and activity can be changed. Age, family history and sex cannot."
+  },
+  {
+   "q": "A man has chest pain spreading to the left arm, with sweating and nausea. The first action is to:",
+   "o": [
+    "Rest him, give aspirin if not allergic, and transfer",
+    "Ask him to walk around so that the pain eases off",
+    "Give an antacid and ask him to return in the morning",
+    "Give a large meal and plenty of cold water to drink"
+   ],
+   "e": "Suspect a heart attack: rest, aspirin if no allergy, and urgent transfer."
+  },
+  {
+   "q": "Which is a risk factor for suicide?",
+   "o": [
+    "Easy access to pesticides stored at home",
+    "Strong family support and access to care",
+    "Having a regular job and a supportive friend",
+    "Attending a mental health follow-up visit"
+   ],
+   "e": "Easy access to a means of self-harm raises risk, so safe storage is a prevention step."
+  },
+  {
+   "q": "The correct first aid for a nosebleed is to:",
+   "o": [
+    "Sit up, lean forward and pinch the nose for 10 minutes",
+    "Lie flat on the back with the head tilted back",
+    "Pack the nose with cotton wool as deep as possible",
+    "Blow the nose hard repeatedly to clear the clots"
+   ],
+   "e": "Lean forward so blood does not run down the throat, and pinch the soft part of the nose."
   }
  ],
  "pairs": [

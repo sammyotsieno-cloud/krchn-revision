@@ -210,9 +210,9 @@
    "q": "Which of the following is a TRUE contraindication to vaccination?",
    "o": [
     "Anaphylaxis after a previous dose",
-    "Mild diarrhoea",
-    "Low-grade fever",
-    "Malnutrition"
+    "Mild diarrhoea without dehydration",
+    "A low-grade fever below 38.5 C",
+    "Moderate malnutrition in the child"
    ],
    "e": "Minor illness, malnutrition and HIV exposure do not prevent vaccination. A severe allergic reaction to a previous dose does."
   },
@@ -250,9 +250,9 @@
    "q": "A reconstituted vial of BCG or MR vaccine must be discarded after:",
    "o": [
     "6 hours or at the end of the session",
-    "24 hours",
-    "3 days",
-    "7 days"
+    "24 hours if kept in the fridge",
+    "3 days if kept in a cold box",
+    "7 days after reconstitution"
    ],
    "e": "Freeze-dried vaccines lose potency quickly and can become contaminated after reconstitution."
   },
@@ -301,10 +301,10 @@
    "c": "A health worker opens a vial of BCG vaccine at 9 am at an outreach session. By 1 pm only two children have come, and she wonders whether to keep the vial for tomorrow.",
    "q": "What is the correct action?",
    "o": [
-    "Discard it after 6 hours or at the end of the session, whichever comes first",
-    "Keep it in the fridge and use it tomorrow",
-    "Use it for up to 28 days",
-    "Freeze it to keep it potent"
+    "Discard it after 6 hours or at the end of the session",
+    "Keep it in the fridge and use it again tomorrow",
+    "Keep it in use for up to 28 days after opening",
+    "Freeze it so that it stays potent for a week"
    ],
    "e": "Reconstituted vaccines such as BCG and measles-rubella must be discarded within 6 hours. The multi-dose vial policy does not apply to them."
   },
@@ -316,7 +316,8 @@
     "+15 C to +25 C",
     "0 C to -4 C"
    ],
-   "e": "Freezing damages vaccines such as pentavalent, PCV, IPV, HPV and Td. Heat damages OPV, BCG, measles-rubella and yellow fever."
+   "e": "Freezing damages vaccines such as pentavalent, PCV, IPV, HPV and Td. Heat damages OPV, BCG, measles-rubella and yellow fever.",
+   "x": 1
   },
   {
    "q": "Which of these vaccines is damaged by freezing?",
@@ -326,7 +327,8 @@
     "Measles-rubella",
     "OPV"
    ],
-   "e": "Test suspect vials with the shake test."
+   "e": "Test suspect vials with the shake test.",
+   "x": 1
   },
   {
    "q": "On a vaccine vial monitor (VVM), when must a vaccine be discarded?",
@@ -336,7 +338,8 @@
     "When the vial is cold",
     "When the label is wet"
    ],
-   "e": "The square darkens as heat exposure builds. Lighter than the circle means the vaccine can still be used."
+   "e": "The square darkens as heat exposure builds. Lighter than the circle means the vaccine can still be used.",
+   "x": 1
   },
   {
    "q": "A vaccine carrier used at an outreach session should be packed with:",
@@ -361,10 +364,10 @@
   {
    "q": "Pentavalent vaccine in infants is given into the:",
    "o": [
-    "Anterolateral (outer) thigh by intramuscular injection",
-    "Buttock",
-    "Upper arm intradermally",
-    "Mouth"
+    "Outer thigh, by intramuscular injection",
+    "Buttock, by deep intramuscular injection",
+    "Upper arm, by intradermal injection",
+    "Under the skin of the thigh (subcutaneous)"
    ],
    "e": "The buttock is avoided because of the risk of sciatic nerve injury."
   },
@@ -372,9 +375,9 @@
    "q": "Which vaccines are given at 14 weeks?",
    "o": [
     "OPV 3, pentavalent 3, PCV 3 and IPV",
-    "BCG and OPV 0",
-    "Measles-rubella 1",
-    "Rotavirus 1"
+    "BCG and OPV 0 (the birth doses)",
+    "Measles-rubella 1 and vitamin A",
+    "Rotavirus 1, PCV 1 and pentavalent 1"
    ],
    "e": "Rotavirus is given at 6 and 10 weeks only."
   },
@@ -382,9 +385,9 @@
    "q": "Measles-rubella vaccine is given at:",
    "o": [
     "9 months and 18 months",
-    "Birth",
-    "6 weeks",
-    "14 weeks"
+    "At birth and at 6 weeks",
+    "6 weeks and 10 weeks",
+    "14 weeks and 9 months"
    ],
    "e": "It is given subcutaneously. Discard the reconstituted vaccine after 6 hours."
   },
@@ -396,15 +399,16 @@
     "Mild diarrhoea",
     "Malnutrition"
    ],
-   "e": "Minor illness is not a reason to delay vaccination."
+   "e": "Minor illness is not a reason to delay vaccination.",
+   "x": 1
   },
   {
    "q": "A child develops a swollen, tender abscess at the BCG site 3 weeks later. The nurse should:",
    "o": [
-    "Reassure and keep clean and dry, without applying anything",
-    "Give IV antibiotics",
-    "Apply a pressure bandage",
-    "Refuse further vaccines"
+    "Reassure; keep it clean and dry, apply nothing",
+    "Refer for intravenous antibiotics at the hospital",
+    "Apply a tight pressure bandage over the abscess",
+    "Refuse all further vaccines for this child"
    ],
    "e": "BCG reactions are normal. Do not squeeze or apply medication."
   },
@@ -421,20 +425,20 @@
   {
    "q": "Which statement about open vial policy is correct?",
    "o": [
-    "Reconstituted vaccines such as BCG and measles-rubella are discarded after 6 hours",
-    "All opened vials can be kept for 28 days",
-    "Opened vials can be used the following week",
-    "Open vial policy applies only to BCG"
+    "Reconstituted BCG and MR are discarded after 6 hours",
+    "Every opened vial can be kept for up to 28 days",
+    "Opened vials may be used again the following week",
+    "The open vial policy applies to BCG vaccine only"
    ],
    "e": "Multi-dose liquid vaccines may be reused for up to 28 days under strict conditions, which does not apply to freeze-dried vaccines."
   },
   {
    "q": "Which pregnant woman needs tetanus-diphtheria (Td) vaccination?",
    "o": [
-    "Any pregnant woman without a complete protective schedule",
-    "Only women with a wound",
-    "Only women over 40",
-    "None"
+    "Any pregnant woman not fully protected already",
+    "Only pregnant women who have a dirty wound",
+    "Only pregnant women over the age of 40 years",
+    "None, because Td is not safe in pregnancy"
    ],
    "e": "A full course gives protection to the mother and prevents neonatal tetanus."
   },
@@ -453,10 +457,10 @@
    "c": "At 9 am you find the vaccine fridge reading 12 C. The temperature chart shows it was above 8 C overnight. Pentavalent, OPV and measles-rubella are inside.",
    "q": "What is the best action?",
    "o": [
-    "Move the vaccines to a cold box with conditioned ice packs, check the VVMs and shake test, report to your supervisor and do not use them until advised",
-    "Use them quickly before they spoil",
-    "Throw them all away at once without telling anyone",
-    "Put them in the freezer to cool them quickly"
+    "Move them to a cold box, check the VVMs and report",
+    "Use them quickly before they spoil, and record it later",
+    "Throw all of them away at once without telling anyone",
+    "Put them in the freezer to cool them down quickly"
    ],
    "e": "Freezing damages pentavalent. Decisions to discard or use are made after checking and consulting your supervisor."
   },
@@ -464,12 +468,42 @@
    "c": "A 14-month-old child's card shows BCG, OPV 0 to 3 and pentavalent 1 to 3, but no measles-rubella and no rotavirus.",
    "q": "What is correct?",
    "o": [
-    "Give measles-rubella now. Rotavirus is no longer given because the child is past the age limit",
-    "Restart all vaccines from the beginning",
-    "Give rotavirus now and delay measles-rubella",
-    "Wait until 18 months for all missing vaccines"
+    "Give measles-rubella now; rotavirus is past its age limit",
+    "Restart all vaccines from the beginning of the schedule",
+    "Give rotavirus now and delay the measles-rubella dose",
+    "Wait until 18 months to give all the missing vaccines"
    ],
    "e": "Measles-rubella is due from 9 months and should be given at any visit when missed. Rotavirus has an upper age limit."
+  },
+  {
+   "q": "A 10-month-old arrives with no immunisation card and an unknown history. The nurse should:",
+   "o": [
+    "Give the vaccines due for age and catch up the rest",
+    "Send the mother home until the card is found",
+    "Wait until the child is 2 years old to vaccinate",
+    "Give only measles-rubella and nothing else"
+   ],
+   "e": "Without a record, treat the child as unvaccinated and give what is due, spacing catch-up doses appropriately."
+  },
+  {
+   "q": "The shake test is used for:",
+   "o": [
+    "A vaccine that may have been frozen",
+    "Checking that a vial has been filled correctly",
+    "Confirming the expiry date printed on the vial",
+    "Mixing BCG before an injection"
+   ],
+   "e": "The shake test compares a suspect vial with one known to be frozen, to see whether freezing has damaged it."
+  },
+  {
+   "q": "BCG and measles-rubella are discarded 6 hours after mixing because they:",
+   "o": [
+    "Have no preservative, so bacteria can grow",
+    "Lose all potency within a few minutes",
+    "Are stored at a lower temperature than other vaccines",
+    "Are only ever given in hospital settings"
+   ],
+   "e": "Without a preservative, germs can multiply in a reconstituted vial, so it is discarded after 6 hours."
   }
  ],
  "pairs": [

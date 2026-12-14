@@ -142,6 +142,22 @@
     "**Breech:** hands off until the body is born, then support. Deliver where caesarean is possible."
    ],
    "trap": "Fundal pressure is wrong for shoulder dystocia. It makes the impaction worse."
+  },
+  {
+   "h": "Nutrition, birth preparedness and malpresentations",
+   "why": [
+    "Good nutrition and a clear birth plan prevent many emergencies, and spotting a baby that lies the wrong way early gives time to refer before labour starts."
+   ],
+   "body": [
+    "**Iron and folic acid.** Every pregnant woman is given daily iron and folic acid from her first visit. Anaemia (Hb below 11 g/dl) needs a higher treatment dose and a search for the cause, such as hookworm, malaria or a poor diet. **Folic acid** taken before conception and in early pregnancy lowers the risk of **neural tube defects** such as spina bifida. A woman who has had an affected baby needs a higher dose, as prescribed.",
+    "**Eating well.** A healthy woman gains about 11 to 16 kg across pregnancy. She needs a little more food, not double. Advise a varied diet with proteins, vegetables and fruit, vitamin C with iron tablets to help absorption, and tea or coffee away from meals, because they reduce iron absorption. No alcohol and no smoking.",
+    "**Birth preparedness.** Plan with every woman where she will deliver, how she will get there, who will go with her, the money saved, a possible blood donor, and the danger signs that mean go at once. The **three delays** behind maternal deaths are delay in deciding to seek care, delay in reaching a facility and delay in receiving care once there.",
+    "**Leopold's manoeuvres.** The fundal grip tells you what lies at the top of the uterus: a head feels hard, round and ballotable, while the buttocks feel broader and softer. The lateral grip finds the back and limbs. The pelvic grips tell you what is presenting and whether it has engaged.",
+    "**Malpresentations.** In a **breech** the buttocks present, with the head at the fundus. A trained provider may try external cephalic version at about 36 to 37 weeks, otherwise plan delivery in a facility with a skilled provider and theatre. A **transverse lie** cannot deliver vaginally at term. Refer for planned caesarean section, because labour risks cord prolapse and uterine rupture.",
+    "**HIV in pregnancy.** Start ART on the same day in every woman who tests positive, with adherence counselling, and follow her viral load at the intervals set in the national guidelines. Check the exact schedule in your own notes."
+   ],
+   "case": "A woman at 37 weeks has a hard, round, ballotable mass at the fundus and a soft, broad mass over the pelvic brim. This is a breech presentation. She should be referred to a facility that has a skilled provider, to consider version or plan the delivery.",
+   "trap": "A transverse lie at term is never delivered vaginally. Also, folic acid prevents neural tube defects, while iron prevents and treats iron-deficiency anaemia. Do not swap them."
   }
  ],
  "questions": [
@@ -199,29 +215,29 @@
    "q": "Pre-eclampsia is diagnosed when, after 20 weeks, a woman has:",
    "o": [
     "BP 140/90 mmHg or more with proteinuria",
-    "BP 120/80 mmHg alone",
-    "Oedema alone",
-    "Headache alone"
+    "BP 120/80 mmHg alone with no other sign",
+    "Oedema alone, without raised pressure",
+    "Headache alone, with a normal pressure"
    ],
    "e": "Severe features include BP 160/110 or more, severe headache, visual disturbance, epigastric pain and oliguria."
   },
   {
    "q": "The EARLIEST sign of magnesium sulphate toxicity is:",
    "o": [
-    "Loss of patellar reflexes",
-    "Tachycardia",
-    "Hypertension",
-    "Polyuria"
+    "Loss of the patellar (knee) reflexes",
+    "A fast pulse above 120 per minute",
+    "A rise in blood pressure to 160/110",
+    "Passing a large volume of urine"
    ],
    "e": "Then respiratory depression. The antidote is 10% calcium gluconate 1 g IV slowly."
   },
   {
    "q": "Before giving a repeat dose of magnesium sulphate, the nurse must confirm:",
    "o": [
-    "Respiratory rate at least 16, reflexes present and urine at least 30 ml per hour",
-    "Pulse above 100",
-    "Temperature below 37 C",
-    "Blood sugar above 7 mmol/L"
+    "Respirations of 16 or more, reflexes present, urine 30 ml/hour",
+    "Pulse above 100, temperature below 37 C and blood sugar above 7",
+    "Respiratory rate below 12 and a urine output of 10 ml per hour",
+    "Fundal height measured and the fetal heart rate above 160"
    ],
    "e": "Withhold the dose if any of these are not met and review the patient."
   },
@@ -259,9 +275,9 @@
    "q": "The normal fetal heart rate range is:",
    "o": [
     "110 to 160 beats per minute",
-    "60 to 100",
-    "100 to 180",
-    "160 to 200"
+    "60 to 100 beats per minute",
+    "100 to 180 beats per minute",
+    "160 to 200 beats per minute"
    ],
    "e": "Persistent rates outside this range, especially with decelerations, suggest fetal distress."
   },
@@ -298,10 +314,10 @@
   {
    "q": "Umbilical cord prolapse is best managed by:",
    "o": [
-    "Knee-chest position, pushing the presenting part up and urgent caesarean section",
-    "Encouraging the mother to push",
-    "Replacing the cord and waiting",
-    "Fundal pressure"
+    "Knee-chest position, push the head up, urgent caesarean",
+    "Encourage the mother to push to deliver quickly",
+    "Replacing the cord and waiting for labour to progress",
+    "Fundal pressure to hasten the delivery of the baby"
    ],
    "e": "Relieve cord compression and deliver urgently. Keep the cord warm and moist."
   },
@@ -309,9 +325,9 @@
    "q": "The first manoeuvre for shoulder dystocia is:",
    "o": [
     "McRoberts position with suprapubic pressure",
-    "Fundal pressure",
-    "Episiotomy only",
-    "Vacuum extraction"
+    "Firm fundal pressure to push the baby out",
+    "Episiotomy alone and wait for the next push",
+    "Immediate vacuum extraction of the head"
    ],
    "e": "Call for help first. Fundal pressure makes impaction worse."
   },
@@ -375,7 +391,8 @@
     "180 to 220",
     "40 to 60"
    ],
-   "e": "Listen for a full minute, ideally through a contraction."
+   "e": "Listen for a full minute, ideally through a contraction.",
+   "x": 1
   },
   {
    "q": "How many antenatal contacts does the WHO model recommend?",
@@ -385,7 +402,8 @@
     "4 only",
     "12"
    ],
-   "e": "Older Kenyan guidance used 4 focused visits. Check your class notes for the current policy."
+   "e": "Older Kenyan guidance used 4 focused visits. Check your class notes for the current policy.",
+   "x": 1
   },
   {
    "q": "The first stage of labour ends when:",
@@ -400,10 +418,10 @@
   {
    "q": "The third stage of labour is managed actively with:",
    "o": [
-    "Oxytocin 10 IU IM, controlled cord traction and uterine massage",
-    "Waiting for natural separation",
-    "Ergometrine to every woman",
-    "Fundal pressure"
+    "Oxytocin 10 IU IM, cord traction and uterine massage",
+    "Waiting for the placenta to separate on its own",
+    "Ergometrine given to every woman at delivery",
+    "Strong fundal pressure to push the placenta out"
    ],
    "e": "Give oxytocin within one minute of the baby's birth."
   },
@@ -411,9 +429,9 @@
    "q": "The partograph is used to:",
    "o": [
     "Monitor labour progress and detect problems early",
-    "Calculate the due date",
-    "Record the baby's weight",
-    "Plan immunisation"
+    "Calculate the expected date of delivery at booking",
+    "Record the baby's birth weight and length",
+    "Plan the baby's immunisation schedule"
    ],
    "e": "It records cervical dilatation, descent, contractions and fetal and maternal condition."
   },
@@ -465,7 +483,8 @@
     "Cervical cancer",
     "Normal show"
    ],
-   "e": "Do not do a vaginal examination until placenta praevia is excluded."
+   "e": "Do not do a vaginal examination until placenta praevia is excluded.",
+   "x": 1
   },
   {
    "q": "Which statement about HIV in pregnancy is correct?",
@@ -491,10 +510,10 @@
    "c": "A woman at 28 weeks is Rh-negative with no antibodies. Her husband is Rh-positive.",
    "q": "What is the recommended prevention?",
    "o": [
-    "Anti-D immunoglobulin after any sensitising event and within 72 hours of the birth of an Rh-positive baby",
-    "No action is ever needed",
-    "Iron tablets",
-    "Give anti-D to her husband"
+    "Anti-D immunoglobulin within 72 hours of a sensitising event or birth",
+    "Iron and folic acid tablets taken daily to the end of the pregnancy",
+    "Anti-D immunoglobulin given to her husband before the next pregnancy",
+    "No action, because Rh incompatibility only matters after three pregnancies"
    ],
    "e": "Anti-D stops the mother from forming antibodies that could harm the next Rh-positive baby."
   },
@@ -513,12 +532,93 @@
    "c": "A woman at 36 weeks has BP 150/100 with no protein in her urine and no symptoms. Her BP was normal at 20 weeks.",
    "q": "What is the most likely diagnosis?",
    "o": [
-    "Gestational hypertension, which needs monitoring for pre-eclampsia",
-    "Chronic hypertension",
-    "Severe pre-eclampsia",
-    "A normal finding"
+    "Gestational hypertension, to monitor for pre-eclampsia",
+    "Chronic hypertension that was present before pregnancy",
+    "Severe pre-eclampsia needing magnesium sulphate",
+    "A normal finding in late pregnancy"
    ],
    "e": "New hypertension after 20 weeks without proteinuria is gestational hypertension. Watch for headache, visual changes, proteinuria and rising BP."
+  },
+  {
+   "q": "Folic acid taken before and in early pregnancy mainly prevents:",
+   "o": [
+    "Neural tube defects such as spina bifida",
+    "Postpartum haemorrhage in the third stage",
+    "Pre-eclampsia in the third trimester",
+    "Gestational diabetes mellitus"
+   ],
+   "e": "Folic acid lowers the risk of neural tube defects. Iron treats and prevents anaemia."
+  },
+  {
+   "q": "At the fundal grip a hard, round, ballotable mass is felt. This suggests:",
+   "o": [
+    "The fetal head is at the fundus, so a breech",
+    "The fetal buttocks are at the fundus, so a cephalic",
+    "The placenta is at the fundus, so a praevia",
+    "The fetal limbs are at the fundus, so a transverse lie"
+   ],
+   "e": "A head at the fundus means the buttocks present at the pelvis, which is a breech."
+  },
+  {
+   "q": "Which of these can never be delivered vaginally at term?",
+   "o": [
+    "A transverse lie of a term baby",
+    "A frank breech with extended legs",
+    "An occipito-posterior position",
+    "A left occipito-anterior position"
+   ],
+   "e": "A transverse lie needs caesarean section. Breech and posterior positions can sometimes be delivered by skilled providers."
+  },
+  {
+   "q": "External cephalic version for a breech baby is usually attempted at about:",
+   "o": [
+    "36 to 37 weeks of gestation",
+    "28 to 30 weeks of gestation",
+    "32 to 34 weeks of gestation",
+    "40 to 41 weeks of gestation"
+   ],
+   "e": "Version is usually tried from about 36 to 37 weeks, by a trained provider where emergency care is available."
+  },
+  {
+   "q": "The three delays that contribute to maternal death are delays in:",
+   "o": [
+    "Deciding to seek care, reaching care and receiving care",
+    "Booking the first visit, scanning and testing for HIV",
+    "Diagnosing, documenting and discharging the mother",
+    "Early labour, late labour and the third stage"
+   ],
+   "e": "Decide, reach, receive: these are the three delays."
+  },
+  {
+   "q": "Which practice helps the body absorb iron from tablets?",
+   "o": [
+    "Taking the tablet with a vitamin C fruit",
+    "Taking the tablet with a cup of strong tea",
+    "Taking the tablet together with milk",
+    "Taking the tablet with an antacid"
+   ],
+   "e": "Vitamin C improves absorption. Tea, milk and antacids reduce it."
+  },
+  {
+   "q": "A woman newly diagnosed HIV positive at 28 weeks should:",
+   "o": [
+    "Start ART on the same day, with adherence counselling",
+    "Wait until after delivery to start any treatment",
+    "Start ART only when the CD4 count falls below 200",
+    "Be given zidovudine alone until she goes into labour"
+   ],
+   "e": "Current policy is to start ART at once for every pregnant woman with HIV, whatever the CD4 count."
+  },
+  {
+   "q": "What is the best plan?",
+   "o": [
+    "Refer to a hospital for planned caesarean section",
+    "Allow labour to start at the health centre",
+    "Push the baby round with firm fundal pressure",
+    "Send her home to wait for labour to start"
+   ],
+   "e": "A transverse lie cannot deliver vaginally, so plan caesarean section in a facility with theatre.",
+   "c": "A woman at 38 weeks is found to have a transverse lie. She is not in labour and the fetal heart rate is normal."
   }
  ],
  "pairs": [

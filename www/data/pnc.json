@@ -124,6 +124,23 @@
    ],
    "case": "A mother 8 weeks after birth is tearful, not sleeping, not bonding and says her baby would be better off without her. This is not baby blues. Assess suicide and infanticide risk, do not leave her alone, involve family and refer.",
    "trap": "LAM fails the moment a period returns, even if the baby is only 4 months old."
+  },
+  {
+   "h": "Newborn resuscitation and the sick newborn",
+   "why": [
+    "Most babies breathe on their own, but the few who do not have only minutes. Knowing the order of the steps and the key numbers lets you act calmly instead of freezing."
+   ],
+   "body": [
+    "**The golden minute.** Within the first minute of life a baby who is not breathing well should be dried, stimulated, have the head positioned and, if still not breathing, start ventilation. Prepare before every delivery: a warm area, dry towels, a suction device and a bag and mask of the right size, and call for help early.",
+    "**The steps.** 1) Dry the baby thoroughly and remove the wet cloth, which also stimulates breathing. 2) Keep the baby warm with the head in a neutral position. 3) Clear the airway only if the mouth or nose is blocked, and rub the back to stimulate. 4) If the baby is still not breathing or is only gasping, give **bag-and-mask ventilation at about 40 breaths per minute** and watch the chest rise. 5) If the heart rate is still below 60 after 30 seconds of effective ventilation, add **chest compressions at 3 compressions to 1 breath**.",
+    "**Apgar score** (at 1 and 5 minutes). Five signs are each scored 0, 1 or 2: appearance (colour), pulse, grimace (response to stimulation), activity (muscle tone) and respiration. A score of 7 to 10 is reassuring, 4 to 6 is moderately low and 0 to 3 is low. Never wait for the score before starting resuscitation.",
+    "**Delayed cord clamping.** For a baby who does not need resuscitation, wait 1 to 3 minutes before clamping, which improves iron stores. If the baby needs help, clamp and cut and begin at once.",
+    "**Possible serious bacterial infection (neonatal sepsis).** Signs include not feeding well, fever, a temperature below 35.5 C, fast breathing of 60 or more, chest indrawing, convulsions, lethargy and a red or pus-draining umbilicus. Give the first dose of ampicillin or benzylpenicillin plus gentamicin and refer.",
+    "**Jaundice.** Jaundice that appears in the first 24 hours, that reaches the palms and soles, or that lasts beyond 14 days in a term baby is a danger sign. Keep breastfeeding and refer for assessment and phototherapy.",
+    "**Cold babies.** A normal axillary temperature is 36.5 to 37.5 C. Below 36.5 C is cold stress and below 35.5 C is a danger sign. Rewarm with skin-to-skin contact, a hat and blankets, keep breastfeeding, and check the blood sugar."
+   ],
+   "case": "A term baby is limp and not breathing after drying. The nurse clears the mouth, positions the head and starts bag-and-mask ventilation at 40 breaths a minute, and the chest rises. After 30 seconds the heart rate is 50, so she begins compressions at 3 to 1 and asks for help.",
+   "trap": "Do not suction every baby routinely, and do not start compressions before effective ventilation. Most babies who need help recover with good ventilation alone."
   }
  ],
  "questions": [
@@ -200,10 +217,10 @@
   {
    "q": "A newborn is not breathing after drying and stimulation. The next step is:",
    "o": [
-    "Bag-and-mask ventilation at about 40 breaths per minute",
-    "Give adrenaline",
-    "Start chest compressions",
-    "Give oxygen by mask"
+    "Bag-and-mask ventilation at 40 breaths a minute",
+    "Give adrenaline through the umbilical vein",
+    "Start chest compressions straight away at 3 to 1",
+    "Give free-flow oxygen by face mask and wait"
    ],
    "e": "Ventilate within the first minute. This is the golden minute."
   },
@@ -211,9 +228,9 @@
    "q": "Fast breathing in a newborn is a rate of:",
    "o": [
     "60 breaths per minute or more",
-    "40 per minute",
-    "50 per minute",
-    "30 per minute"
+    "40 breaths per minute or more",
+    "50 breaths per minute or more",
+    "30 breaths per minute or more"
    ],
    "e": "For infants 2 to 11 months the cut-off is 50. For 1 to 5 years it is 40."
   },
@@ -261,19 +278,19 @@
    "q": "First-line antibiotics for a newborn with possible serious bacterial infection are:",
    "o": [
     "Ampicillin or benzylpenicillin plus gentamicin",
-    "Oral amoxicillin only",
-    "Ciprofloxacin",
-    "Chloramphenicol only"
+    "Oral amoxicillin alone for 7 days at home",
+    "Oral ciprofloxacin twice daily for 5 days",
+    "Chloramphenicol given alone for 10 days"
    ],
    "e": "Give first dose and refer urgently with the baby warm."
   },
   {
    "q": "Kangaroo mother care includes:",
    "o": [
-    "Skin-to-skin contact, exclusive breastfeeding and early discharge with support",
-    "Incubator care only",
-    "Formula feeding",
-    "Separating baby from mother"
+    "Skin-to-skin contact and exclusive breastfeeding",
+    "Incubator care only, with no handling of the baby",
+    "Formula feeding by a nurse in the nursery",
+    "Separating the baby from the mother at night"
    ],
    "e": "It lowers mortality, hypothermia and sepsis in low birth weight babies."
   },
@@ -281,9 +298,9 @@
    "q": "A postpartum IUD can be inserted within:",
    "o": [
     "48 hours of delivery",
-    "7 days",
-    "3 months",
-    "12 months"
+    "7 days after delivery",
+    "3 months after delivery",
+    "12 months after delivery"
    ],
    "e": "Otherwise wait until at least 4 weeks postpartum."
   },
@@ -311,9 +328,9 @@
    "q": "By which day is the fundus normally no longer palpable above the pubic bone?",
    "o": [
     "About day 10 to 14",
-    "Day 2",
-    "Day 3",
-    "Day 30"
+    "About day 3 to 4",
+    "About day 21",
+    "About day 30 to 42"
    ],
    "e": "Failure of this fall is subinvolution."
   },
@@ -325,7 +342,8 @@
     "Weeks 4 to 6",
     "Weeks 8 to 10"
    ],
-   "e": "Rubra is red, serosa pink-brown (days 4 to 10) and alba yellow-white (up to 4 to 6 weeks)."
+   "e": "Rubra is red, serosa pink-brown (days 4 to 10) and alba yellow-white (up to 4 to 6 weeks).",
+   "x": 1
   },
   {
    "q": "Which sign most strongly suggests puerperal infection?",
@@ -335,7 +353,8 @@
     "Afterpains while breastfeeding",
     "Mild breast fullness on day 3"
    ],
-   "e": "Foul lochia with fever and uterine tenderness is the classic triad."
+   "e": "Foul lochia with fever and uterine tenderness is the classic triad.",
+   "x": 1
   },
   {
    "q": "The most common cause of primary postpartum haemorrhage is:",
@@ -375,7 +394,8 @@
     "Only the nipple in the mouth",
     "Baby's head turned away from the breast"
    ],
-   "e": "Also wide-open mouth and lower lip turned outward."
+   "e": "Also wide-open mouth and lower lip turned outward.",
+   "x": 1
   },
   {
    "q": "Which hormone causes the let-down reflex?",
@@ -395,7 +415,8 @@
     "Bind the breast tightly",
     "Apply hot oil"
    ],
-   "e": "Draining the breast helps healing. Use an anti-staphylococcal antibiotic."
+   "e": "Draining the breast helps healing. Use an anti-staphylococcal antibiotic.",
+   "x": 1
   },
   {
    "q": "For lactational amenorrhoea method to be effective, the baby must be:",
@@ -415,7 +436,8 @@
     "Only after the first period",
     "Only at caesarean"
    ],
-   "e": "Between 48 hours and 4 weeks the risk of expulsion is higher."
+   "e": "Between 48 hours and 4 weeks the risk of expulsion is higher.",
+   "x": 1
   },
   {
    "q": "Postnatal depression is suspected when low mood lasts:",
@@ -435,7 +457,8 @@
     "Sneezing",
     "Passing meconium on day 1"
    ],
-   "e": "Fast breathing is 60 or more per minute."
+   "e": "Fast breathing is 60 or more per minute.",
+   "x": 1
   },
   {
    "q": "Kangaroo mother care is recommended for babies weighing:",
@@ -472,10 +495,10 @@
    "c": "A mother on day 3 after delivery is often tearful and feels overwhelmed, but she is feeding and caring for her baby. She is otherwise well.",
    "q": "What is the best response?",
    "o": [
-    "Reassure her that this is common, offer support and review if it lasts beyond 2 weeks",
-    "Start an antidepressant",
-    "Admit her to a psychiatric ward",
-    "Advise her to stop breastfeeding"
+    "Reassure her it is common, support her and review at 2 weeks",
+    "Start an antidepressant at once and review in a month",
+    "Admit her to the psychiatric ward for observation",
+    "Advise her to stop breastfeeding so that she can rest"
    ],
    "e": "This is baby blues. It settles in about 2 weeks. If it persists, think postnatal depression."
   },
@@ -483,10 +506,10 @@
    "c": "A woman 2 hours after a normal delivery has heavy bleeding. Her uterus is soft and above the umbilicus, and her bladder is full.",
    "q": "What is the best first action?",
    "o": [
-    "Empty the bladder, massage the uterus until firm and give oxytocin",
-    "Give antibiotics",
-    "Wait and observe",
-    "Apply a tight abdominal binder only"
+    "Empty the bladder, massage the uterus and give oxytocin",
+    "Give antibiotics and review her in the morning",
+    "Wait and observe the bleeding for one more hour",
+    "Apply a tight abdominal binder and reassure her"
    ],
    "e": "A full bladder prevents the uterus from contracting. Atony is the commonest cause of PPH."
   },
@@ -494,10 +517,10 @@
    "c": "A breastfeeding mother living with HIV has been on ART with good adherence and asks whether she can breastfeed.",
    "q": "What is the correct advice?",
    "o": [
-    "Yes, exclusive breastfeeding for 6 months while she continues ART and adherence support",
-    "No, she must give formula",
-    "Only for the first 2 weeks",
-    "Mixed feeding is the safest option"
+    "Yes, exclusive breastfeeding for 6 months while on ART",
+    "No, she must use formula milk from the first day",
+    "Only for the first 2 weeks, then switch to formula",
+    "Mixed feeding is the safest option for her baby"
    ],
    "e": "Mixed feeding is the riskiest pattern. ART makes breastfeeding safe."
   },
@@ -516,9 +539,9 @@
    "q": "Breastfeeding should be started within:",
    "o": [
     "The first hour after birth",
-    "6 hours",
-    "24 hours",
-    "3 days"
+    "The first 6 hours after birth",
+    "The first 24 hours after birth",
+    "The first 3 days after birth"
    ],
    "e": "Early suckling helps milk production, bonding and uterine contraction. Colostrum is the baby's first immunisation."
   },
@@ -526,19 +549,19 @@
    "q": "Vitamin K is given to newborns to prevent:",
    "o": [
     "Haemorrhagic disease of the newborn",
-    "Jaundice",
-    "Rickets",
-    "Anaemia"
+    "Neonatal jaundice and kernicterus",
+    "Rickets in the first year of life",
+    "Iron deficiency anaemia in infancy"
    ],
    "e": "The dose is 1 mg IM at birth."
   },
   {
    "q": "Physiological jaundice in a term newborn typically appears:",
    "o": [
-    "After 24 hours, around day 2 to 3, and fades within about 2 weeks",
-    "Within the first 24 hours",
-    "Only after 2 months",
-    "Only in premature babies"
+    "After 24 hours, peaking at day 2 to 3, gone in 2 weeks",
+    "Within the first 12 hours of life and lasts a month",
+    "Only after 2 months, when the liver matures",
+    "Only in premature babies, never in term infants"
    ],
    "e": "Jaundice in the first 24 hours is pathological until proven otherwise."
   },
@@ -611,6 +634,87 @@
     "Breast milk plus porridge from 3 months"
    ],
    "e": "Medicines and vitamins prescribed by a health worker are allowed."
+  },
+  {
+   "q": "The first step for a newborn who is not crying at birth is to:",
+   "o": [
+    "Dry the baby and stimulate breathing",
+    "Suction the stomach contents straight away",
+    "Give adrenaline before anything else",
+    "Hold the baby upside down to drain fluid"
+   ],
+   "e": "Drying and stimulation are the first steps, and they often start the breathing."
+  },
+  {
+   "q": "Chest compressions in a newborn are given at a ratio of:",
+   "o": [
+    "3 compressions to 1 breath",
+    "15 compressions to 2 breaths",
+    "30 compressions to 2 breaths",
+    "5 compressions to 1 breath"
+   ],
+   "e": "A newborn gets 3 compressions to 1 breath, which is different from older children and adults."
+  },
+  {
+   "q": "Chest compressions are started in a newborn when, after 30 seconds of effective ventilation, the heart rate is below:",
+   "o": [
+    "60 beats per minute",
+    "100 beats per minute",
+    "120 beats per minute",
+    "40 beats per minute"
+   ],
+   "e": "Compressions are added only when the heart rate stays under 60 despite good ventilation."
+  },
+  {
+   "q": "Which of these is NOT part of the Apgar score?",
+   "o": [
+    "Birth weight",
+    "Pulse",
+    "Respiratory effort",
+    "Muscle tone"
+   ],
+   "e": "Apgar scores appearance, pulse, grimace, activity and respiration. Weight is not included."
+  },
+  {
+   "q": "Jaundice in a newborn is a danger sign when it:",
+   "o": [
+    "Appears within the first 24 hours of life",
+    "Appears on day 3 and fades by day 10",
+    "Is seen only on the face on day 4",
+    "Is mild while the baby feeds well on day 5"
+   ],
+   "e": "Jaundice in the first 24 hours is pathological, for example from haemolysis, and needs urgent assessment."
+  },
+  {
+   "q": "A newborn has an axillary temperature of 35.0 C. The best management is:",
+   "o": [
+    "Warming with skin-to-skin contact and a hat",
+    "Leaving the baby in the cot and rechecking tomorrow",
+    "Giving a lukewarm sponge bath to clean the baby",
+    "Starting formula feeds and stopping breastfeeding"
+   ],
+   "e": "Below 35.5 C is a danger sign. Rewarm with skin-to-skin care, keep breastfeeding and check the blood sugar."
+  },
+  {
+   "q": "Which finding in a 5-day-old baby is a danger sign needing urgent referral?",
+   "o": [
+    "Convulsions or a baby who cannot be woken",
+    "Occasional sneezing and hiccups after feeds",
+    "Passing soft yellow stools after each feed",
+    "Peeling of the skin on the hands and feet"
+   ],
+   "e": "Convulsions and a baby who cannot be woken suggest serious illness. The other findings are normal."
+  },
+  {
+   "q": "What is the next step?",
+   "o": [
+    "Start bag-and-mask ventilation at 40 breaths a minute",
+    "Start chest compressions at 3 to 1 straight away",
+    "Give adrenaline through the umbilical vein first",
+    "Give oxygen by face mask and wait for a doctor"
+   ],
+   "e": "After drying and stimulation without response, ventilate. Compressions are added only if the heart rate stays below 60.",
+   "c": "A term baby born at home is limp and not breathing. The nurse has dried and stimulated the baby for 30 seconds with no response."
   }
  ],
  "pairs": [

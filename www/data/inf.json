@@ -172,10 +172,10 @@
   {
    "q": "Directly observed therapy (DOT) in TB means:",
    "o": [
-    "A health worker or trained supporter watches the patient swallow the drugs",
-    "The patient collects drugs monthly",
-    "The drugs are injected",
-    "The patient is isolated in hospital"
+    "A health worker or supporter watches each dose swallowed",
+    "The patient collects the drugs monthly and takes them alone",
+    "The drugs are all given by injection for six months",
+    "The patient stays isolated in hospital for the whole course"
    ],
    "e": "DOT improves adherence and reduces the risk of drug resistance."
   },
@@ -192,20 +192,20 @@
   {
    "q": "The drug of choice for severe malaria is:",
    "o": [
-    "Intravenous artesunate",
-    "Oral AL",
-    "Oral quinine",
-    "Chloroquine"
+    "Injectable artesunate, given intravenously",
+    "Oral artemether-lumefantrine given twice daily",
+    "Oral quinine given as tablets",
+    "Chloroquine given by mouth"
    ],
    "e": "Follow with a full course of AL once the patient can take oral drugs."
   },
   {
    "q": "Which is the best household measure to prevent malaria?",
    "o": [
-    "Sleeping under a long-lasting insecticide-treated net",
-    "Taking paracetamol",
-    "Boiling all water",
-    "Using a bed sheet"
+    "Sleeping under an insecticide-treated net",
+    "Taking paracetamol every time one feels hot",
+    "Boiling all drinking water before use",
+    "Covering the bed with a clean cotton sheet"
    ],
    "e": "Combine with indoor residual spraying, clearing stagnant water and IPTp in pregnancy."
   },
@@ -242,10 +242,10 @@
   {
    "q": "Post-exposure prophylaxis after a needle-stick injury should start:",
    "o": [
-    "As soon as possible, ideally within 2 hours and not later than 72 hours, for 28 days",
-    "Within 7 days for 7 days",
-    "After blood results",
-    "Only if the source is symptomatic"
+    "As soon as possible, within 72 hours, for 28 days",
+    "Only after the blood results are back, for 14 days",
+    "Only if the source patient is symptomatic, for 14 days",
+    "Within 7 days, for a shorter course of 7 days"
    ],
    "e": "First wash with soap and water. Do not squeeze or scrub. Report and document the incident."
   },
@@ -307,7 +307,8 @@
     "Widal test",
     "Complete blood count"
    ],
-   "e": "It detects TB and rifampicin resistance in about two hours."
+   "e": "It detects TB and rifampicin resistance in about two hours.",
+   "x": 1
   },
   {
    "q": "The standard regimen for new drug-sensitive TB in adults is:",
@@ -317,7 +318,8 @@
     "2 weeks of isoniazid",
     "12 months of streptomycin"
    ],
-   "e": "R rifampicin, H isoniazid, Z pyrazinamide, E ethambutol."
+   "e": "R rifampicin, H isoniazid, Z pyrazinamide, E ethambutol.",
+   "x": 1
   },
   {
    "q": "Which TB drug causes peripheral neuropathy, prevented by pyridoxine?",
@@ -327,7 +329,8 @@
     "Ethambutol",
     "Pyrazinamide"
    ],
-   "e": "Ethambutol causes optic neuritis. Rifampicin makes urine orange."
+   "e": "Ethambutol causes optic neuritis. Rifampicin makes urine orange.",
+   "x": 1
   },
   {
    "q": "Orange discolouration of urine in a patient on TB treatment is due to:",
@@ -337,7 +340,8 @@
     "Pyrazinamide",
     "Ethambutol"
    ],
-   "e": "It is harmless, but explain it beforehand."
+   "e": "It is harmless, but explain it beforehand.",
+   "x": 1
   },
   {
    "q": "Every patient diagnosed with TB should be offered:",
@@ -357,15 +361,16 @@
     "Nevirapine alone",
     "Cotrimoxazole"
    ],
-   "e": "Take once daily."
+   "e": "Take once daily.",
+   "x": 1
   },
   {
    "q": "The 'test and treat' policy means:",
    "o": [
-    "Start ART for everyone diagnosed with HIV regardless of CD4 count",
-    "Treat only when CD4 is below 200",
-    "Treat only pregnant women",
-    "Treat after 5 years"
+    "Start ART for everyone with HIV, whatever the CD4 count",
+    "Treat only when the CD4 count falls below 200 cells",
+    "Treat only pregnant women and breastfeeding mothers",
+    "Treat only after five years of known infection"
    ],
    "e": "Early treatment keeps the immune system strong and prevents transmission."
   },
@@ -377,7 +382,8 @@
     "14 days",
     "1 month"
    ],
-   "e": "Earlier is better, and treatment lasts 28 days."
+   "e": "Earlier is better, and treatment lasts 28 days.",
+   "x": 1
   },
   {
    "q": "HIV DNA PCR for an HIV-exposed infant is first done at:",
@@ -387,15 +393,16 @@
     "18 months only",
     "3 years"
    ],
-   "e": "Cotrimoxazole prophylaxis also begins at 6 weeks."
+   "e": "Cotrimoxazole prophylaxis also begins at 6 weeks.",
+   "x": 1
   },
   {
    "q": "U=U means:",
    "o": [
-    "Undetectable viral load equals untransmittable sexually",
-    "Unknown equals unsafe",
-    "Unprotected equals unlikely",
-    "Under 200 equals uninfected"
+    "Undetectable viral load means no sexual transmission",
+    "Unknown status in a partner means unsafe sex",
+    "Unprotected sex makes infection unlikely",
+    "A viral load under 200 means the person is cured"
    ],
    "e": "It depends on staying on ART with a suppressed viral load."
   },
@@ -433,9 +440,9 @@
    "q": "A key complication of typhoid in the second to third week is:",
    "o": [
     "Intestinal perforation or bleeding",
-    "Hearing loss",
-    "Hypertension",
-    "Cataract"
+    "Permanent hearing loss in both ears",
+    "Severe hypertension with headache",
+    "Cataract formation in the eyes"
    ],
    "e": "Blood culture is the reliable diagnostic test."
   },
@@ -463,9 +470,9 @@
    "q": "Which features suggest tetanus?",
    "o": [
     "Trismus, risus sardonicus and opisthotonos",
-    "Rice-water stools",
-    "Koplik spots",
-    "Bulging fontanelle"
+    "Rice-water stools with sunken eyes",
+    "Koplik spots and a maculopapular rash",
+    "Bulging fontanelle and a high-pitched cry"
    ],
    "e": "Keep the patient in a quiet, dark room."
   },
@@ -515,10 +522,10 @@
    "c": "A 6-week-old baby born to a mother living with HIV comes for the first immunisation visit.",
    "q": "Which action is correct?",
    "o": [
-    "Take an HIV DNA PCR sample, start cotrimoxazole prophylaxis and support exclusive breastfeeding",
-    "Wait until 18 months before testing",
-    "Start ART without a test",
-    "Stop breastfeeding at once"
+    "Take a DNA PCR sample and start cotrimoxazole prophylaxis",
+    "Wait until 18 months of age before any HIV testing",
+    "Start the baby on full ART at once without any test",
+    "Stop breastfeeding at once and give formula milk only"
    ],
    "e": "HIV-exposed infants get early infant diagnosis at 6 weeks and cotrimoxazole until infection is excluded."
   },
@@ -526,10 +533,10 @@
    "c": "A 20-year-old man has had urethral discharge and painful urination for 3 days.",
    "q": "What is the correct syndromic approach?",
    "o": [
-    "Treat for gonorrhoea and chlamydia, counsel, offer HIV testing and treat the partner",
-    "Treat with paracetamol only",
-    "Wait for culture results",
-    "Treat only if there is a rash"
+    "Treat for gonorrhoea and chlamydia, and treat the partner",
+    "Give paracetamol and ask him to return if it persists",
+    "Wait for the culture result before any treatment",
+    "Treat only if a genital rash is also present on examination"
    ],
    "e": "Syndromic management treats the likely causes at the first visit."
   },
@@ -557,10 +564,10 @@
   {
    "q": "A GeneXpert result of 'rifampicin resistance detected' suggests:",
    "o": [
-    "Possible drug-resistant TB needing referral and further tests",
-    "Drug-sensitive TB",
-    "No TB",
-    "A technical fault only"
+    "Possible drug-resistant TB, so refer for more tests",
+    "Drug-sensitive TB, so start the standard regimen",
+    "No TB, so repeat the test only if symptoms worsen",
+    "A technical fault, so repeat the same test only"
    ],
    "e": "Isoniazid resistance is tested separately."
   },
@@ -577,10 +584,10 @@
   {
    "q": "Cotrimoxazole prophylaxis in HIV helps prevent:",
    "o": [
-    "Pneumocystis pneumonia, toxoplasmosis and some bacterial infections",
-    "Tuberculosis only",
-    "Malaria only",
-    "Hepatitis B"
+    "Pneumocystis pneumonia and toxoplasmosis",
+    "Tuberculosis in all contacts of the patient",
+    "Malaria in pregnant women only",
+    "Hepatitis B in infants of positive mothers"
    ],
    "e": "It is given to HIV-exposed infants from 6 weeks and to people with advanced HIV."
   },
@@ -653,6 +660,36 @@
     "Only people with cough"
    ],
    "e": "Exclude active TB first."
+  },
+  {
+   "q": "A patient has a cough for more than 2 weeks, night sweats and weight loss. The first step is a:",
+   "o": [
+    "Sputum GeneXpert test and an HIV test",
+    "Week of antibiotics and a review after",
+    "Cough syrup and advice to rest at home",
+    "Chest X-ray only and no sputum test"
+   ],
+   "e": "Presumptive TB needs a bacteriological test first, and every TB patient is offered an HIV test."
+  },
+  {
+   "q": "Hepatitis B is transmitted mainly by:",
+   "o": [
+    "Blood, unprotected sex and mother to baby",
+    "Contaminated food and drinking water",
+    "Bites from infected mosquitoes",
+    "Coughs and sneezes in a crowded room"
+   ],
+   "e": "Hepatitis B spreads through blood and body fluids. Contaminated food and water spread hepatitis A."
+  },
+  {
+   "q": "Which statement about HIV pre-exposure prophylaxis (PrEP) is correct?",
+   "o": [
+    "It is taken by an HIV-negative person at ongoing risk",
+    "It cures HIV in a person who is already infected",
+    "It is given only after a needle-stick injury",
+    "It replaces condoms for preventing other STIs"
+   ],
+   "e": "PrEP is for HIV-negative people at substantial risk. It does not protect against other STIs."
   }
  ],
  "pairs": [

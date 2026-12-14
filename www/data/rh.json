@@ -145,19 +145,19 @@
    "q": "DMPA-IM is repeated every:",
    "o": [
     "3 months (13 weeks)",
-    "1 month",
-    "6 months",
-    "1 year"
+    "1 month (4 weeks)",
+    "6 months (26 weeks)",
+    "12 months (52 weeks)"
    ],
    "e": "A grace period of up to 4 weeks late is allowed."
   },
   {
    "q": "Which criteria define the Lactational Amenorrhoea Method (LAM)?",
    "o": [
-    "Under 6 months postpartum, exclusively breastfeeding and amenorrhoeic",
-    "Under 12 months, any feeding",
-    "Over 6 months, on demand",
-    "Anyone who is breastfeeding"
+    "Under 6 months, fully breastfeeding and amenorrhoeic",
+    "Under 12 months, giving any type of feeding",
+    "Over 6 months, breastfeeding on demand and no periods",
+    "Any woman who is still breastfeeding her baby"
    ],
    "e": "LAM is about 98% effective if all three criteria are met. Plan the next method early."
   },
@@ -175,9 +175,9 @@
    "q": "Levonorgestrel emergency contraception is best taken within:",
    "o": [
     "72 hours of unprotected sex",
-    "24 hours",
-    "7 days",
-    "14 days"
+    "24 hours of unprotected sex",
+    "7 days of unprotected sex",
+    "14 days of unprotected sex"
    ],
    "e": "The dose is 1.5 mg once. It may work up to 120 hours but is less effective with delay."
   },
@@ -234,10 +234,10 @@
   {
    "q": "Female genital mutilation is prohibited in Kenya under:",
    "o": [
-    "The Prohibition of Female Genital Mutilation Act, 2011",
-    "The Public Health Act only",
-    "No law",
-    "Customary law"
+    "The Prohibition of FGM Act, 2011",
+    "The Public Health Act of 1921 only",
+    "No law, only a Presidential decree",
+    "Customary law of the communities"
    ],
    "e": "Nurses must counsel, manage complications sensitively and report. They must not perform it."
   },
@@ -245,9 +245,9 @@
    "q": "Why are condoms recommended as dual protection?",
    "o": [
     "They prevent both pregnancy and STIs including HIV",
-    "They cure STIs",
-    "They only prevent pregnancy",
-    "They treat infertility"
+    "They cure most STIs when used consistently",
+    "They prevent pregnancy but give no STI cover",
+    "They treat infertility when used for a year"
    ],
    "e": "Promote correct and consistent use alongside other methods."
   },
@@ -285,10 +285,10 @@
    "c": "A 28-year-old mother is 4 months postpartum, exclusively breastfeeding, and her periods have not returned. She wants contraception.",
    "q": "Which statement is correct?",
    "o": [
-    "LAM can be relied on now, but she needs another method as soon as any condition stops applying",
-    "LAM works until the baby is 12 months old",
-    "A combined pill is the best first choice",
-    "She needs no method until she stops breastfeeding"
+    "LAM works now; she needs another method when a condition ends",
+    "LAM works reliably until the baby is 12 months old",
+    "A combined pill is the best first choice for her now",
+    "She needs no method until she has stopped breastfeeding"
    ],
    "e": "LAM needs all three: baby under 6 months, full breastfeeding and no return of periods."
   },
@@ -296,10 +296,10 @@
    "c": "A 32-year-old woman living with HIV has never been screened for cervical cancer.",
    "q": "What is the correct advice?",
    "o": [
-    "Screen now with VIA or an HPV test, and screen more often than women without HIV",
-    "Screening is only needed after age 50",
-    "Screen only if she has symptoms",
-    "Screening is not needed if she takes ART"
+    "Screen now with VIA or HPV test, and more often than others",
+    "Screening is only needed after she turns 50 years old",
+    "Screen only if she has symptoms such as bleeding",
+    "Screening is not needed while she is on effective ART"
    ],
    "e": "HIV increases the risk of persistent HPV infection and cervical cancer, so screening starts early and is repeated more frequently."
   },
@@ -331,7 +331,8 @@
     "Guide",
     "Gather"
    ],
-   "e": "Greet, Ask, Tell, Help, Explain, Return."
+   "e": "Greet, Ask, Tell, Help, Explain, Return.",
+   "x": 1
   },
   {
    "q": "An injectable DMPA dose can be given up to how late and still be effective?",
@@ -356,10 +357,10 @@
   {
    "q": "A woman misses 2 combined pills in a pack. The correct advice is:",
    "o": [
-    "Take the latest missed pill, continue the pack and use condoms for 7 days",
-    "Stop the pack and start a new one",
-    "Double the next doses for a week",
-    "Do nothing"
+    "Take the missed pill now and use condoms for 7 days",
+    "Stop the pack and begin a new one tomorrow",
+    "Double the next pills for the rest of the week",
+    "Do nothing, because two missed pills are safe"
    ],
    "e": "Consider emergency contraception if she had unprotected sex."
   },
@@ -371,7 +372,8 @@
     "10 days",
     "3 weeks"
    ],
-   "e": "It still has some effect up to 120 hours, but the sooner the better."
+   "e": "It still has some effect up to 120 hours, but the sooner the better.",
+   "x": 1
   },
   {
    "q": "The most effective emergency contraceptive is:",
@@ -381,7 +383,8 @@
     "A condom after sex",
     "Douching"
    ],
-   "e": "The IUCD also gives ongoing contraception."
+   "e": "The IUCD also gives ongoing contraception.",
+   "x": 1
   },
   {
    "q": "The egg survives about:",
@@ -401,15 +404,16 @@
     "35 to 45 days",
     "Any length"
    ],
-   "e": "They avoid unprotected sex on days 8 to 19."
+   "e": "They avoid unprotected sex on days 8 to 19.",
+   "x": 1
   },
   {
    "q": "Infertility is defined as failure to conceive after:",
    "o": [
     "12 months of regular unprotected sex",
-    "3 months",
-    "6 months",
-    "5 years"
+    "3 months of trying to conceive",
+    "6 months of regular unprotected sex",
+    "5 years without any contraception"
    ],
    "e": "Both partners should be assessed."
   },
@@ -437,9 +441,9 @@
    "q": "Cervical cancer is caused by persistent infection with:",
    "o": [
     "High-risk HPV types such as 16 and 18",
-    "Herpes simplex",
-    "Chlamydia",
-    "HIV directly"
+    "Herpes simplex virus type 2 infection",
+    "Untreated chlamydia infection",
+    "HIV acting directly on the cervix"
    ],
    "e": "HIV makes persistence more likely, but HPV is the cause."
   },
@@ -447,9 +451,9 @@
    "q": "On VIA, an abnormal area turns:",
    "o": [
     "White (acetowhite)",
-    "Blue",
-    "Black",
-    "Red"
+    "Blue-black after the acid",
+    "Bright red and bleeding",
+    "Brown and pigmented"
    ],
    "e": "Small lesions can be treated with cryotherapy at the same visit."
   },
@@ -491,7 +495,8 @@
     "14 days",
     "1 month"
    ],
-   "e": "Emergency contraception can be given up to 5 days."
+   "e": "Emergency contraception can be given up to 5 days.",
+   "x": 1
   },
   {
    "q": "Female genital mutilation is prohibited in Kenya by:",
@@ -501,16 +506,17 @@
     "The Children Act 1900",
     "The Marriage Act 1902"
    ],
-   "e": "The Act protects girls and prescribes penalties."
+   "e": "The Act protects girls and prescribes penalties.",
+   "x": 1
   },
   {
    "c": "A woman had unprotected sex 3 days ago and is worried about pregnancy. She uses no contraception.",
    "q": "What can you offer?",
    "o": [
-    "Emergency contraception: levonorgestrel 1.5 mg now, or a copper IUCD within 5 days, and counselling on ongoing contraception",
-    "Nothing, because it is too late",
-    "A pregnancy test only and review in a month",
-    "Antibiotics"
+    "Levonorgestrel 1.5 mg now, or a copper IUCD within 5 days",
+    "Nothing, because it is too late to prevent pregnancy",
+    "A pregnancy test now and review in one month",
+    "A course of antibiotics to prevent pregnancy"
    ],
    "e": "EC works best the sooner it is taken. The copper IUCD is the most effective option."
   },
@@ -518,10 +524,10 @@
    "c": "A woman at 9 weeks has lower abdominal pain, light vaginal bleeding, a missed period and fainting. Pulse 120, BP 80/50.",
    "q": "What is the suspected diagnosis and first action?",
    "o": [
-    "Ruptured ectopic pregnancy: resuscitate with IV fluids and arrange urgent surgery",
-    "Threatened abortion: advise bed rest",
-    "Urinary tract infection: give antibiotics",
-    "Normal early pregnancy bleeding"
+    "Ruptured ectopic: resuscitate and arrange urgent surgery",
+    "Threatened abortion: bed rest and review in a week",
+    "Urinary tract infection: give oral antibiotics and fluids",
+    "Normal early pregnancy bleeding: reassure and discharge"
    ],
    "e": "Shock with pain and a missed period is a ruptured ectopic until proven otherwise."
   },
@@ -529,12 +535,42 @@
    "c": "A 25-year-old woman arrives 48 hours after being raped.",
    "q": "Which care is still appropriate?",
    "o": [
-    "HIV PEP, emergency contraception, STI treatment, hepatitis B and tetanus as needed, counselling and completing the PRC and P3 forms",
-    "Nothing, because the time limit has passed",
-    "Counselling only",
-    "Emergency contraception only"
+    "HIV PEP, emergency contraception, STI treatment and counselling",
+    "Nothing medical, because the 72-hour time limit has already passed",
+    "Counselling and a police referral only, with no medical treatment",
+    "Emergency contraception only, then discharge with a review date"
    ],
    "e": "PEP can start up to 72 hours and EC up to 5 days after the assault."
+  },
+  {
+   "q": "A woman is 2 weeks late for her DMPA injection and has no pregnancy symptoms. You should:",
+   "o": [
+    "Exclude pregnancy, give the injection, use condoms for 7 days",
+    "Ask her to wait for her next period before restarting DMPA",
+    "Give a double dose of DMPA now to make up for the delay",
+    "Refer her to hospital for a pregnancy scan before anything"
+   ],
+   "e": "A 2-week delay is within the window. Reasonably exclude pregnancy, give the dose and advise a backup method for 7 days."
+  },
+  {
+   "q": "Which symptom in a woman on combined pills needs urgent attention?",
+   "o": [
+    "Severe pain and swelling in one leg",
+    "Mild nausea during the first month",
+    "Light spotting in the first three months",
+    "Slight breast tenderness in the first cycle"
+   ],
+   "e": "Leg pain and swelling may be a deep vein thrombosis, a rare but serious risk."
+  },
+  {
+   "q": "The copper IUCD works mainly by:",
+   "o": [
+    "Stopping sperm from fertilising an egg",
+    "Stopping ovulation in every cycle",
+    "Dissolving a fertilised egg after implantation",
+    "Making the uterus lining thicker each month"
+   ],
+   "e": "Copper is toxic to sperm and prevents fertilisation."
   }
  ],
  "pairs": [

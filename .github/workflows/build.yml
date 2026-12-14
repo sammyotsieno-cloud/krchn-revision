@@ -46,11 +46,15 @@ jobs:
           APKSIGNER=$(ls -d $ANDROID_HOME/build-tools/*/apksigner | sort -V | tail -1)
           $APKSIGNER sign --ks signing/debug.keystore --ks-pass pass:android --key-pass pass:android --ks-key-alias androiddebugkey --out krchn-revision.apk android/app/build/outputs/apk/debug/app-debug.apk
           $APKSIGNER verify --print-certs krchn-revision.apk | grep -i sha-256
+          EXPECT=$(keytool -list -keystore signing/debug.keystore -storepass android | grep -i 'SHA-256' | sed 's/.*: //' | tr -d ':' | tr 'A-F' 'a-f')
+          GOT=$($APKSIGNER verify --print-certs krchn-revision.apk | grep -i -m1 'SHA-256 digest' | sed 's/.*: //' | tr 'A-F' 'a-f')
+          echo "expected $EXPECT"
+          echo "signed   $GOT"
+          [ -n "$EXPECT" ] && [ "$EXPECT" = "$GOT" ]
 
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp android/app/build/outputs/apk/debug/app-debug.apk krchn-revision.apk
           gh release delete latest --yes --cleanup-tag || true
           gh release create latest krchn-revision.apk --target "${{ github.sha }}" --title "Latest build" --notes "Build ${{ github.run_number }}"

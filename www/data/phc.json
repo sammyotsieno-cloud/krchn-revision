@@ -79,6 +79,21 @@
     "**UHC:** services without financial hardship. **SDG 3:** good health and well-being."
    ],
    "trap": "Health promotion is more than health education. It includes policy, environment and community action."
+  },
+  {
+   "h": "School health, occupational health and special groups",
+   "why": [
+    "Primary health care reaches people where they learn and work. Schools and workplaces carry their own risks, and the law gives workers specific protections."
+   ],
+   "body": [
+    "**School health programme.** It has four parts: a healthy school environment (safe water, clean latrines, hand washing), health education and life skills, health services such as deworming, immunisation, vision and hearing screening and first aid, and school feeding. Teachers and pupils themselves help to run it. The HPV vaccine is offered to girls at about 10 years. Check the number of doses in your own notes, because the schedule has changed in recent years.",
+    "**Occupational health.** The **Occupational Safety and Health Act, 2007** requires employers to provide a safe and healthy workplace, and the Directorate of Occupational Safety and Health Services inspects workplaces. The **Work Injury Benefits Act, 2007** gives compensation for work-related injury, disease or death, whoever was at fault, and the employer must report the injury to the Directorate.",
+    "**Hazards at work.** Physical hazards include noise and heat. Chemical hazards include pesticides and dust. Biological hazards include needle-stick injuries and TB. Ergonomic hazards come from lifting and posture, and psychosocial hazards from stress and violence.",
+    "**Hierarchy of controls.** From best to weakest: eliminate the hazard, substitute something safer, use engineering controls such as safety syringes and sharps boxes, use administrative controls such as training and rosters, and last of all personal protective equipment (PPE).",
+    "**Vulnerable groups.** Children under five, pregnant women, older people, people with disabilities, adolescents, people living with HIV, the very poor and people affected by emergencies all face barriers to care. The equity principle means giving the greatest effort to those with the greatest need, and no one should be left behind."
+   ],
+   "case": "A farm worker is admitted with pesticide poisoning after spraying without gloves or a mask. After treating him, the nurse reports the case and advises the employer on safer chemicals, training and protective equipment, so that other workers are not harmed.",
+   "trap": "PPE is the LAST step in the hierarchy of controls, not the first. And injury compensation under WIBA does not depend on who was at fault."
   }
  ],
  "questions": [
@@ -116,9 +131,9 @@
    "q": "A community health unit serves approximately:",
    "o": [
     "5,000 people (about 1,000 households)",
-    "500 people",
-    "20,000 people",
-    "50,000 people"
+    "500 people (about 100 households)",
+    "20,000 people (about 4,000 households)",
+    "50,000 people (about 10,000 households)"
    ],
    "e": "A CHP covers about 100 households."
   },
@@ -155,10 +170,10 @@
   {
    "q": "Health promotion is best defined as:",
    "o": [
-    "Enabling people to increase control over and improve their health",
-    "Treating disease in the community",
-    "Giving vaccines only",
-    "Distributing drugs"
+    "Enabling people to take more control of their health",
+    "Treating disease in the community through outreach",
+    "Giving vaccines to children at outreach sessions",
+    "Distributing free drugs to every household"
    ],
    "e": "It goes beyond health education to include policy, environment and community action."
   },
@@ -176,9 +191,9 @@
    "q": "In the Health Belief Model, perceived susceptibility refers to:",
    "o": [
     "A person's belief that they could get the condition",
-    "The cost of treatment",
-    "A cue to action",
-    "Confidence in doing it"
+    "The costs and effort of taking the action",
+    "A cue such as a poster or call that triggers action",
+    "Confidence in their own ability to do it"
    ],
    "e": "Other parts include perceived severity, benefits, barriers, cues to action and self-efficacy."
   },
@@ -205,20 +220,20 @@
   {
    "q": "Universal health coverage means:",
    "o": [
-    "Everyone can access quality services without financial hardship",
-    "Free drugs for civil servants",
-    "All hospitals are national",
-    "Only emergency care is covered"
+    "All people can use quality services without hardship",
+    "Free drugs and hospital care for civil servants only",
+    "All hospitals being run by the national government",
+    "Only emergency care is paid for by the state"
    ],
    "e": "It covers promotion, prevention, treatment, rehabilitation and palliation."
   },
   {
    "q": "A referral is complete when:",
    "o": [
-    "The receiving facility sends feedback to the referring facility",
-    "The patient is sent away",
-    "The patient pays",
-    "The ambulance leaves"
+    "Feedback returns to the referring facility",
+    "The patient arrives at the receiving facility",
+    "The patient has been seen and given treatment",
+    "The ambulance leaves with the patient on board"
    ],
    "e": "Feedback closes the loop and improves continuity of care."
   },
@@ -272,7 +287,8 @@
     "Geneva in 1948",
     "Nairobi in 2010"
    ],
-   "e": "The Astana Declaration of 2018 renewed the commitment."
+   "e": "The Astana Declaration of 2018 renewed the commitment.",
+   "x": 1
   },
   {
    "q": "Which principle means that those with the greatest need receive the greatest effort?",
@@ -287,10 +303,10 @@
   {
    "q": "Which activity best demonstrates intersectoral collaboration?",
    "o": [
-    "Working with the water department, school and chief to protect a spring",
-    "Treating diarrhoea in the clinic",
-    "Writing a report",
-    "Buying equipment"
+    "Working with the water office, school and chief on a spring",
+    "Treating the diarrhoea cases at the clinic every day",
+    "Writing a detailed monthly report for the county office",
+    "Buying more equipment for the health facility store"
    ],
    "e": "Health depends on sectors beyond health, such as water, agriculture and education."
   },
@@ -298,9 +314,9 @@
    "q": "In the ELEMENTS list of PHC, the first E stands for:",
    "o": [
     "Education on health problems",
-    "Epidemiology",
-    "Emergency care",
-    "Elections"
+    "Epidemiology and disease control",
+    "Emergency care and referral",
+    "Elections of health committees"
    ],
    "e": "Education, Locally endemic disease control, Expanded immunisation, Maternal and child health, Essential drugs, Nutrition, Treatment, Safe water."
   },
@@ -322,7 +338,8 @@
     "Level 4",
     "Level 6"
    ],
-   "e": "Level 2 is a dispensary and level 4 is a sub-county hospital."
+   "e": "Level 2 is a dispensary and level 4 is a sub-county hospital.",
+   "x": 1
   },
   {
    "q": "Under devolution, which level of government runs most health service delivery (levels 2 to 5)?",
@@ -332,7 +349,8 @@
     "Community groups only",
     "Private sector only"
    ],
-   "e": "The national government handles policy and national referral hospitals."
+   "e": "The national government handles policy and national referral hospitals.",
+   "x": 1
   },
   {
    "q": "A community health unit serves about:",
@@ -342,7 +360,8 @@
     "50,000 people",
     "100 people"
    ],
-   "e": "A community health promoter looks after about 100 households."
+   "e": "A community health promoter looks after about 100 households.",
+   "x": 1
   },
   {
    "q": "Who supervises community health promoters and links them to the facility?",
@@ -432,15 +451,16 @@
     "Only receive primary care",
     "Only use public hospitals"
    ],
-   "e": "It covers quality, access and financial protection."
+   "e": "It covers quality, access and financial protection.",
+   "x": 1
   },
   {
    "q": "Which statement about primary health care is correct?",
    "o": [
-    "It is an approach to the whole health system, including prevention and community action",
-    "It means only dispensary-level treatment",
-    "It excludes health education",
-    "It is only for children"
+    "An approach to the whole health system, including prevention",
+    "It means only basic treatment given at dispensary level",
+    "It leaves out health education and community work",
+    "It is only meant for mothers and children under five"
    ],
    "e": "It emphasises equity, participation and intersectoral work."
   },
@@ -448,10 +468,10 @@
    "c": "A dispensary nurse sees a child with severe pneumonia who needs oxygen and injectable antibiotics, which the dispensary lacks.",
    "q": "What is the correct approach?",
    "o": [
-    "Give a first dose of antibiotic if possible, stabilise, write a referral note and send the child with an escort",
-    "Send the family away to find transport",
-    "Treat with syrup and review next week",
-    "Admit and wait for improvement"
+    "Give a first antibiotic dose, stabilise and send with a referral note",
+    "Ask the family to find transport and come back in the morning",
+    "Treat with a cough syrup and ask the family to return in a week",
+    "Admit to the ward and wait for improvement before referring"
    ],
    "e": "A safe referral is stabilised, communicated and accompanied."
   },
@@ -459,10 +479,10 @@
    "c": "A community health unit has not submitted monthly reports for 3 months.",
    "q": "What is the best response?",
    "o": [
-    "A supportive supervision visit with the community health assistant to find the cause and solve it together",
-    "Punish the promoters",
-    "Close the unit",
-    "Ignore it"
+    "A supportive supervision visit to find the cause",
+    "A warning letter to the promoters for poor reporting",
+    "Closing the unit until new promoters are trained",
+    "Leaving it alone because promoters are volunteers"
    ],
    "e": "Supportive supervision solves problems and keeps people motivated."
   },
@@ -470,12 +490,83 @@
    "c": "A family has to sell livestock to pay a child's hospital bill.",
    "q": "Which concept does this illustrate?",
    "o": [
-    "Catastrophic out-of-pocket health spending, which universal health coverage aims to prevent",
-    "Health promotion",
-    "Intersectoral collaboration",
-    "Appropriate technology"
+    "Catastrophic out-of-pocket health spending",
+    "Health promotion through community education",
+    "Intersectoral collaboration with other sectors",
+    "Appropriate technology for local settings"
    ],
    "e": "UHC protects people from financial hardship when they seek care."
+  },
+  {
+   "q": "In the hierarchy of controls, which comes first?",
+   "o": [
+    "Eliminating the hazard",
+    "Using personal protective equipment",
+    "Giving staff safety training",
+    "Putting up warning signs"
+   ],
+   "e": "Always try to remove the hazard first. PPE is the last line of defence."
+  },
+  {
+   "q": "Compensation for work-related injury and disease in Kenya is provided under the:",
+   "o": [
+    "Work Injury Benefits Act, 2007",
+    "Public Health Act, Cap 242",
+    "Pharmacy and Poisons Act, Cap 244",
+    "Sexual Offences Act, 2006"
+   ],
+   "e": "WIBA 2007 provides compensation whoever was at fault."
+  },
+  {
+   "q": "The Occupational Safety and Health Act, 2007 requires the employer to:",
+   "o": [
+    "Provide a safe and healthy workplace",
+    "Pay all the workers' family medical bills",
+    "Give every worker a free house near work",
+    "Treat workers only after an injury occurs"
+   ],
+   "e": "The employer has a duty to provide a safe and healthy work environment."
+  },
+  {
+   "q": "Which is an example of an engineering control against needle-stick injury?",
+   "o": [
+    "Using safety syringes and puncture-proof sharps boxes",
+    "Training staff to recap needles with two hands",
+    "Putting a warning poster in the injection room",
+    "Wearing a second pair of gloves for all injections"
+   ],
+   "e": "Engineering controls remove the hazard by design. Recapping needles is an unsafe practice."
+  },
+  {
+   "q": "Under the principle of equity in primary health care, resources should go first to:",
+   "o": [
+    "Those with the greatest need",
+    "Those who are able to pay",
+    "Those living nearest to the hospital",
+    "Those who work for the government"
+   ],
+   "e": "Equity means effort and resources follow need."
+  },
+  {
+   "q": "Which school activity best reduces worm infestation in children?",
+   "o": [
+    "Regular deworming and hand washing with soap",
+    "Daily vitamin C supplements for all pupils",
+    "Sending home children who have worms",
+    "Giving iron tablets to every pupil each day"
+   ],
+   "e": "Deworming plus hygiene breaks the cycle of reinfection."
+  },
+  {
+   "q": "What is the best long-term action?",
+   "o": [
+    "Advise the employer on safer chemicals, training and PPE",
+    "Tell all the workers to wash their hands more often",
+    "Advise the injured worker to look for a new job",
+    "Give all the farm workers a monthly vitamin supplement"
+   ],
+   "e": "Prevent harm at its source: safer chemicals, training and protective equipment.",
+   "c": "A farm worker is admitted with pesticide poisoning after spraying without gloves or a mask. After treating him, the nurse wants to prevent others from being harmed."
   }
  ],
  "pairs": [

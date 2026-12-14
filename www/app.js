@@ -22,7 +22,7 @@ function home(){
   +'<div class="chip">'+flame(30)+'<b>'+live+'</b><span>day streak</span></div>'
   +'<div class="chip"><b>Lv '+L.l+'</b><span>'+L.title+'</span><div class="lvbar"><i style="width:'+(100*L.cur/L.need)+'%"></i></div></div>'
   +'<div class="chip">'+ringSVG(Math.min(1,today/GOAL))+'<b>'+Math.min(today,GOAL)+'/'+GOAL+'</b><span>today</span></div></section>'
-  +RDY+'<button class="btn pri" data-act="revise" '+(todo?'':'disabled')+'><span>Revise now<small>'+(todo?todo+(todo===1?' question':' questions')+' today':'Nothing due. Practice anyway below')+'</small></span></button>'
+  +RDY+planCard()+'<button class="btn pri" data-act="revise" '+(todo?'':'disabled')+'><span>Revise now<small>'+(todo?todo+(todo===1?' question':' questions')+' today':'Nothing due. Practice anyway below')+'</small></span></button>'
   +'<button class="btn sun" data-act="practice"><span>Practice anyway<small>15 questions, weakest first</small></span></button>'+examBtn()
   +'<h2>Play</h2><div class="two">'
   +'<button class="play speed" data-act="speed">'+bolt(30)+'<b>Speed round</b><span>60 seconds. How many can you get right?</span></button>'
@@ -97,7 +97,7 @@ function finish(){if(S&&S.mode==='exam'&&!S.done){finishExam();return}
   if(!S||S.done)return;
   clearInterval(tick);S.done=true;
   const speed=S.mode==='speed';
-  if(speed){db.best.speed=Math.max(db.best.speed,S.right)}
+  if(S.plan)markPlan(S.plan);if(speed){db.best.speed=Math.max(db.best.speed,S.right)}
   else if(S.first>0){db.xp+=20;S.xp+=20}
   if(!speed&&S.first>=10&&S.right===S.first)db.flagPerfect=true;
   S.lv1=lvl(db.xp);S.lv0=lvl(S.xp0);S.nb=checkBadges();save();
@@ -186,7 +186,7 @@ app.addEventListener('click',e=>{
   else if(a==='speed')startSpeed();
   else if(a==='tq'){const t=topics.find(x=>x.id===b.dataset.t);start(shuffle(withTopic(t)),t.title)}
   else if(a==='mg')startMatch(b.dataset.t,+b.dataset.i);
-  else if(a==='exam')startExam();else if(a==='cases')startCases();else if(a==='xgo')examGo(+b.dataset.d);else if(a==='xfin')finish();else if(a==='xjump'){S.i=+b.dataset.i;examView();window.scrollTo(0,0)}else if(a==='xmiss')start(S.missed,'Exam mistakes');else if(a==='xweak'){const tt=topics.find(x=>x.id===b.dataset.t);start(shuffle(withTopic(tt)),tt.title)}else if(a==='wdrill')start(weakSet().slice(0,15),'Weak spots');else if(a==='next'){advance()}
+  else if(a==='exam')startExam();else if(a==='cases')startCases();else if(a==='xgo')examGo(+b.dataset.d);else if(a==='xfin')finish();else if(a==='xjump'){S.i=+b.dataset.i;examView();window.scrollTo(0,0)}else if(a==='xmiss')start(S.missed,'Exam mistakes');else if(a==='xweak'){const tt=topics.find(x=>x.id===b.dataset.t);start(shuffle(withTopic(tt)),tt.title)}else if(a==='wdrill')start(weakSet().slice(0,15),'Weak spots');else if(a==='plan')startPlan(b.dataset.k);else if(a==='xdate'){const el=document.getElementById('xd');db.examDate=el?el.value:'';save();route()}else if(a==='next'){advance()}
   else if(a==='quit'){if(S&&S.mode==='exam'&&!S.done&&!S.arm){S.arm=1;toast('Tap X again to abandon the exam');return}clearInterval(tick);const was=M?'#/games':'#/';S=null;M=null;nav(was)}
   else if(a==='snd'){db.sound=!db.sound;save();b.textContent='Sound: '+(db.sound?'on':'off');if(db.sound)sfx.tap()}
   else if(a==='badge'){const bd=BADGES.find(x=>x.id===b.dataset.b);toast(bd.n+': '+bd.d+(db.badges[bd.id]?' (unlocked)':''))}
@@ -201,7 +201,7 @@ window.addEventListener('hashchange',route);
     const ids=await (await fetch('data/index.json')).json();
     topics=await Promise.all(ids.map(async id=>{
       const t=await (await fetch('data/'+id+'.json')).json();
-      t.id=id;t.questions.forEach((q,i)=>q.id=id+'-'+i);return t}));
+      t.id=id;t.questions.forEach((q,i)=>q.id=id+'-'+i);t.questions=t.questions.filter(q=>!q.x);return t}));
     route();
   }catch(e){app.innerHTML='<p>Could not load content: '+esc(e)+'</p>'}
 })();
@@ -240,8 +240,8 @@ function weakView(){
 }
 function startCases(){const c=shuffle(allQ().filter(q=>q.c)).slice(0,10);start(c,'Case scenarios')}
 const mmss=s=>{s=Math.max(0,s);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
-function startExam(){
-  const qs=examSet(EXAM_N);if(!qs.length)return;
+function startExam(n){
+  const qs=examSet(n||EXAM_N);if(!qs.length)return;
   newSession(qs,'Mock exam','exam');
   S.tmax=qs.length*60;S.t=S.tmax;S.t0=Date.now();
   tick=setInterval(()=>{
@@ -282,7 +282,7 @@ function finishExam(){
   S.rows=Object.keys(rows).map(k=>rows[k]).sort((a,b)=>a.r/a.n-b.r/b.n);
   S.used=Math.min(S.tmax,Math.round((Date.now()-S.t0)/1000));
   S.xp=right*2+(pct>=70?20:5);db.xp+=S.xp;
-  db.exams.push({t:Date.now(),s:pct,n:n});db.exams=db.exams.slice(-20);
+  markPlan('mock');db.exams.push({t:Date.now(),s:pct,n:n});db.exams=db.exams.slice(-20);
   if(pct>=70&&n>=30)db.flagExam=true;
   S.lv1=lvl(db.xp);S.lv0=lvl(S.xp0);S.nb=checkBadges();save();
   nav('#/quiz');window.scrollTo(0,0);
@@ -303,4 +303,45 @@ function examResult(){
    +(w&&w.r<w.n?'<button class="btn sun" data-act="xweak" data-t="'+w.id+'"><span>Drill your weakest topic<small>'+esc(w.t)+'</small></span></button>':'')
    +'<a class="btn pri" href="#/">Back home</a>';
   if(good||up){confetti();sfx.win()}
+}
+
+/* ---------- v4 additions: daily plan and exam countdown ---------- */
+function daysLeft(){
+  if(!db.examDate)return null;
+  const t=new Date(db.examDate+'T00:00:00'),n=new Date();n.setHours(0,0,0,0);
+  const d=Math.round((t-n)/DAY);return isNaN(d)?null:d;
+}
+function planTasks(){
+  const d=daysLeft(),a=allQ(),due=a.filter(isDue).length,nw=weakSet().length;
+  const t=[{k:'rev',t:'Revise what is due',s:due?due+' due now':'Nothing due, a practice set instead'},
+           {k:'weak',t:'Fix weak spots',s:nw?nw+' missed questions':'Your weakest topic'}];
+  if(d!==null&&d>=3&&d<=7)t.push({k:'mock',t:'Mini mock exam',s:'20 questions, 20 minutes'});
+  else if(d===null||d<0||d>7)t.push({k:'case',t:'Case scenarios',s:'8 real-life situations'});
+  return t;
+}
+function planDone(){const d=dayKey();return !!db.plan&&db.plan.d===d&&planTasks().every(x=>db.plan.done[x.k])}
+function markPlan(k){
+  const d=dayKey();if(!db.plan||db.plan.d!==d)db.plan={d:d,done:{}};
+  const was=planDone();db.plan.done[k]=1;save();
+  if(!was&&planDone())setTimeout(()=>toast('Daily plan complete! Well done.'),1200);
+}
+function planCard(){
+  const d=daysLeft(),tasks=planTasks(),done=(db.plan&&db.plan.d===dayKey())?db.plan.done:{};
+  const nd=tasks.filter(x=>done[x.k]).length;
+  const head=(d===null||d<0)?"Today's plan":d===0?'Exam day. Breathe, you are ready.':d+' day'+(d===1?'':'s')+' to your exam';
+  const note=(d!==null&&d>=1&&d<=2)?'Last stretch: no new topics. Revise, fix weak spots and rest well.':(d!==null&&d>=3&&d<=7)?'Final week: a short mock every day, then fix what it shows.':'';
+  const rows=d===0?'':tasks.map(x=>'<button class="ptask'+(done[x.k]?' on':'')+'" data-act="plan" data-k="'+x.k+'"><span class="ck">'+(done[x.k]?'&#10003;':'')+'</span><span><b>'+esc(x.t)+'</b><small>'+esc(x.s)+'</small></span></button>').join('');
+  return '<section class="plan"><div class="plan-h"><div><p class="eb">Daily plan</p><h2>'+esc(head)+'</h2></div>'+(d===0?'':'<span class="plan-n">'+nd+'/'+tasks.length+'</span>')+'</div>'
+   +(note?'<p class="note">'+esc(note)+'</p>':'')+rows
+   +'<div class="xdate"><label for="xd">Exam date</label><input id="xd" type="date" value="'+esc(db.examDate||'')+'"><button class="lnk" data-act="xdate">Save</button></div></section>';
+}
+function startPlan(k){
+  if(k==='mock'){startExam(20);if(S)S.plan='mock';return}
+  let qs,title;
+  if(k==='rev'){qs=dueSet();title='Revision';if(!qs.length){qs=practiceSet();title='Practice'}}
+  else if(k==='weak'){
+    qs=weakSet().slice(0,12);title='Weak spots';
+    if(!qs.length){const w=topics.map(t=>({t:t,r:ready(t.questions)})).sort((x,y)=>x.r-y.r)[0];qs=shuffle(withTopic(w.t)).slice(0,10);title='Focus: '+w.t.title}
+  }else{qs=shuffle(allQ().filter(q=>q.c)).slice(0,8);title='Case scenarios'}
+  start(qs,title);if(S&&S.title===title)S.plan=k;
 }

@@ -152,10 +152,10 @@
   {
    "q": "'Controlling' as a function of management involves:",
    "o": [
-    "Comparing performance with set standards and correcting deviations",
-    "Writing job descriptions",
-    "Recruiting staff",
-    "Setting the vision"
+    "Comparing performance with standards and correcting gaps",
+    "Writing job descriptions and organising the roster",
+    "Recruiting, interviewing and appointing new staff",
+    "Setting the vision and long-term goals of the unit"
    ],
    "e": "It closes the loop so that the next plan can improve."
   },
@@ -217,7 +217,8 @@
     "No one",
     "The patient"
    ],
-   "e": "Responsibility can be delegated, but accountability remains with the delegator."
+   "e": "Responsibility can be delegated, but accountability remains with the delegator.",
+   "x": 1
   },
   {
    "q": "Which are the steps of Lewin's change model?",
@@ -273,9 +274,9 @@
    "q": "If a nurse makes an error in a patient record, the correct way to fix it is to:",
    "o": [
     "Draw a single line, write 'error', and sign and date it",
-    "Use correction fluid",
-    "Scribble over it",
-    "Tear out the page"
+    "Cover it with correction fluid and rewrite over it",
+    "Scribble over it heavily until it cannot be read again",
+    "Tear out the page and write a fresh clean one"
    ],
    "e": "Records are legal documents, so the original entry must remain readable."
   },
@@ -303,9 +304,9 @@
    "q": "Confidential patient information may be disclosed without consent when:",
    "o": [
     "It is required by law or to prevent serious harm",
-    "A relative asks",
-    "A colleague is curious",
-    "A journalist asks"
+    "A close relative asks to know the diagnosis",
+    "A colleague from another ward is curious",
+    "A journalist asks about a well-known patient"
    ],
    "e": "Disclose only the minimum necessary and document the reasons."
   },
@@ -342,10 +343,10 @@
   {
    "q": "In SPIKES, the 'P' stands for:",
    "o": [
-    "Perception, finding out what the patient already understands",
-    "Prognosis",
-    "Prescription",
-    "Procedure"
+    "Perception of what the patient already knows",
+    "Prognosis, explaining how the illness will progress",
+    "Prescription, writing out the planned treatment",
+    "Procedure, describing the planned operation"
    ],
    "e": "Setting, Perception, Invitation, Knowledge, Emotions, Strategy."
   },
@@ -357,7 +358,8 @@
     "A lecture",
     "Asking whether she understood"
    ],
-   "e": "Seeing her do it shows whether the skill is learned."
+   "e": "Seeing her do it shows whether the skill is learned.",
+   "x": 1
   },
   {
    "q": "In the Health Belief Model, 'perceived susceptibility' refers to:",
@@ -367,7 +369,8 @@
     "A cue to action",
     "Their confidence in doing it"
    ],
-   "e": "Other parts include severity, benefits, barriers, cues to action and self-efficacy."
+   "e": "Other parts include severity, benefits, barriers, cues to action and self-efficacy.",
+   "x": 1
   },
   {
    "q": "In the stages of change, the stage after contemplation is:",
@@ -377,7 +380,8 @@
     "Action",
     "Pre-contemplation"
    ],
-   "e": "Order: pre-contemplation, contemplation, preparation, action, maintenance."
+   "e": "Order: pre-contemplation, contemplation, preparation, action, maintenance.",
+   "x": 1
   },
   {
    "q": "In the nursing process, the letters ADPIE stand for:",
@@ -403,9 +407,9 @@
    "q": "In triage, a patient requiring immediate life-saving care is classified as:",
    "o": [
     "Red (priority 1)",
-    "Yellow",
-    "Green",
-    "Black"
+    "Yellow (priority 2)",
+    "Green (priority 3)",
+    "Black (priority 4)"
    ],
    "e": "Yellow is urgent, green is minor and black is deceased or non-survivable."
   },
@@ -413,10 +417,10 @@
    "c": "A caller who says he is a patient's employer asks you by phone for the patient's HIV status.",
    "q": "What is the right action?",
    "o": [
-    "Politely decline and explain that patient information is confidential without the patient's consent",
-    "Give the result because he is the employer",
-    "Give part of the information only",
-    "Ask the patient's neighbour to confirm"
+    "Politely decline, explaining that it is confidential",
+    "Give the result, since he is the patient's employer",
+    "Give only part of the result and keep the rest back",
+    "Ask the patient's neighbour to confirm it first"
    ],
    "e": "Confidentiality is broken only when the law requires it or to prevent serious harm."
   },
@@ -424,10 +428,10 @@
    "c": "You delegated a wound dressing to a student nurse. The wound later becomes infected because of poor technique.",
    "q": "Who is accountable?",
    "o": [
-    "The delegating nurse remains accountable for the outcome",
-    "Only the student",
-    "Nobody",
-    "The patient"
+    "The nurse who delegated the task",
+    "Only the student who performed the task",
+    "Nobody, because the task was shared out",
+    "The patient who received the care"
    ],
    "e": "You can delegate the task but not your accountability, so choose the right person and supervise."
   },
@@ -435,10 +439,10 @@
    "c": "A conscious, competent patient refuses a blood transfusion for religious reasons.",
    "q": "What is the right action?",
    "o": [
-    "Respect the decision after giving full information, document it and offer alternatives",
-    "Give the transfusion anyway",
-    "Ask the relatives to decide",
-    "Discharge him with no care"
+    "Respect the decision, document it and offer alternatives",
+    "Give the transfusion anyway because it is life-saving",
+    "Ask the relatives to decide on his behalf",
+    "Discharge him with no further care or advice"
    ],
    "e": "Autonomy applies to competent adults."
   },
@@ -548,9 +552,9 @@
    "q": "Consent for treatment of a young child is given by:",
    "o": [
     "A parent or legal guardian",
-    "The child",
-    "A neighbour",
-    "The nurse"
+    "A neighbour who knows the family",
+    "The child, if old enough to talk",
+    "The nurse treating the child"
    ],
    "e": "In an emergency with no guardian available, treatment proceeds under implied consent."
   },
@@ -558,9 +562,9 @@
    "q": "The principle of 'justice' in ethics means:",
    "o": [
     "Fairness in distributing care and resources",
-    "Telling the truth",
-    "Keeping promises",
-    "Avoiding harm"
+    "Telling patients the whole truth always",
+    "Keeping promises made to patients and staff",
+    "Avoiding harm to patients at all costs"
    ],
    "e": "Veracity is truth-telling and fidelity is keeping promises."
   },
@@ -613,6 +617,36 @@
     "Self-efficacy"
    ],
    "e": "Cues trigger the person to act."
+  },
+  {
+   "q": "A staff member keeps arriving late. The nurse in charge should first:",
+   "o": [
+    "Meet the person privately to find the reason",
+    "Issue a final written warning in front of the team",
+    "Report to the county director without any discussion",
+    "Ignore it to avoid upsetting the team"
+   ],
+   "e": "Start with a private, respectful conversation to understand the cause."
+  },
+  {
+   "q": "Right patient, right drug, right dose, right route and right time are the:",
+   "o": [
+    "Five rights of medication administration",
+    "Five steps of the nursing process",
+    "Five functions of management",
+    "Five stages of the change model"
+   ],
+   "e": "These are the five rights of safe drug administration."
+  },
+  {
+   "q": "When a patient refuses treatment, the nurse should document:",
+   "o": [
+    "The information given, the reason and a signature",
+    "A note that the patient was uncooperative today",
+    "Only the date and the nurse's initials",
+    "The name of the relative who came along"
+   ],
+   "e": "Record what was explained, the patient's reasons and, where possible, a signed refusal."
   }
  ],
  "pairs": [

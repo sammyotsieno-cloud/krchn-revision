@@ -106,6 +106,21 @@
    ],
    "case": "A mother says her 8-month-old cannot sit alone. Sitting without support is expected by about 6 months, so this is a delay. Check other milestones, assess for causes and refer if several are delayed.",
    "trap": "A single normal weight does not guarantee growth. A flat line over two visits is the warning."
+  },
+  {
+   "h": "Common childhood problems",
+   "why": [
+    "Beyond the big IMCI conditions, many clinic visits are for anaemia, ear problems, poisoning and children who may be unsafe at home. Each has one key action the examiner expects."
+   ],
+   "body": [
+    "**Anaemia.** Look for palmar pallor, tiredness and poor feeding. Severe pallor, or pallor with fast breathing or signs of heart failure, needs urgent referral. Otherwise treat the cause (malaria, hookworm, poor diet), give iron, deworm a child over one year, counsel on feeding and review after 14 days.",
+    "**Ear problems.** A **tender swelling behind the ear** is mastoiditis, an emergency: give the first dose of an antibiotic and paracetamol and refer urgently. **Acute ear infection** (discharge for less than 14 days, or ear pain) is treated with oral amoxicillin and dry wicking. **Chronic ear infection** (discharge for 14 days or more) is treated by dry wicking and quinolone ear drops. Never put oil or herbs in the ear.",
+    "**Poisoning.** For **kerosene, acids and alkalis never induce vomiting**, because the child may breathe the substance into the lungs. Keep the child calm and upright, watch the breathing, and refer. For organophosphate pesticides remove contaminated clothing, wash the skin and give atropine under medical direction. Prevent poisoning by storing chemicals in labelled containers, out of reach and never in drink bottles.",
+    "**Child protection.** Warning signs include injuries that do not match the history, patterned bruises or burns, delay in seeking care, a fearful or withdrawn child and neglect. Treat the child, record exactly what was said and seen, keep the child safe and report through the channels set out in the Children Act, 2022, such as the children's officer. Do not confront the family alone.",
+    "**HIV in children.** Every child diagnosed with HIV starts ART, whatever the age or CD4 count, together with cotrimoxazole prophylaxis. Support the family with adherence, nutrition and an age-appropriate plan for disclosure."
+   ],
+   "case": "A mother brings a 3-year-old who drank kerosene from a soda bottle 20 minutes ago. He is coughing but alert. The nurse does not induce vomiting, keeps him upright and calm, checks his breathing rate and refers him for observation.",
+   "trap": "Never induce vomiting for kerosene, acids or alkalis. And a swelling behind the ear means mastoiditis, an emergency, not an ordinary ear infection."
   }
  ],
  "questions": [
@@ -113,9 +128,9 @@
    "q": "Vitamin A supplementation for a child aged 6 to 11 months is:",
    "o": [
     "100,000 IU single dose",
-    "200,000 IU",
-    "50,000 IU",
-    "25,000 IU"
+    "200,000 IU single dose",
+    "50,000 IU single dose",
+    "25,000 IU single dose"
    ],
    "e": "Children aged 12 to 59 months get 200,000 IU every 6 months."
   },
@@ -133,9 +148,9 @@
    "q": "Fast breathing in a child aged 12 months to 5 years is:",
    "o": [
     "40 breaths per minute or more",
-    "50 or more",
-    "30 or more",
-    "60 or more"
+    "50 breaths per minute or more",
+    "30 breaths per minute or more",
+    "60 breaths per minute or more"
    ],
    "e": "Cough plus fast breathing means pneumonia. Treat with oral amoxicillin for 5 days."
   },
@@ -307,7 +322,8 @@
     "60 or more per minute",
     "25 or more per minute"
    ],
-   "e": "Count for a full minute with the child calm."
+   "e": "Count for a full minute with the child calm.",
+   "x": 1
   },
   {
    "q": "The first-line treatment for pneumonia in a child is:",
@@ -317,7 +333,8 @@
     "Ciprofloxacin",
     "Vitamin A only"
    ],
-   "e": "Severe pneumonia needs oxygen, injectable antibiotics and referral."
+   "e": "Severe pneumonia needs oxygen, injectable antibiotics and referral.",
+   "x": 1
   },
   {
    "q": "A child is restless, has sunken eyes and drinks eagerly. This is:",
@@ -337,7 +354,8 @@
     "10 ml per kg in 24 hours",
     "50 ml per feed"
    ],
-   "e": "Reassess after 4 hours."
+   "e": "Reassess after 4 hours.",
+   "x": 1
   },
   {
    "q": "The daily zinc dose for a child aged 8 months with diarrhoea is:",
@@ -347,7 +365,8 @@
     "50 mg for 5 days",
     "None"
    ],
-   "e": "Under 6 months give 10 mg. Zinc shortens diarrhoea and protects against the next episode."
+   "e": "Under 6 months give 10 mg. Zinc shortens diarrhoea and protects against the next episode.",
+   "x": 1
   },
   {
    "q": "Which diarrhoea needs an antibiotic?",
@@ -397,7 +416,8 @@
     "Normal nutrition",
     "Overweight"
    ],
-   "e": "11.5 to 12.5 cm is moderate acute malnutrition."
+   "e": "11.5 to 12.5 cm is moderate acute malnutrition.",
+   "x": 1
   },
   {
    "q": "Which finding indicates kwashiorkor?",
@@ -407,7 +427,8 @@
     "A big appetite",
     "A normal weight-for-height"
    ],
-   "e": "Marasmus is severe wasting without oedema."
+   "e": "Marasmus is severe wasting without oedema.",
+   "x": 1
   },
   {
    "q": "RUTF is used for:",
@@ -453,10 +474,10 @@
    "c": "A 14-month-old girl weighing 9 kg has had 3 days of watery diarrhoea. She is lethargic, has sunken eyes, cannot drink, and a skin pinch goes back very slowly.",
    "q": "What is the best immediate treatment?",
    "o": [
-    "IV Ringer's lactate 100 ml/kg: 30 ml/kg in 30 minutes then 70 ml/kg over 2.5 hours",
-    "ORS 75 ml/kg over 4 hours at home",
-    "An antibiotic and sent home",
-    "Plan A: extra fluids at home"
+    "IV Ringer's lactate 100 ml/kg: 30 first, then 70 ml/kg",
+    "ORS 75 ml/kg over 4 hours given at home by the mother",
+    "Give an antibiotic and send the child home to rest",
+    "Plan A: extra fluids and continued feeding at home"
    ],
    "e": "This is severe dehydration, so Plan C applies. For a child aged 12 months or more the first 30 ml/kg runs over 30 minutes."
   },
@@ -475,10 +496,10 @@
    "c": "A 3-year-old weighing 14 kg has had fever for 2 days. The malaria RDT is positive and there are no danger signs.",
    "q": "What is the correct treatment?",
    "o": [
-    "Artemether-lumefantrine twice daily for 3 days with fatty food, plus paracetamol for fever",
-    "Injectable artesunate and urgent referral",
-    "Amoxicillin only",
-    "Quinine syrup for 7 days"
+    "Artemether-lumefantrine twice daily for 3 days with food",
+    "Injectable artesunate, then refer urgently for admission",
+    "Oral amoxicillin alone for 5 days, then review",
+    "Oral quinine syrup three times daily for 7 days"
    ],
    "e": "Uncomplicated malaria is treated with the 6-dose AL regimen. Severe malaria needs injectable artesunate."
   },
@@ -486,10 +507,10 @@
    "c": "A 9-month-old has a MUAC of 11.2 cm, bilateral pitting oedema, refuses feeds and is lethargic.",
    "q": "What is the correct approach?",
    "o": [
-    "Admit as complicated severe malnutrition: warmth, treat hypoglycaemia and infection, and start F-75 feeds",
-    "Send home with RUTF",
-    "Give rapid IV fluids",
-    "Start a high-protein diet immediately"
+    "Admit, warm, treat infection and hypoglycaemia, give F-75",
+    "Send the child home with RUTF and review in two weeks",
+    "Give rapid IV fluids to correct the dehydration first",
+    "Start a high-protein diet immediately to rebuild muscle"
    ],
    "e": "Oedema with danger signs means complicated SAM. Rapid IV fluids can cause heart failure unless the child is in shock."
   },
@@ -497,10 +518,10 @@
    "c": "A mother says her 7-month-old gets only breast milk and thin porridge, and she stopped adding other foods because the baby vomited once.",
    "q": "What is the best advice?",
    "o": [
-    "Continue breastfeeding and give thick, varied foods 2 to 3 times a day, adding meat, legumes, eggs and vegetables one at a time",
-    "Stop all foods for a week",
-    "Replace breast milk with cow's milk",
-    "Give only thin porridge until 12 months"
+    "Continue breastfeeding and add thick, varied foods",
+    "Stop all solid foods for a week until the stomach settles",
+    "Replace breast milk with cow's milk from now on",
+    "Give only thin porridge until she is 12 months old"
    ],
    "e": "At 6 to 8 months, babies need thick, energy and nutrient-rich foods alongside breastfeeding."
   },
@@ -518,9 +539,9 @@
    "q": "Stridor in a calm child indicates:",
    "o": [
     "Severe disease needing urgent referral",
-    "A simple cold",
-    "Asthma",
-    "Normal breathing"
+    "A simple cold needing only home care",
+    "Asthma needing a salbutamol inhaler",
+    "Normal breathing in a calm child"
    ],
    "e": "Check for croup, foreign body or epiglottitis."
   },
@@ -568,19 +589,19 @@
    "q": "In a child with SAM, the 'appetite test' is used to decide:",
    "o": [
     "Whether the child can be treated at home with RUTF",
-    "The diagnosis of malaria",
-    "Vaccine eligibility",
-    "The need for vitamin A"
+    "Whether malaria is the cause of the wasting",
+    "Whether the child can receive routine vaccines",
+    "Whether the child needs a vitamin A capsule now"
    ],
    "e": "A child who passes can be managed as an outpatient. A child who fails needs admission."
   },
   {
    "q": "The first priority in a child with a febrile convulsion is to:",
    "o": [
-    "Protect from injury, keep the airway open and treat the fever and underlying cause",
-    "Restrain the child firmly",
-    "Put a spoon between the teeth",
-    "Give a cold bath"
+    "Protect from injury, keep the airway open and treat the cause",
+    "Hold the child firmly to stop the movements completely",
+    "Put a spoon between the teeth to prevent tongue biting",
+    "Give a cold bath to bring the temperature down fast"
    ],
    "e": "Look for the cause, such as malaria or meningitis."
   },
@@ -588,9 +609,9 @@
    "q": "A child who has diarrhoea and vomiting but drinks well should be:",
    "o": [
     "Given extra fluids and continued feeding",
-    "Starved for 6 hours",
-    "Given only water",
-    "Given antibiotics"
+    "Starved for 6 hours to let the stomach rest",
+    "Given only plain water for the next 24 hours",
+    "Given antibiotics and sent home at once"
    ],
    "e": "Plan A at home with return signs explained to the mother."
   },
@@ -612,7 +633,79 @@
     "4 months",
     "9 months"
    ],
-   "e": "Delayed milestones need assessment."
+   "e": "Delayed milestones need assessment.",
+   "x": 1
+  },
+  {
+   "q": "A tender swelling behind the ear in a child with ear pain indicates:",
+   "o": [
+    "Mastoiditis, needing urgent referral",
+    "Acute otitis media needing amoxicillin only",
+    "Chronic ear discharge needing wicking",
+    "Mumps needing isolation at home"
+   ],
+   "e": "Swelling behind the ear is mastoiditis. Give the first dose of antibiotic and refer urgently."
+  },
+  {
+   "q": "A child has swallowed kerosene. The nurse should avoid:",
+   "o": [
+    "Making the child vomit",
+    "Keeping the child upright and calm",
+    "Watching the breathing rate closely",
+    "Referring for chest assessment"
+   ],
+   "e": "Vomiting can make the kerosene enter the lungs and cause pneumonitis."
+  },
+  {
+   "q": "Treatment of an ear discharge lasting 14 days or more includes:",
+   "o": [
+    "Dry wicking of the ear and quinolone ear drops",
+    "Pouring warm herbal oil into the ear canal",
+    "Syringing the ear with strong disinfectant",
+    "A single dose of injectable gentamicin only"
+   ],
+   "e": "Chronic ear infection is treated by keeping the ear dry (wicking) and using topical quinolone drops."
+  },
+  {
+   "q": "Which finding raises suspicion of child abuse?",
+   "o": [
+    "Injuries that do not match the history given",
+    "A toddler who cries when receiving an injection",
+    "A child who is quiet in an unfamiliar clinic",
+    "A bruise on the shin of an active child"
+   ],
+   "e": "An injury that does not fit the explanation is the classic warning sign."
+  },
+  {
+   "q": "Which is correct for a child diagnosed with HIV?",
+   "o": [
+    "Start ART whatever the age or CD4 count",
+    "Start ART only when the CD4 falls below 350",
+    "Delay ART until the child reaches 5 years",
+    "Give cotrimoxazole alone and defer ART"
+   ],
+   "e": "Current policy is treat all: start ART in every child with HIV."
+  },
+  {
+   "q": "What is the classification and treatment?",
+   "o": [
+    "Chronic ear infection: dry wicking and quinolone ear drops",
+    "Mastoiditis: first-dose antibiotic then urgent referral",
+    "Acute ear infection: oral amoxicillin for 5 days and review",
+    "No infection: reassure the mother and send him home"
+   ],
+   "e": "Discharge for 14 days or more is chronic ear infection. There is no swelling behind the ear, so it is not mastoiditis.",
+   "c": "A 2-year-old has had a discharge from the right ear for 3 weeks. He has no fever and no swelling behind the ear."
+  },
+  {
+   "q": "The safest way to store kerosene at home is in:",
+   "o": [
+    "A labelled container kept out of reach",
+    "An old soda bottle kept on a low shelf",
+    "A cup left under the bed for easy access",
+    "Any bottle as long as it is closed tightly"
+   ],
+   "e": "Never store poisons in drink containers. Children drink from them by mistake."
   }
  ],
  "pairs": [

@@ -98,6 +98,22 @@
    ],
    "case": "A nurse runs a clinic for diabetic foot care to prevent amputations. This is tertiary prevention.",
    "trap": "Screening is secondary prevention, not primary."
+  },
+  {
+   "h": "Descriptive statistics and sampling",
+   "why": [
+    "Data only helps when you can summarise it. A nurse who can read a mean, a median and a spread can tell at once whether birth weights, waiting times or blood pressure readings in a ward are typical or worrying, and can judge whether a survey really represents the population."
+   ],
+   "body": [
+    "**Mean** is the sum divided by the number of values. It uses every value, so one extreme value drags it. **Median** is the middle value once the numbers are in order (the average of the middle two when the count is even), and extreme values hardly move it. **Mode** is the value that occurs most often.",
+    "**Worked example.** Five children are aged 6, 8, 9, 10 and 52 months. The mean is 85 divided by 5, which is 17. The median is 9. The median describes this group better, because the 52 is an outlier that pulls the mean upwards.",
+    "**Range** is the highest value minus the lowest. **Standard deviation (SD)** tells you how far values typically lie from the mean. In a normal, bell-shaped distribution about **68%** of values lie within 1 SD of the mean, about **95%** within 2 SD and about **99.7%** within 3 SD.",
+    "**Skewed data.** When a few very high values stretch the tail to the right, the mean is larger than the median. Use the median for skewed data such as length of hospital stay or waiting time.",
+    "**Sampling.** **Simple random:** everyone has an equal chance, like drawing numbers from a bag. **Systematic:** pick every kth person after a random start, where k is the population divided by the sample size. **Stratified:** divide the population into groups (strata) such as age bands, then sample from each so every group is represented. **Cluster:** choose whole groups such as villages or schools at random, then study everyone in them. **Convenience:** take whoever is easy to reach, which is biased.",
+    "**Charts.** A **histogram** shows continuous data with bars that touch. A **bar chart** shows separate categories with gaps between the bars. A **line graph** shows change over time. A **pie chart** shows parts of a whole. A **scatter plot** shows the relationship between two measurements."
+   ],
+   "case": "A clinic records the waiting times of five patients: 10, 15, 15, 20 and 120 minutes. The mean is 36 minutes but the median is 15. The median is the fairer description of a typical wait, because the single 120-minute wait pulls the mean up.",
+   "trap": "The mean is not always the best average. With a skewed set or an outlier, the exam usually expects the median. Also do not mix up a histogram (touching bars, continuous data) with a bar chart (gaps, categories)."
   }
  ],
  "questions": [
@@ -145,9 +161,9 @@
    "q": "There were 12 maternal deaths and 6,000 live births in a district. The maternal mortality ratio is:",
    "o": [
     "200 per 100,000 live births",
-    "20 per 100,000",
-    "2 per 1,000",
-    "12 per 1,000"
+    "20 per 100,000 live births",
+    "120 per 100,000 live births",
+    "12 per 1,000 live births"
    ],
    "e": "12 / 6,000 x 100,000 = 200."
   },
@@ -224,10 +240,10 @@
   {
    "q": "What is the FIRST step in investigating a suspected outbreak?",
    "o": [
-    "Verify the diagnosis and confirm that an outbreak exists",
-    "Start mass treatment",
-    "Close schools",
-    "Write the final report"
+    "Verify the diagnosis and confirm the outbreak",
+    "Start mass treatment of the whole population",
+    "Close all the schools in the district",
+    "Write the final outbreak report"
    ],
    "e": "Then define a case, count cases, describe by time, place and person, and form hypotheses."
   },
@@ -316,10 +332,10 @@
   {
    "q": "The case fatality rate is:",
    "o": [
-    "Deaths from the disease divided by the number of cases of that disease",
-    "Deaths divided by the total population",
-    "Cases divided by population",
-    "Deaths divided by live births"
+    "Deaths from the disease divided by cases of the disease",
+    "Deaths from the disease divided by the total population",
+    "Number of cases divided by the population at risk",
+    "Deaths from the disease divided by live births"
    ],
    "e": "It shows how lethal a disease is among those who get it."
   },
@@ -331,7 +347,8 @@
     "The total population",
     "1000 women of reproductive age"
    ],
-   "e": "MMR = maternal deaths / 100,000 live births."
+   "e": "MMR = maternal deaths / 100,000 live births.",
+   "x": 1
   },
   {
    "q": "A county has 24 infant deaths and 800 live births. The infant mortality rate per 1000 live births is:",
@@ -351,7 +368,8 @@
     "12 months of life",
     "6 weeks of life"
    ],
-   "e": "Infant covers the first year, and under-five covers the first five years."
+   "e": "Infant covers the first year, and under-five covers the first five years.",
+   "x": 1
   },
   {
    "q": "Which study design is best for investigating a RARE disease?",
@@ -461,7 +479,8 @@
     "Tertiary",
     "Primordial"
    ],
-   "e": "Secondary prevention detects disease early, before symptoms."
+   "e": "Secondary prevention detects disease early, before symptoms.",
+   "x": 1
   },
   {
    "q": "Herd immunity for a highly infectious disease like measles requires about:",
@@ -499,12 +518,103 @@
    "c": "Ten people who ate at the same wedding developed vomiting and diarrhoea within a few hours of each other, while 80 others who ate are well.",
    "q": "What pattern and cause are likely?",
    "o": [
-    "A point-source outbreak, such as food poisoning, with a sharp peak on the epidemic curve",
-    "Person-to-person spread with many waves",
-    "Endemic disease",
-    "A vector-borne disease"
+    "A point-source outbreak with a single sharp peak",
+    "Person-to-person spread with many successive waves",
+    "Endemic disease at the usual steady level",
+    "A vector-borne disease with a seasonal pattern"
    ],
    "e": "A single exposure and a short, clustered onset suggest a common source."
+  },
+  {
+   "q": "The median of 3, 5, 7, 9 and 100 is:",
+   "o": [
+    "7",
+    "9",
+    "24.8",
+    "100"
+   ],
+   "e": "The median is the middle value in order, which is 7. The mean is 24.8 because the 100 pulls it up."
+  },
+  {
+   "q": "Which measure of the average is least affected by one extreme value?",
+   "o": [
+    "Median",
+    "Mean",
+    "Range",
+    "Standard deviation"
+   ],
+   "e": "The median depends on the middle of the ordered list, so an extreme value hardly moves it. The mean uses every value."
+  },
+  {
+   "q": "In a normal distribution, about what proportion of values lie within 2 standard deviations of the mean?",
+   "o": [
+    "About 95%",
+    "About 68%",
+    "About 99.7%",
+    "About 50%"
+   ],
+   "e": "Remember 68, 95 and 99.7 for 1, 2 and 3 standard deviations."
+  },
+  {
+   "q": "A researcher lists all households in a ward and picks every 10th household after a random start. This is:",
+   "o": [
+    "Systematic sampling",
+    "Simple random sampling",
+    "Stratified sampling",
+    "Cluster sampling"
+   ],
+   "e": "Taking every kth unit after a random start is systematic sampling."
+  },
+  {
+   "q": "Whole villages are chosen at random, and every household in each chosen village is surveyed. This is:",
+   "o": [
+    "Cluster sampling",
+    "Stratified sampling",
+    "Systematic sampling",
+    "Convenience sampling"
+   ],
+   "e": "Sampling whole groups and then studying everyone in them is cluster sampling."
+  },
+  {
+   "q": "Which chart is best for showing how monthly malaria cases changed over one year?",
+   "o": [
+    "Line graph",
+    "Pie chart",
+    "Scatter plot",
+    "Histogram"
+   ],
+   "e": "A line graph shows change over time."
+  },
+  {
+   "q": "Which statement about a histogram is correct?",
+   "o": [
+    "It shows continuous data with bars that touch",
+    "It shows categories with gaps between the bars",
+    "It shows parts of a whole as slices",
+    "It shows change over time as a line"
+   ],
+   "e": "A histogram has touching bars because the data are continuous. A bar chart has gaps because the categories are separate."
+  },
+  {
+   "q": "The range of 4, 8, 12 and 20 is:",
+   "o": [
+    "16",
+    "11",
+    "20",
+    "44"
+   ],
+   "e": "Range is the highest minus the lowest: 20 minus 4 is 16. The mean is 11."
+  },
+  {
+   "q": "Which measure best describes a typical wait?",
+   "o": [
+    "The median of 15 minutes",
+    "The mean of 36 minutes",
+    "The range of 110 minutes",
+    "The largest value of 120 minutes"
+   ],
+   "e": "With one extreme value the median is the fairer measure of a typical wait.",
+   "c": "A clinic records the waiting times of five patients in minutes: 10, 15, 15, 20 and 120."
   }
  ],
  "pairs": [
