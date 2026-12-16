@@ -18,6 +18,12 @@ jobs:
           distribution: temurin
           java-version: 21
       - run: npm install
+      - name: Copy fonts
+        run: |
+          mkdir -p www/fonts
+          for p in caveat lora dm-mono; do cp node_modules/@fontsource/$p/files/$p-latin-*-normal.woff2 www/fonts/ 2>/dev/null || true; done
+          cp node_modules/@fontsource/lora/files/lora-latin-400-italic.woff2 www/fonts/ 2>/dev/null || true
+          ls www/fonts || true
       - run: npx cap add android
       - run: npx cap sync android
       - name: Version and signing

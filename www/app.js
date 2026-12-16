@@ -1,46 +1,16 @@
 'use strict';
-function ringSVG(p){
-  const r=22,c=2*Math.PI*r;
-  return '<svg class="ring" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="'+r+'" fill="none" stroke="#CFE6EA" stroke-width="7"/>'
-   +'<circle cx="28" cy="28" r="'+r+'" fill="none" stroke="'+(p>=1?'#178A52':'#FFC83D')+'" stroke-width="7" stroke-linecap="round" stroke-dasharray="'+c.toFixed(1)+'" stroke-dashoffset="'+(c*(1-p)).toFixed(1)+'" transform="rotate(-90 28 28)"/>'
-   +(p>=1?'<path d="m19 28 6 6 12-12" stroke="#178A52" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>':'')+'</svg>';
-}
-function greeting(){const h=new Date().getHours();return h<12?'Good morning':h<17?'Good afternoon':'Good evening'}
-function home(){
-  const a=allQ(),due=a.filter(isDue).length,fresh=a.filter(isNew).length,learned=a.filter(q=>card(q.id).b>=3).length;
-  const todo=Math.min(SESSION_MAX,due+Math.min(fresh,NEW_MAX));
-  const L=lvl(db.xp),k=dayKey(),today=db.today.d===k?db.today.n:0,live=liveStreak();
-  const msg=!db.answered?"Hi, I'm Nuru! Tap Revise now and let's begin.":today>=GOAL?'Daily goal done! Fancy a bonus round?':due?('You have '+due+' question'+(due===1?'':'s')+' ready to review.'):'All caught up. Try a game while you wait!';
-  const RDY=readyCard(a);const tiles=topics.map(t=>{
-    const l=t.questions.filter(q=>card(q.id).b>=3).length,n=t.questions.length;
-    return '<a class="tile" style="--c:'+col(t.id)+'" href="#/topic/'+t.id+'">'+icon(t.id,44)+'<b>'+esc(t.title)+'</b><span>'+Math.round(100*ready(t.questions))+'% ready &middot; '+l+'/'+n+' learned</span><div class="pbar"><i style="width:'+Math.round(100*ready(t.questions))+'%"></i></div></a>';
-  }).join('');
-  const troph=BADGES.map((b,i)=>{const got=!!db.badges[b.id];return '<button class="tr" data-act="badge" data-b="'+b.id+'" aria-label="'+esc(b.n)+(got?'':' (locked)')+'">'+badgeSVG(i,!got)+'<span>'+esc(b.n)+'</span></button>'}).join('');
-  app.innerHTML=
-   '<section class="hero">'+scene()+'<div class="hero-in"><div class="hero-txt"><p class="eb">KRCHN Paper 2</p><h1>'+greeting()+'!</h1><p class="bubble">'+esc(msg)+'</p></div>'+mascot(db.answered?'happy':'cheer',104)+'</div></section>'
-  +'<section class="chips" aria-label="Your progress">'
-  +'<div class="chip">'+flame(30)+'<b>'+live+'</b><span>day streak</span></div>'
-  +'<div class="chip"><b>Lv '+L.l+'</b><span>'+L.title+'</span><div class="lvbar"><i style="width:'+(100*L.cur/L.need)+'%"></i></div></div>'
-  +'<div class="chip">'+ringSVG(Math.min(1,today/GOAL))+'<b>'+Math.min(today,GOAL)+'/'+GOAL+'</b><span>today</span></div></section>'
-  +RDY+planCard()+'<button class="btn pri" data-act="revise" '+(todo?'':'disabled')+'><span>Revise now<small>'+(todo?todo+(todo===1?' question':' questions')+' today':'Nothing due. Practice anyway below')+'</small></span></button>'
-  +'<button class="btn sun" data-act="practice"><span>Practice anyway<small>15 questions, weakest first</small></span></button>'+examBtn()
-  +'<h2>Play</h2><div class="two">'
-  +'<button class="play speed" data-act="speed">'+bolt(30)+'<b>Speed round</b><span>60 seconds. How many can you get right?</span></button>'
-  +'<a class="play match" href="#/games">'+puzzle(30)+'<b>Match pairs</b><span>Link drugs, doses and signs together.</span></a></div>'+playMore()
-  +'<h2>Topics</h2><div class="tiles">'+tiles+'</div>'
-  +'<h2>Trophies</h2><div class="trophies">'+troph+'</div>'
-  +'<p class="note" style="text-align:center">'+learned+' of '+a.length+' questions learned. '+db.xp+' XP earned.</p>'
-  +'<div class="foot"><button class="lnk" data-act="snd">Sound: '+(db.sound?'on':'off')+'</button><button class="lnk" data-act="reset">Reset all progress</button></div>';
-}
+/* ---------- topic ---------- */
 function topicView(t){
   const hasPairs=t.pairs&&t.pairs.length;
-  app.innerHTML='<a class="back" href="#/">&larr; All topics</a>'
+  app.innerHTML='<a class="back" href="#/chapters">&larr; Contents</a>'
    +'<div class="tbanner" style="--c:'+col(t.id)+'">'+icon(t.id,64)+'<div><h1>'+esc(t.title)+'</h1><p class="note">Last checked: '+esc(t.verified)+'</p></div></div>'
    +t.notes.map(noteHTML).join('')
    +'<p class="note">Source: '+esc(t.source)+'</p>'
    +'<button class="btn pri" data-act="tq" data-t="'+t.id+'"><span>Quiz this topic<small>'+t.questions.length+' questions</small></span></button>'
    +(hasPairs?'<a class="btn" href="#/games">Play a match game</a>':'');
 }
+
+/* ---------- quiz ---------- */
 function newSession(qs,title,mode){
   clearInterval(tick);
   S={mode:mode||'learn',title:title,items:qs.map(q=>({q:q,opts:shuffle(q.o.map((_,i)=>i)),pick:null,retry:0,gain:0})),i:0,first:0,right:0,combo:0,xp:0,xp0:db.xp,done:false,t:60};
@@ -112,13 +82,15 @@ function resultView(){if(S.mode==='exam'){examResult();return}
    +(speed?'<div class="big">'+S.right+'</div><p class="mu">right answers. Best: '+db.best.speed+'</p>':'<div class="big">'+pct+'%</div><p class="mu">'+S.right+' of '+S.first+' right first time</p>')
    +'</section>'
    +'<div class="stat3"><div class="chip"><b>+'+S.xp+'</b><span>XP earned</span></div><div class="chip"><b>Lv '+S.lv1.l+'</b><span>'+S.lv1.title+'</span></div><div class="chip">'+flame(26)+'<b>'+liveStreak()+'</b><span>day streak</span></div></div>'
-   +(up?'<div class="lvup">Level up! New rank: '+esc(S.lv1.title)+'</div>':'')
+   +(up?'<div class="lvup">Level up! You are now a '+esc(S.lv1.title)+'.</div>':'')
    +(nb?'<div class="newb">'+nb+'</div>':'')
    +'<p class="mu" style="text-align:center">'+(speed?'Missed questions will come back in your next revision.':'Missed questions will return soon. Come back later today and tomorrow to lock them in.')+'</p>'
    +'<a class="btn pri" href="#/">Back home</a>'
    +(speed?'<button class="btn sun" data-act="speed">Play again</button>':'<button class="btn sun" data-act="revise">Keep going</button>');
   if(good||up){confetti();sfx.win()}
 }
+
+/* ---------- match pairs ---------- */
 function gamesView(){
   const rows=[];
   topics.forEach(t=>(t.pairs||[]).forEach((s,i)=>rows.push('<button class="tile" style="--c:'+col(t.id)+';text-align:left" data-act="mg" data-t="'+t.id+'" data-i="'+i+'">'+icon(t.id,40)+'<b>'+esc(s.t)+'</b><span>'+s.items.length+' pairs</span></button>')));
@@ -128,7 +100,7 @@ function gamesView(){
 function startMatch(tid,si){
   const t=topics.find(x=>x.id===tid);if(!t||!t.pairs||!t.pairs[si])return;
   const set=t.pairs[si],items=set.items.map((p,i)=>({i:i,a:p[0],b:p[1]}));
-  M={tid:tid,si:si,title:set.t,items:items,right:shuffle(items.map(x=>x.i)),sel:null,done:{},miss:0,wrong:null,fin:false,xp:0,stars:0,n:0};
+  M={tid:tid,title:set.t,items:items,right:shuffle(items.map(x=>x.i)),sel:null,done:{},miss:0,wrong:null,fin:false,xp:0,stars:0,n:0};
   nav('#/match');
 }
 function matchView(){
@@ -161,18 +133,23 @@ function matchResult(){
   let st='';for(let i=1;i<=3;i++)st+=star(44,i<=M.stars?'#FFC83D':'#CFE6EA');
   app.innerHTML='<section class="res">'+mascot('cheer',110)+'<p class="eb">'+esc(M.title)+'</p><h1>'+(M.stars===3?'Perfect match!':'All matched!')+'</h1>'
    +'<div class="stars">'+st+'</div><p class="mu">'+M.miss+' mistake'+(M.miss===1?'':'s')+' &middot; +'+M.xp+' XP</p></section>'
-   +'<button class="btn sun" data-act="mg" data-t="'+M.tid+'" data-i="'+M.si+'">Play again</button>'
+   +'<button class="btn sun" data-act="mg" data-t="'+M.tid+'" data-i="'+(topics.find(t=>t.id===M.tid).pairs.findIndex(s=>s.t===M.title))+'">Play again</button>'
    +'<a class="btn pri" href="#/games">More games</a><a class="btn" href="#/">Home</a>';
 }
+
+/* ---------- routing and events ---------- */
 function route(){
   window.scrollTo(0,0);
   if(!topics.length)return;
   const h=location.hash.replace(/^#\/?/,'').split('/');
   const t=topics.find(x=>x.id===h[1]);
+  bookChrome(h);
   if(h[0]==='topic'&&t){clearInterval(tick);topicView(t);if(h[2]!==undefined)focusSec(+h[2])}else if(h[0]==='weak'){clearInterval(tick);weakView()}
   else if(h[0]==='quiz'&&S){S.done?resultView():quizView()}
   else if(h[0]==='match'&&M){M.fin?matchResult():matchView()}
   else if(h[0]==='games'){clearInterval(tick);gamesView()}
+  else if(h[0]==='settings'){clearInterval(tick);settingsView()}
+  else if(h[0]==='chapters'){clearInterval(tick);S=null;M=null;home();const c=document.getElementById('chapters');if(c)c.scrollIntoView()}
   else{clearInterval(tick);S=null;M=null;home()}
 }
 app.addEventListener('click',e=>{
