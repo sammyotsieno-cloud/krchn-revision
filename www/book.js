@@ -162,3 +162,21 @@ document.addEventListener('click',e=>{
   const k=b.dataset.set;db.set[k]=(k==='idle')?+b.dataset.v:b.dataset.v;save();applyPrefs();settingsView();lastAct=Date.now();
 });
 document.addEventListener('input',e=>{if(e.target.id==='nm'){db.set.name=e.target.value.trim();save()}});
+
+/* ---------- Android back button: confirm before leaving ---------- */
+const exitBox=document.createElement('div');exitBox.id='exitbox';exitBox.hidden=true;exitBox.setAttribute('role','dialog');exitBox.setAttribute('aria-modal','true');exitBox.setAttribute('aria-labelledby','exh');
+exitBox.innerHTML='<div class="exit"><h2 id="exh">Close the book?</h2><p>Your progress is saved. Do you want to leave the app?</p><div class="exrow"><button class="btn" data-ex="stay">Keep reading</button><button class="btn pri" data-ex="go">Exit</button></div></div>';
+document.body.appendChild(exitBox);
+function exitApp(){const A=window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.App;if(A&&A.exitApp)A.exitApp();else try{window.close()}catch(e){}}
+exitBox.addEventListener('click',e=>{const b=e.target.closest('[data-ex]');if(b){if(b.dataset.ex==='go')exitApp();else exitBox.hidden=true;return}if(e.target===exitBox)exitBox.hidden=true});
+function onBack(){
+  if(!exitBox.hidden){exitBox.hidden=true;return}
+  if(isOpen){
+    const q=document.querySelector('[data-act=quit]');
+    if(q){q.click();return}
+    const h=location.hash.replace(/^#\/?/,'');
+    if(h&&h!=='/'){nav('#/');return}
+  }
+  exitBox.hidden=false;
+}
+try{const A=window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.App;if(A&&A.addListener)A.addListener('backButton',onBack)}catch(e){}

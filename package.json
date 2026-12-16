@@ -8,6 +8,10 @@
     "@capacitor/core": "^7.0.0",
     "@fontsource/caveat": "^5.0.0",
     "@fontsource/lora": "^5.0.0",
-    "@fontsource/dm-mono": "^5.0.0"
+    "@fontsource/dm-mono": "^5.0.0",
+    "@capacitor/app": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5"
   }
 }
