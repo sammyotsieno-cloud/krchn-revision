@@ -7,7 +7,7 @@ const dark=()=>db.set.theme==='dark'||(db.set.theme==='system'&&window.matchMedi
 function applyPrefs(){
   if(db.set.theme==='system')root.removeAttribute('data-theme');else root.setAttribute('data-theme',db.set.theme);
   root.style.fontSize=SIZES[db.set.size]||'100%';
-  let m=document.querySelector('meta[name=theme-color]');if(m)m.content=dark()?'#05100C':'#0F4B33';
+  let m=document.querySelector('meta[name=theme-color]');if(m)m.content=dark()?'#030D09':'#0B3A2B';
 }
 applyPrefs();
 if(window.matchMedia)try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',applyPrefs)}catch(e){}
@@ -15,9 +15,9 @@ if(window.matchMedia)try{matchMedia('(prefers-color-scheme: dark)').addEventList
 /* ---------- artwork (original) ---------- */
 function emblem(size){
   return '<svg class="emb" width="'+size+'" height="'+size+'" viewBox="0 0 100 100" aria-hidden="true">'
-  +'<circle cx="50" cy="50" r="46" fill="none" stroke="#E8C46E" stroke-width="2.5"/><circle cx="50" cy="50" r="40" fill="none" stroke="#E8C46E" stroke-width="1" stroke-dasharray="2 4"/>'
+  +'<circle cx="50" cy="50" r="46" fill="none" stroke="#D8B867" stroke-width="2.5"/><circle cx="50" cy="50" r="40" fill="none" stroke="#D8B867" stroke-width="1" stroke-dasharray="2 4"/>'
   +'<path d="M50 70c-8-6-20-8-30-6V36c10-2 22 0 30 6 8-6 20-8 30-6v28c-10-2-22 0-30 6z" fill="#F6F1E3"/>'
-  +'<path d="M50 42v28" stroke="#0F4B33" stroke-width="2"/>'
+  +'<path d="M50 42v28" stroke="#0B3A2B" stroke-width="2"/>'
   +'<path d="M50 14v18M41 23h18" stroke="#C65D3E" stroke-width="5" stroke-linecap="round"/>'
   +'<path d="M27 50h14M27 56h12M59 50h14M61 56h12" stroke="#7FA394" stroke-width="2" stroke-linecap="round"/></svg>';
 }
@@ -25,12 +25,12 @@ function scenes(k){
   const base='<svg viewBox="0 0 200 104" preserveAspectRatio="xMidYMid slice" aria-hidden="true">';
   if(k==='rev')return base+'<rect width="200" height="104" fill="#E9F0DD"/><rect y="78" width="200" height="26" fill="#8B5A2E"/><rect x="0" y="74" width="200" height="6" fill="#A87340"/>'
    +'<rect x="132" y="22" width="44" height="34" rx="3" fill="#F6F1E3" stroke="#8B5A2E" stroke-width="3"/><path d="M138 32h32M138 40h24M138 48h28" stroke="#7FA394" stroke-width="3" stroke-linecap="round"/>'
-   +'<path d="M30 74V40l16-14" stroke="#14392B" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M38 20l22 8-8 14z" fill="#D9A93E"/><circle cx="52" cy="48" r="20" fill="#D9A93E" opacity=".18"/>'
-   +'<path d="M70 74c10-6 24-8 36-4v-14c-12-4-26-2-36 4z" fill="#F6F1E3" stroke="#0F4B33" stroke-width="2.5"/><path d="M106 70c12-4 26-2 36 4V60c-10-6-24-8-36-4" fill="#FFFCF2" stroke="#0F4B33" stroke-width="2.5"/>'
+   +'<path d="M30 74V40l16-14" stroke="#0F2F25" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M38 20l22 8-8 14z" fill="#D9A93E"/><circle cx="52" cy="48" r="20" fill="#D9A93E" opacity=".18"/>'
+   +'<path d="M70 74c10-6 24-8 36-4v-14c-12-4-26-2-36 4z" fill="#F6F1E3" stroke="#0B3A2B" stroke-width="2.5"/><path d="M106 70c12-4 26-2 36 4V60c-10-6-24-8-36-4" fill="#FFFCF2" stroke="#0B3A2B" stroke-width="2.5"/>'
    +'<rect x="150" y="62" width="22" height="16" rx="3" fill="#C65D3E"/><path d="M154 62c-2-8 6-8 4-14M162 62c-2-8 6-8 4-14" stroke="#C65D3E" stroke-width="2" fill="none" opacity=".6"/></svg>';
-  if(k==='exam')return base+'<rect width="200" height="104" fill="#F3DDD0"/><rect x="48" y="12" width="104" height="86" rx="8" fill="#FFFCF2" stroke="#8B5A2E" stroke-width="4"/><rect x="82" y="6" width="36" height="14" rx="5" fill="#0F4B33"/>'
-   +'<path d="M62 38h12M62 54h12M62 70h12" stroke="#C65D3E" stroke-width="3.5" stroke-linecap="round"/><path d="M82 38h52M82 54h44M82 70h50" stroke="#7FA394" stroke-width="3.5" stroke-linecap="round"/><path d="m60 52 4 4 8-9" stroke="#0F4B33" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0"/></svg>';
-  return base+'<rect width="200" height="104" fill="#DDE8EA"/><rect x="40" y="26" width="52" height="52" rx="8" fill="#FFFCF2" stroke="#4F7280" stroke-width="3.5"/><circle cx="56" cy="42" r="5" fill="#C65D3E"/><circle cx="76" cy="62" r="5" fill="#C65D3E"/><circle cx="76" cy="42" r="5" fill="#0F4B33"/><circle cx="56" cy="62" r="5" fill="#0F4B33"/>'
+  if(k==='exam')return base+'<rect width="200" height="104" fill="#F3DDD0"/><rect x="48" y="12" width="104" height="86" rx="8" fill="#FFFCF2" stroke="#8B5A2E" stroke-width="4"/><rect x="82" y="6" width="36" height="14" rx="5" fill="#0B3A2B"/>'
+   +'<path d="M62 38h12M62 54h12M62 70h12" stroke="#C65D3E" stroke-width="3.5" stroke-linecap="round"/><path d="M82 38h52M82 54h44M82 70h50" stroke="#7FA394" stroke-width="3.5" stroke-linecap="round"/><path d="m60 52 4 4 8-9" stroke="#0B3A2B" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0"/></svg>';
+  return base+'<rect width="200" height="104" fill="#DDE8EA"/><rect x="40" y="26" width="52" height="52" rx="8" fill="#FFFCF2" stroke="#4F7280" stroke-width="3.5"/><circle cx="56" cy="42" r="5" fill="#C65D3E"/><circle cx="76" cy="62" r="5" fill="#C65D3E"/><circle cx="76" cy="42" r="5" fill="#0B3A2B"/><circle cx="56" cy="62" r="5" fill="#0B3A2B"/>'
    +'<path d="M112 34h26a8 8 0 0 1 0 16h-6v6a8 8 0 0 1-16 0v-6h-4z" fill="#D9A93E" stroke="#8B5A2E" stroke-width="3" stroke-linejoin="round"/><path d="M134 66l18 14-6-22z" fill="#6F8F98"/></svg>';
 }
 const TABI={
@@ -48,7 +48,7 @@ cover.id='cover';cover.className='cover';cover.setAttribute('role','button');cov
 function coverHTML(){
   const n=(db.set.name||'').trim();
   return emblem(96)+'<h1>KRCHN<small>revision book</small></h1><p class="sub">Notes &middot; Quizzes &middot; Memory games</p>'
-   +(n?'<p class="sub" style="margin-top:14px">This book belongs to<br><span style="font-family:var(--script);font-size:1.7rem;letter-spacing:0;text-transform:none;color:#E8C46E">'+esc(n)+'</span></p>':'')
+   +(n?'<p class="sub" style="margin-top:14px">This book belongs to<br><span style="font-family:var(--script);font-size:1.7rem;letter-spacing:0;text-transform:none;color:#D8B867">'+esc(n)+'</span></p>':'')
    +'<p class="tap">TAP TO OPEN</p>';
 }
 cover.innerHTML=coverHTML();
