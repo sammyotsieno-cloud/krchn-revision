@@ -143,6 +143,99 @@
    ],
    "case": "In a clinic, 100 children received Penta 1 and 85 received Penta 3. Drop-out = 15 / 100 x 100 = 15%. Penta 1 coverage is high but drop-out is high, so the team should trace defaulters rather than start more outreach sites.",
    "trap": "Do not mix up drop-out (between doses of one vaccine) with coverage (against the target population)."
+  },
+  {
+   "h": "The 2023 Kenya schedule: what, when and where",
+   "why": [
+    "Exam questions on immunization usually ask three things: the age, the dose and the exact site. Learn the schedule as a timeline, and learn each injection site as a left or right pattern so you can recall it under pressure."
+   ],
+   "body": [
+    "**At birth (or first contact):** BCG 0.05 ml intradermal into the **left upper arm** (0.1 ml above 1 year of age), and the bivalent OPV birth dose (2 drops) within the first two weeks.",
+    "**6 weeks:** OPV 1, pentavalent (DPT-HepB-Hib) 1 into the **left thigh**, PCV10 dose 1 into the **right thigh**, and rotavirus dose 1 by mouth. **10 weeks:** OPV 2, pentavalent 2, PCV10 2, rotavirus 2. **14 weeks:** OPV 3, pentavalent 3, PCV10 3, rotavirus 3 (Rotarix has only two doses, at 6 and 10 weeks) and **IPV** into the right thigh, kept about 2.5 cm away from the PCV site.",
+    "**6 months:** vitamin A 100,000 IU by mouth, and malaria vaccine (RTS,S) dose 1 in high-risk counties into the **left deltoid**. **7 months:** malaria vaccine dose 2. **9 months:** measles-rubella (MR) dose 1 subcutaneously over the **right** deltoid, yellow fever in high-risk counties over the **left** deltoid, and malaria vaccine dose 3. **12 months:** vitamin A 200,000 IU. **18 months:** MR dose 2 and vitamin A. **24 months:** malaria vaccine dose 4.",
+    "**10 years (girls):** HPV dose 1, 0.5 ml intramuscular into the **left deltoid**, with catch-up to 14 years. HPV dose 2 follows 6 months later.",
+    "**Memory pattern:** think of the body as two halves. Left thigh is pentavalent, right thigh is PCV and IPV. Left arm is BCG, yellow fever, malaria vaccine and HPV. The right arm is for measles-rubella.",
+    "**Vitamin A** is part of the schedule: 100,000 IU at 6 months, then 200,000 IU every 6 months from 12 months until 5 years. A child should have two doses before the first birthday.",
+    "**Valid doses.** Doses are counted only at or after the minimum age and interval. A pentavalent dose given before 6 weeks is invalid and the series must start again. A second dose given less than 4 weeks after the first (allowing a 4-day grace) is also invalid and must be repeated at least 4 weeks after the invalid dose."
+   ],
+   "case": "A baby is brought at 14 weeks having had BCG, bOPV and pentavalent 1 and 2, PCV 1 and 2 and rotavirus 1 and 2. Due now: OPV 3, pentavalent 3 (left thigh), PCV 3 (right thigh), rotavirus 3 and IPV (right thigh, away from the PCV site). Three injections are given (pentavalent, PCV and IPV) and two oral vaccines (OPV and rotavirus).",
+   "trap": "Do not mix up sides. The 2023 guideline places BCG in the left upper arm and measles-rubella in the right. Many older notes and websites say the opposite for BCG."
+  },
+  {
+   "h": "Special groups and contraindications",
+   "why": [
+    "Questions often hide a special circumstance, such as HIV, prematurity or pregnancy. The answer is rarely 'withhold the vaccine'. Most children can and should be vaccinated, so you need to know the few real exceptions."
+   ],
+   "body": [
+    "**HIV.** Infection with HIV is not a contraindication to BCG or measles. An asymptomatic HIV-infected child gets BCG at birth and a measles dose at 6 months, then the usual doses at 9 and 18 months. A baby with clinical evidence of HIV delays BCG until ART is started and the child is stable. Live vaccines are not given to children who are symptomatic for HIV when status is unknown, and yellow fever is withheld from symptomatic HIV-infected children.",
+    "**Preterm and low birth weight babies** receive BCG and OPV at discharge irrespective of current weight. A preterm baby born at home gets BCG at first contact with a health facility.",
+    "**Mother or contact with TB.** A newborn exposed to TB receives TB preventive therapy for 6 months once disease is ruled out, and BCG is given 2 weeks after the course ends, because anti-TB drugs would kill the vaccine. A reactive tuberculin test is a contraindication for BCG.",
+    "**BCG revaccination is not recommended.** A missing scar does not mean failed protection, and about 10% of recipients never form a scar. Routine tuberculin testing before BCG is not done in infants.",
+    "**Pregnancy.** Inactivated and toxoid vaccines are considered safe: Td, tetanus toxoid and inactivated influenza. Live vaccines are given only if the benefit outweighs the risk, for example yellow fever in an outbreak or rabies after exposure. HPV vaccine is avoided in pregnancy, and a remaining dose is delayed until after delivery.",
+    "**Severe immunodeficiency** is a contraindication to live vaccines (bOPV, MR, yellow fever, rotavirus); such children can have IPV instead of OPV. **Anaphylaxis** to a previous dose or a component is a contraindication to that vaccine.",
+    "**False contraindications** that must not stop vaccination: mild diarrhoea or vomiting, a low-grade fever, a minor cough or cold, malnutrition and a child being breastfed.",
+    "**Rotavirus precautions:** previous intussusception, intestinal malformation, or ongoing severe gastroenteritis, when the dose is postponed."
+   ],
+   "case": "A 3-day-old baby of a mother on TB treatment is well and has no signs of TB. The baby starts 6 months of TB preventive therapy. BCG is delayed until 2 weeks after the preventive therapy is finished. The mother is told to keep breastfeeding and to cover her cough.",
+   "trap": "Do not refuse BCG or measles just because a child is HIV-exposed or HIV-positive without symptoms. These children need the protection more than others."
+  },
+  {
+   "h": "Handling vaccines: cold chain, open vials and safe injections",
+   "why": [
+    "A vaccine that has been heated or frozen looks perfectly normal but may not protect. Cold chain and handling rules are tested often because errors here harm a whole session of children."
+   ],
+   "body": [
+    "**Temperatures.** Vaccines are stored at **+2 to +8 degrees C** in the facility refrigerator. At depots, freeze-dried vaccines such as measles-rubella and BCG may be kept at -15 to -25 degrees C. Nothing except vaccines and diluents goes into the vaccine fridge, and lab reagents never do.",
+    "**Freeze-sensitive vaccines** include pentavalent, hepatitis B, PCV, Td and IPV. Freezing damages them and can cause sterile abscesses. The **shake test** checks a suspect vial.",
+    "**Monitoring.** Read and record the fridge temperature **twice a day, including weekends**. Use the **vaccine vial monitor (VVM)**: when the inner square matches or is darker than the outer circle (stages 3 and 4), discard the vial. A cold chain monitor accompanies vaccines in transit. Equipment should be WHO prequalified and CFC-free, with a holdover time of at least 24 hours for fridges and 72 hours for freezers, and is ideally replaced after 10 years.",
+    "**Diluents.** Use only the diluent supplied with that vaccine. At facility level it is kept in the vaccine fridge, in the same tray, so both are the same temperature at reconstitution. Never freeze diluent.",
+    "**Reconstituted (freeze-dried) vaccines** such as BCG, measles-rubella, yellow fever and the malaria vaccine are discarded after **6 hours or at the end of the session**, whichever comes first, and are never returned to the fridge.",
+    "**Multi-dose vial policy.** Opened multi-dose vials of OPV, IPV, Td, DT, hepatitis B, liquid pentavalent and PCV10 may be used for up to **28 days** if all conditions are met: WHO prequalified, approved for 28 days, not expired, kept cold, septum not submerged in water, aseptic technique, and VVM not at the discard point. Write the date opened on the vial.",
+    "**Do not waste children.** Open a multi-dose vial of BCG or measles even for one child, so that no baby misses a chance.",
+    "**Safe injection.** One new auto-disable syringe and needle per injection. Do not recap needles. Place the syringe and needle in a **safety box**, and empty or used vials in the **yellow bin**. Incinerate at high temperature (above 800 degrees C) where available, and bury the residue.",
+    "**After vaccination** keep the client at the site for at least **15 minutes** to detect anaphylaxis."
+   ],
+   "case": "At a Tuesday outreach clinic, only three children arrive. The nurse opens a new BCG vial and uses it. By 3 pm, two hours after the 6-hour limit, she still has half the vial. It is discarded, not kept for tomorrow. An opened vial of liquid pentavalent with its date written on the label can safely go back in the fridge for the next clinic.",
+   "trap": "Do not confuse the two rules. Freeze-dried vaccines (6 hours) are not under the 28-day open vial policy, which only covers the preserved liquid vaccines on the list."
+  },
+  {
+   "h": "Antigen-by-antigen facts for the exam",
+   "why": [
+    "After the schedule, most marks are in the details of individual vaccines: dose, number of doses and special rules. Group them and learn the odd one out in each group."
+   ],
+   "body": [
+    "**BCG.** Intradermal, 0.05 ml under 1 year, 0.1 ml over 1 year, given from birth up to 59 months. The reaction heals in 2 to 5 months and leaves a scar. It protects best against severe childhood TB such as TB meningitis.",
+    "**Polio.** Bivalent OPV (types 1 and 3) at birth, 6, 10 and 14 weeks, and one IPV at 14 weeks. In campaigns children aged 0 to 59 months get a dose regardless of past doses. A baby who receives IPV in a combination vaccine still needs the three bOPV doses.",
+    "**Pentavalent** protects against diphtheria, pertussis, tetanus, hepatitis B and Hib, 0.5 ml IM at 6, 10 and 14 weeks. Hepatitis B in a combination vaccine is never given at birth. Monovalent hepatitis B is the only birth dose, ideally within 24 hours. For unvaccinated children over 5 years, Td or Tdap is used.",
+    "**Tetanus (5-Td schedule).** Pregnant women: Td 1 in the 4th to 6th month, Td 2 one month later, Td 3 in the next pregnancy (protects 5 years), Td 4 in the following (10 years), Td 5 (20 years). For trauma or occupation: at first contact, 1 month later, 6 months later, 1 year later and 1 year later.",
+    "**Hepatitis B in adults:** doses at 0, 1 and 6 months, 1.0 ml above 20 years. Health workers are a priority group.",
+    "**Measles-rubella.** 0.5 ml subcutaneous at 9 and 18 months. A dose at 6 months in an outbreak, or in an HIV-infected child who is not severely immunosuppressed, is not counted as dose one. Rubella vaccine exists mainly to prevent congenital rubella syndrome. Measles is notifiable.",
+    "**Yellow fever.** One dose gives lifelong protection, given at 9 months in high-risk counties (Baringo, Elgeyo Marakwet, West Pokot and Turkana). A valid certificate for travel needs the vaccine at least 10 days before departure. It is not given under 6 months, with severe egg allergy or in symptomatic HIV.",
+    "**Pneumococcal (PCV10):** 0.5 ml IM right thigh at 6, 10 and 14 weeks. High-risk groups, for example sickle cell disease and HIV, get PCV13 followed by the 23-valent vaccine.",
+    "**Rotavirus.** Oral, 5 drops, three doses at 6, 10 and 14 weeks (two for Rotarix). Start before 1 year. Intussusception is the rare risk.",
+    "**HPV.** Two doses, 0 and 6 months, for girls aged 9 to 14, 0.5 ml into the left deltoid. People with HIV or weak immunity need three doses (0, 1 to 2 and 6 months). Types 16 and 18 cause about 70% of cervical cancers.",
+    "**Malaria vaccine (RTS,S/AS01).** Four doses at 6, 7, 9 and 24 months in the left deltoid, in moderate to high transmission counties. Unpreserved: discard after 6 hours. The only contraindication is severe hypersensitivity. A small risk of febrile seizures occurs within a week.",
+    "**Anti-snake venom and rabies vaccine** are emergency products that must be available 24 hours a day in hospitals and health centres, and ASV must only be given where an anaphylaxis kit is ready."
+   ],
+   "case": "A mother says her 6-month-old received measles-rubella during an outbreak. At 9 months he is due for MR dose 1 again, because the 6-month dose was not counted. He gets MR on the right deltoid, and if the clinic is in Turkana, yellow fever on the left deltoid in the same visit.",
+   "trap": "Yellow fever and measles-rubella are given in the same visit but never into the same arm. MR goes into the right arm and yellow fever into the left."
+  },
+  {
+   "h": "Running the service: coverage, outreach and records",
+   "why": [
+    "Vaccines only work if children actually receive them. Many exam questions are about how a nurse in a facility keeps coverage high, tracks defaulters and keeps correct records."
+   ],
+   "body": [
+    "**Micro-plans.** Each facility prepares an annual micro-plan, reviewed every quarter. Facility plans are combined into a sub-county plan.",
+    "**Reducing missed opportunities.** Check the vaccination status of every child and woman at every contact. Screen sick children before discharge, give all due vaccines at the same visit, treat false contraindications as no barrier, and open a freeze-dried vial even for one child. Ask mothers to bring the Mother and Child Health booklet.",
+    "**Defaulters** are found using the immunization register and are traced, often with community health volunteers, so that the schedule is completed. **Catch-up:** never restart a series just because time has passed, and never refuse a child because they are late.",
+    "**Outreach** is held at least monthly to reach hard-to-reach areas, with chiefs involved. Public facilities with a maternity unit give BCG and birth OPV **seven days a week**. Routine services run Monday to Friday, 8 am to 5 pm, and clients should be served within **20 minutes**. All government vaccines are free, apart from travellers' vaccines.",
+    "**Who may vaccinate.** Only registered, authorised clinicians give injectable vaccines. Trained non-clinicians can give oral vaccines and vitamin A under supervision.",
+    "**Records and reports.** Use the immunization register, tally sheets, summary forms, vaccine ledger and AEFI forms. Send the monthly report to the sub-county by the **5th of the next month**, and the sub-county uploads to KHIS by the **15th**. Keep tally sheets for at least 3 years.",
+    "**Notifiable vaccine-preventable diseases:** tuberculosis, suspected polio (acute flaccid paralysis), diphtheria, pertussis, maternal and neonatal tetanus, measles, meningitis, yellow fever, rubella, influenza and rabies."
+   ],
+   "case": "A mother tells you her 14-week-old missed the 10-week visit because the clinic had no PCV. You check the register and find three other children in the same village who missed the same visit. You give the child the doses now without restarting, and ask the community health volunteer to trace the other three.",
+   "trap": "A delayed visit never means restarting. You continue from where the child stopped, and you only repeat doses that were given too early."
   }
  ],
  "questions": [
@@ -504,6 +597,558 @@
     "Are only ever given in hospital settings"
    ],
    "e": "Without a preservative, germs can multiply in a reconstituted vial, so it is discarded after 6 hours."
+  },
+  {
+   "q": "According to the 2023 Kenya guidelines, BCG is given:",
+   "o": [
+    "Intradermally into the left upper arm",
+    "Intradermally into the right upper arm",
+    "Subcutaneously into the left thigh",
+    "Intramuscularly into the left deltoid"
+   ],
+   "e": "BCG is an intradermal injection in the left upper arm. A raised bleb shows it is in the right layer."
+  },
+  {
+   "q": "The BCG dose for an infant under one year is:",
+   "o": [
+    "0.05 ml",
+    "0.1 ml",
+    "0.5 ml",
+    "1 ml"
+   ],
+   "e": "Infants under one year get 0.05 ml, and children over one year get 0.1 ml."
+  },
+  {
+   "q": "Which pair of injection sites is correct for a 6-week-old?",
+   "o": [
+    "Pentavalent in the left thigh, PCV10 in the right thigh",
+    "Pentavalent in the right thigh, PCV10 in the left thigh",
+    "Both in the left thigh, 2.5 cm apart",
+    "Pentavalent in the left arm, PCV10 in the right arm"
+   ],
+   "e": "Pentavalent goes in the left upper outer thigh and PCV10 in the right. Infants under 1 year use the thigh, not the arm."
+  },
+  {
+   "q": "At 14 weeks, where is IPV injected?",
+   "o": [
+    "Right thigh, away from the PCV site",
+    "Left thigh, beside the pentavalent injection",
+    "Left deltoid muscle of the upper arm",
+    "Right deltoid muscle of the upper arm"
+   ],
+   "e": "IPV goes into the right thigh, kept apart from the PCV injection site so that reactions can be told apart."
+  },
+  {
+   "q": "Measles-rubella vaccine at 9 months is given:",
+   "o": [
+    "Subcutaneously over the right deltoid",
+    "Intramuscularly into the left thigh",
+    "Intradermally into the left arm",
+    "Orally in 2 drops"
+   ],
+   "e": "MR is a subcutaneous injection over the deltoid of the right upper arm."
+  },
+  {
+   "q": "In a high-risk county, yellow fever vaccine at 9 months goes into the:",
+   "o": [
+    "Left upper arm",
+    "Right upper arm",
+    "Right thigh",
+    "Left thigh"
+   ],
+   "e": "Yellow fever is given in the left deltoid, so that it is kept apart from MR in the right arm during the same visit."
+  },
+  {
+   "q": "HPV vaccine for girls is given into the:",
+   "o": [
+    "Left deltoid, two doses 6 months apart",
+    "Right deltoid, three doses over 6 months",
+    "Left thigh, one dose",
+    "Right thigh, two doses a year apart"
+   ],
+   "e": "Two 0.5 ml IM doses 6 months apart into the left deltoid for girls aged 9 to 14. HIV-infected girls need three doses."
+  },
+  {
+   "q": "Which vaccines are all given orally in the Kenya schedule?",
+   "o": [
+    "OPV and rotavirus",
+    "OPV and IPV",
+    "Rotavirus and PCV10",
+    "BCG and OPV"
+   ],
+   "e": "OPV and rotavirus are oral. IPV, PCV10, pentavalent and malaria vaccines are injected."
+  },
+  {
+   "q": "The malaria vaccine (RTS,S) is first given at:",
+   "o": [
+    "6 months, with four doses over 24 months",
+    "6 weeks, with three doses",
+    "9 months, as a single dose",
+    "Birth, with a booster at 6 weeks"
+   ],
+   "e": "Doses are at 6, 7, 9 and 24 months in high-risk counties, into the left deltoid."
+  },
+  {
+   "q": "At 6 months a child on the schedule receives:",
+   "o": [
+    "Vitamin A 100,000 IU and malaria vaccine dose 1",
+    "MR dose 1 and yellow fever vaccine together",
+    "PCV dose 3 and IPV in the right thigh",
+    "BCG and the OPV birth dose together"
+   ],
+   "e": "At 6 months: vitamin A 100,000 IU and malaria vaccine dose 1 where applicable. MR is given at 6 months only in an outbreak."
+  },
+  {
+   "q": "After 12 months, a child receives vitamin A every:",
+   "o": [
+    "6 months, 200,000 IU, until 5 years",
+    "3 months, 100,000 IU, until 2 years",
+    "12 months, 200,000 IU, until 5 years",
+    "6 months, 100,000 IU, until 3 years"
+   ],
+   "e": "200,000 IU every six months from 12 months to 60 months."
+  },
+  {
+   "q": "A baby receives pentavalent dose 1 at 4 weeks of age. The nurse should:",
+   "o": [
+    "Invalid; restart the series from 6 weeks",
+    "Valid; give dose 2 at 8 weeks of age",
+    "Valid; give dose 2 two weeks later on",
+    "Valid; give hepatitis B alone at 6 weeks"
+   ],
+   "e": "A dose given before 6 weeks is not valid, so the baby starts the series again at the correct age."
+  },
+  {
+   "q": "What is the minimum interval between pentavalent doses?",
+   "o": [
+    "4 weeks, with a 4-day grace",
+    "1 week between each of the doses",
+    "2 weeks between each of the doses",
+    "8 weeks between each of the doses"
+   ],
+   "e": "A dose given less than 4 weeks after the last one (allowing 4 days) is invalid and is repeated."
+  },
+  {
+   "q": "A newborn of a mother on TB treatment is well. BCG should be:",
+   "o": [
+    "Given 2 weeks after the baby finishes preventive therapy",
+    "Given immediately, with the baby kept away from the mother",
+    "Never given in this baby",
+    "Given at 6 months with measles"
+   ],
+   "e": "TB drugs would kill the live vaccine, so it is delayed until 2 weeks after the preventive course."
+  },
+  {
+   "q": "BCG revaccination is recommended when a child has no scar.",
+   "o": [
+    "False. Revaccination is not recommended",
+    "True. Repeat once at 6 months",
+    "True. Repeat after a negative tuberculin test",
+    "False. Give it intramuscularly instead"
+   ],
+   "e": "About 10% of recipients form no scar. Scar or tuberculin result is not a marker of protection, so no repeat dose is given."
+  },
+  {
+   "q": "A child born to an HIV-positive mother has no signs of illness. BCG should be:",
+   "o": [
+    "Given at birth",
+    "Delayed until the HIV test is negative",
+    "Withheld permanently",
+    "Given only after 9 months"
+   ],
+   "e": "HIV exposure is not a contraindication. A baby with clinical evidence of HIV waits until ART is started and stable."
+  },
+  {
+   "q": "A preterm baby of 1.8 kg is being discharged. BCG and OPV should be:",
+   "o": [
+    "Given at discharge whatever the weight",
+    "Delayed until the baby is 2.5 kg",
+    "Delayed until 6 weeks",
+    "Replaced by IPV at discharge"
+   ],
+   "e": "Preterm and low birth weight babies receive BCG and OPV at discharge irrespective of weight."
+  },
+  {
+   "q": "Which is a FALSE contraindication to vaccination?",
+   "o": [
+    "Mild diarrhoea with a low-grade fever",
+    "Severe allergic reaction to a previous dose",
+    "Severe immunodeficiency and live vaccines",
+    "A reactive tuberculin test and BCG"
+   ],
+   "e": "Mild illness is not a reason to postpone. The other three are true contraindications."
+  },
+  {
+   "q": "Which vaccine should not be given to a symptomatic HIV-infected child?",
+   "o": [
+    "Yellow fever",
+    "Inactivated polio vaccine",
+    "Pentavalent",
+    "Pneumococcal conjugate"
+   ],
+   "e": "Yellow fever is a live vaccine. Inactivated vaccines such as IPV, pentavalent and PCV are safe."
+  },
+  {
+   "q": "Which is considered safe for a pregnant woman?",
+   "o": [
+    "Tetanus-diphtheria (Td)",
+    "Yellow fever without any risk assessment",
+    "HPV vaccine",
+    "Live oral polio vaccine as routine"
+   ],
+   "e": "Toxoid and inactivated vaccines are safe. Live vaccines are used only if benefit outweighs risk, and HPV is avoided."
+  },
+  {
+   "q": "Td protects a mother and baby best when the first dose is given:",
+   "o": [
+    "In months 4 to 6, dose 2 a month later",
+    "Within 24 hours after the delivery",
+    "In the first trimester only, then yearly",
+    "At 6 weeks after delivery, then at 6 months"
+   ],
+   "e": "The 5-Td schedule: first dose from the 4th to 6th month, second a month later."
+  },
+  {
+   "q": "After the third Td dose, a woman's protection lasts about:",
+   "o": [
+    "5 years",
+    "1 to 3 years",
+    "10 years",
+    "20 years"
+   ],
+   "e": "Td 2 gives 1 to 3 years, Td 3 gives 5, Td 4 gives 10 and Td 5 gives 20 years."
+  },
+  {
+   "q": "A man has a dirty tetanus-prone wound and no vaccine history. The second dose is given:",
+   "o": [
+    "One month after the first",
+    "One week after the first",
+    "Six months after the first",
+    "One year after the first"
+   ],
+   "e": "Trauma schedule: first contact, 1 month, 6 months, 1 year, 1 year."
+  },
+  {
+   "q": "Hepatitis B vaccine for a health worker is given at:",
+   "o": [
+    "0, 1 and 6 months",
+    "0, 2 and 4 weeks",
+    "6, 10 and 14 weeks",
+    "0 and 6 months only"
+   ],
+   "e": "Adults get three doses at 0, 1 and 6 months. The dose is 1.0 ml for people over 20 years."
+  },
+  {
+   "q": "Which hepatitis B product can be given to a newborn?",
+   "o": [
+    "Monovalent hepatitis B",
+    "Pentavalent",
+    "Any combination vaccine",
+    "Hepatitis A"
+   ],
+   "e": "Combination vaccines containing hepatitis B are never given at birth. Only the monovalent vaccine is used for a birth dose."
+  },
+  {
+   "q": "Freeze-sensitive vaccines such as pentavalent and hepatitis B are damaged by:",
+   "o": [
+    "Freezing, which can cause sterile abscesses",
+    "Light exposure alone in the fridge door",
+    "Warm room temperature for one hour only",
+    "Normal fridge temperature (+2 to +8 C)"
+   ],
+   "e": "Freezing destroys adjuvant-containing vaccines, and the shake test checks for this."
+  },
+  {
+   "q": "What is the correct temperature range in a facility vaccine refrigerator?",
+   "o": [
+    "+2 to +8 degrees C",
+    "0 to +4 degrees C",
+    "-15 to -25 degrees C",
+    "+8 to +15 degrees C"
+   ],
+   "e": "Facility fridges run at +2 to +8 degrees C. The -15 to -25 range is for freezers at depots."
+  },
+  {
+   "q": "How often should the vaccine fridge temperature be recorded?",
+   "o": [
+    "Morning and evening daily, including weekends",
+    "Once a week during the supervisor visit",
+    "Once a day on working days only",
+    "Monthly, during supportive supervision"
+   ],
+   "e": "Twice daily, every day of the week, with action taken if out of range."
+  },
+  {
+   "q": "A vaccine vial monitor shows the inner square darker than the outer circle. The vial should be:",
+   "o": [
+    "Discarded",
+    "Used first",
+    "Shaken and used",
+    "Returned to the freezer"
+   ],
+   "e": "Stage 3 or 4 means the vaccine has been exposed to too much heat and must be discarded."
+  },
+  {
+   "q": "Why is diluent kept in the vaccine fridge in the same tray as the vaccine at facility level?",
+   "o": [
+    "So both are at the same temperature when mixed",
+    "So the diluent freezes more slowly than vaccine",
+    "To save space in the cold box during outreach",
+    "Because the diluent itself contains the antigen"
+   ],
+   "e": "A warm diluent can cause thermal shock to the vaccine and reduce potency."
+  },
+  {
+   "q": "A reconstituted BCG vial must be discarded after:",
+   "o": [
+    "6 hours or at the end of the session",
+    "28 days, like other opened vials",
+    "24 hours if kept in the fridge",
+    "One week in the vaccine fridge"
+   ],
+   "e": "All freeze-dried vaccines must be discarded 6 hours after reconstitution or at the end of the session, whichever is first."
+  },
+  {
+   "q": "Which opened vial may be used again at a later session under the open vial policy?",
+   "o": [
+    "Liquid pentavalent with the open date written",
+    "Reconstituted measles-rubella kept in the fridge",
+    "Reconstituted BCG kept in the fridge overnight",
+    "Malaria vaccine kept for the next clinic day"
+   ],
+   "e": "Preserved liquid vaccines on the list (OPV, IPV, Td, DT, hepatitis B, pentavalent, PCV10) may be used for up to 28 days."
+  },
+  {
+   "q": "The multi-dose vial policy allows opened vials to be reused for up to:",
+   "o": [
+    "28 days",
+    "6 hours",
+    "7 days",
+    "3 months"
+   ],
+   "e": "Provided all conditions are met, including VVM not at the discard point."
+  },
+  {
+   "q": "Used needles and syringes are placed:",
+   "o": [
+    "Straight into a safety box without recapping",
+    "In the yellow bin after carefully recapping",
+    "In an open kidney dish to sort for later",
+    "In the general waste bin with soiled dressings"
+   ],
+   "e": "Never recap. The whole syringe and needle go into the puncture-resistant safety box."
+  },
+  {
+   "q": "Which syringes does Kenya require for immunization?",
+   "o": [
+    "Auto-disable syringes",
+    "Reusable glass syringes",
+    "Standard disposable syringes reused once",
+    "Any sterile syringe"
+   ],
+   "e": "One sterile auto-disable syringe and needle for every injection."
+  },
+  {
+   "q": "After vaccinating, the client should be observed for at least:",
+   "o": [
+    "15 minutes",
+    "2 minutes",
+    "1 hour",
+    "24 hours"
+   ],
+   "e": "The wait is to detect immediate events such as anaphylaxis."
+  },
+  {
+   "q": "A serious AEFI should be reported within:",
+   "o": [
+    "24 hours, and investigated within 48 hours",
+    "1 week, and investigated within a month",
+    "48 hours, and investigated within 7 days",
+    "Reported only if the child dies"
+   ],
+   "e": "Report within 24 hours and investigate within 48 hours."
+  },
+  {
+   "q": "After a serious AEFI, the nurse should:",
+   "o": [
+    "Keep the vial and record the batch number",
+    "Discard the vial and say nothing to the parent",
+    "Give the same batch to the next child to compare",
+    "Wait for the parent to make a formal complaint"
+   ],
+   "e": "The vial and batch details are needed for the investigation."
+  },
+  {
+   "q": "Which AEFI type is the commonest PREVENTABLE type?",
+   "o": [
+    "Immunization error-related reaction",
+    "Coincidental event",
+    "Vaccine product-related reaction",
+    "Anxiety-related reaction"
+   ],
+   "e": "Errors such as contamination, wrong site or a frozen vaccine can be prevented with training and supervision."
+  },
+  {
+   "q": "Four children get abscesses after the same session. This is a:",
+   "o": [
+    "Cluster, likely an immunization error",
+    "Coincidental events, not worth reporting",
+    "A normal vaccine reaction in every case",
+    "A single case of an allergic reaction"
+   ],
+   "e": "Two or more similar events linked by time, place or vaccine make a cluster."
+  },
+  {
+   "q": "A mother brings a child late for pentavalent 2. The nurse should:",
+   "o": [
+    "Give the dose and continue the series",
+    "Restart all doses",
+    "Refuse until the child is re-registered",
+    "Give a double dose"
+   ],
+   "e": "Never restart because of delay. Only repeat doses given too early."
+  },
+  {
+   "q": "Which is a missed opportunity?",
+   "o": [
+    "Skipping a due dose for mild diarrhoea",
+    "Giving all due vaccines in one visit",
+    "Checking the card at every visit",
+    "Tracing defaulters from the register"
+   ],
+   "e": "A false contraindication causes a missed opportunity."
+  },
+  {
+   "q": "Facilities with a maternity unit must give BCG and birth OPV:",
+   "o": [
+    "Seven days a week",
+    "Monday to Friday only",
+    "On clinic days only",
+    "Once a month"
+   ],
+   "e": "Babies born at weekends and on holidays should not miss birth doses."
+  },
+  {
+   "q": "Immunization outreach should be held at least:",
+   "o": [
+    "Monthly",
+    "Weekly",
+    "Every three months",
+    "Once a year"
+   ],
+   "e": "Outreach reaches areas with many zero-dose children, with chiefs and the community involved."
+  },
+  {
+   "q": "Who may give injectable vaccines in Kenya?",
+   "o": [
+    "Registered, authorised clinicians",
+    "Any trained community health volunteer",
+    "Traditional birth attendants",
+    "Anyone under supervision"
+   ],
+   "e": "Trained non-clinicians can give oral vaccines and vitamin A under supervision."
+  },
+  {
+   "q": "The monthly immunization report from a facility is sent to the sub-county by the:",
+   "o": [
+    "5th of the next month",
+    "20th of the next month",
+    "Last day of the month",
+    "First day of the quarter"
+   ],
+   "e": "The sub-county uploads to KHIS by the 15th."
+  },
+  {
+   "q": "Which disease is NOT a notifiable vaccine-preventable disease in the Kenya guidelines?",
+   "o": [
+    "Mumps",
+    "Measles",
+    "Neonatal tetanus",
+    "Suspected polio"
+   ],
+   "e": "The notifiable list includes TB, polio (AFP), diphtheria, pertussis, tetanus, measles, meningitis, yellow fever, rubella, influenza and rabies."
+  },
+  {
+   "q": "Yellow fever vaccination for travel is valid if given at least:",
+   "o": [
+    "10 days before departure",
+    "24 hours before departure",
+    "6 months before departure",
+    "On the day of departure"
+   ],
+   "e": "A single dose gives lifelong immunity, and the certificate needs 10 days."
+  },
+  {
+   "q": "A child with a severe allergy to a vaccine component should:",
+   "o": [
+    "Not get that vaccine, and be referred",
+    "Receive it in a ward with a sedative given",
+    "Receive double the usual dose slowly",
+    "Receive it again at the next visit"
+   ],
+   "e": "Anaphylaxis to a previous dose or component is a contraindication."
+  },
+  {
+   "q": "Rubella vaccination is mainly aimed at preventing:",
+   "o": [
+    "Congenital rubella syndrome",
+    "Adult rubella rash",
+    "Measles complications",
+    "Mumps"
+   ],
+   "e": "Infection in early pregnancy can cause fetal death or multiple birth defects."
+  },
+  {
+   "q": "The rotavirus vaccine is given:",
+   "o": [
+    "By mouth, 5 drops, before 1 year",
+    "By intramuscular injection at birth",
+    "By subcutaneous injection at 9 months",
+    "Intradermally at 6 weeks"
+   ],
+   "e": "Three doses at 6, 10 and 14 weeks (two for Rotarix). Previous intussusception is a precaution."
+  },
+  {
+   "q": "An infant receives hexavalent vaccine containing IPV. The infant:",
+   "o": [
+    "Still needs the three bOPV doses",
+    "Needs no further polio vaccine",
+    "Needs two extra IPV doses",
+    "Needs only the birth OPV"
+   ],
+   "e": "Infants given IPV in a combination vaccine must still receive bOPV as per the Kenya schedule."
+  },
+  {
+   "q": "A nurse in a facility has many unvaccinated children in a village 20 km away. The best action is to:",
+   "o": [
+    "Plan a targeted outreach and use the micro-plan",
+    "Wait for caregivers to bring the children",
+    "Close the immunization clinic",
+    "Ask the mothers to pay transport"
+   ],
+   "e": "Targeted outreach to zero-dose areas is part of the micro-plan."
+  },
+  {
+   "q": "A 10-month-old arrives without a card. The nurse should give:",
+   "o": [
+    "Vaccines due for age, then catch up",
+    "Nothing until the card is found at home",
+    "Only measles-rubella at this visit",
+    "BCG and OPV birth dose only"
+   ],
+   "e": "With no record, treat as unvaccinated: give what is due and catch up.",
+   "c": "A 10-month-old has no card and the mother does not recall any vaccines. She says the baby was born at home."
+  },
+  {
+   "q": "A mother of a 6-month-old asks why MR was given during the outbreak and again at 9 months. The explanation is that:",
+   "o": [
+    "The 6-month dose is not counted as dose one",
+    "The 9-month dose is only a booster dose",
+    "The first was the wrong vaccine product",
+    "The schedule has three MR doses in total"
+   ],
+   "e": "Lower seroconversion at 6 months means MR dose 1 is still given at 9 months and dose 2 at 18 months.",
+   "c": "At a measles outbreak, a 6-month-old received MR and the mother now asks whether she needs more."
   }
  ],
  "pairs": [
@@ -561,5 +1206,6 @@
     ]
    ]
   }
- ]
+ ],
+ "paper": 2
 }
