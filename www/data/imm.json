@@ -46,10 +46,10 @@
     "**Auto-disable syringes** lock after one use. Reusing syringes spreads HIV, hepatitis B and C, and bacteria. Never recap needles and dispose of them in a safety box."
    ],
    "body": [
-    "**BCG:** 0.05 ml intradermal, right upper arm (under 12 months).",
+    "**BCG:** 0.05 ml intradermal, left upper arm (under 12 months).",
     "**OPV and Rotavirus:** oral.",
     "**Pentavalent, PCV10, IPV:** intramuscular, outer mid-thigh in infants.",
-    "**MR:** subcutaneous, upper arm.",
+    "**MR:** subcutaneous, right upper arm (deltoid).",
     "Keep two injections in the same limb at least 2.5 cm apart so local reactions do not overlap.",
     "Use a new auto-disable syringe and needle for every child."
    ],
@@ -242,12 +242,12 @@
   {
    "q": "BCG vaccine is given by which route and site in infants?",
    "o": [
-    "Intradermal, right upper arm",
+    "Intradermal, left upper arm",
     "Intramuscular, thigh",
-    "Subcutaneous, left arm",
+    "Subcutaneous, right arm",
     "Oral"
    ],
-   "e": "BCG 0.05 ml is given intradermally over the right upper arm. A scar forms over several weeks."
+   "e": "BCG 0.05 ml is given intradermally over the left upper arm. A scar forms over several weeks."
   },
   {
    "q": "At which ages is pentavalent vaccine given in Kenya?",
@@ -447,7 +447,7 @@
   {
    "q": "Where is the BCG vaccine given?",
    "o": [
-    "Intradermally, in the right upper arm",
+    "Intradermally, in the left upper arm",
     "Intramuscularly in the thigh",
     "Orally",
     "Subcutaneously in the abdomen"
