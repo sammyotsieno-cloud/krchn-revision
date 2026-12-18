@@ -42,7 +42,7 @@
    "why": [
     "**Primary postpartum haemorrhage (PPH)** is blood loss of **500 ml or more within 24 hours** of vaginal birth (1000 ml for caesarean). **Secondary PPH** is abnormal bleeding from **24 hours to 6 weeks**. The causes are remembered as the **four Ts**: **Tone** (uterus not contracting, the commonest cause), **Tissue** (retained placenta or fragments), **Trauma** (tears, ruptured uterus) and **Thrombin** (clotting problems).",
     "The first response is to treat the commonest cause: **rub up a contraction by massaging the fundus, empty the bladder, give oxytocin 10 IU IM or IV**, start IV fluids and call for help. Further steps include tranexamic acid 1 g IV within 3 hours of birth, bimanual compression, checking the placenta and the birth canal, and referral. The best protection is **active management of the third stage** (oxytocin within one minute of birth, controlled cord traction and uterine massage).",
-    "Other emergencies to recognise after birth are **eclampsia** (headache, visual blurring, high BP, then fits), **thromboembolism** (a swollen, painful calf, or sudden chest pain and breathlessness) and **urinary retention** (unable to pass urine, a full bladder that keeps the uterus soft)."
+    "Other emergencies to recognise after birth are **eclampsia** (headache, visual blurring, high BP, then convulsions), **thromboembolism** (a swollen, painful calf, or sudden chest pain and breathlessness) and **urinary retention** (unable to pass urine, a full bladder that keeps the uterus soft)."
    ],
    "body": [
     "**Primary PPH:** 500 ml or more in the first 24 hours (1000 ml after caesarean). **Secondary PPH:** 24 hours to 6 weeks.",
@@ -137,7 +137,7 @@
     "**Delayed cord clamping.** For a baby who does not need resuscitation, wait 1 to 3 minutes before clamping, which improves iron stores. If the baby needs help, clamp and cut and begin at once.",
     "**Possible serious bacterial infection (neonatal sepsis).** Signs include not feeding well, fever, a temperature below 35.5 C, fast breathing of 60 or more, chest indrawing, convulsions, lethargy and a red or pus-draining umbilicus. Give the first dose of ampicillin or benzylpenicillin plus gentamicin and refer.",
     "**Jaundice.** Jaundice that appears in the first 24 hours, that reaches the palms and soles, or that lasts beyond 14 days in a term baby is a danger sign. Keep breastfeeding and refer for assessment and phototherapy.",
-    "**Cold babies.** A normal axillary temperature is 36.5 to 37.5 C. Below 36.5 C is cold stress and below 35.5 C is a danger sign. Rewarm with skin-to-skin contact, a hat and blankets, keep breastfeeding, and check the blood sugar."
+    "**Cold babies.** A normal axillary temperature is 36.5 to 37.5 C. Below 36.5 C is cold stress and below 35.5 C is a danger sign. Rewarm with skin-to-skin contact, a hat and blankets, keep breastfeeding, and check the blood glucose."
    ],
    "case": "A term baby is limp and not breathing after drying. The nurse clears the mouth, positions the head and starts bag-and-mask ventilation at 40 breaths a minute, and the chest rises. After 30 seconds the heart rate is 50, so she begins compressions at 3 to 1 and asks for help.",
    "trap": "Do not suction every baby routinely, and do not start compressions before effective ventilation. Most babies who need help recover with good ventilation alone."
@@ -723,7 +723,7 @@
     "Giving a lukewarm sponge bath to clean the baby",
     "Starting formula feeds and stopping breastfeeding"
    ],
-   "e": "Below 35.5 C is a danger sign. Rewarm with skin-to-skin care, keep breastfeeding and check the blood sugar."
+   "e": "Below 35.5 C is a danger sign. Rewarm with skin-to-skin care, keep breastfeeding and check the blood glucose."
   },
   {
    "q": "Which finding in a 5-day-old baby is a danger sign needing urgent referral?",

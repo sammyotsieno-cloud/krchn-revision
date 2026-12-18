@@ -6,13 +6,13 @@
   {
    "h": "How vaccines work, and why the schedule is built this way",
    "why": [
-    "A vaccine shows your immune system a harmless version of a germ so it can learn to recognise the germ before the real one arrives. The first dose primes the body: it makes antibodies and memory cells. Later doses boost that memory. That is why most vaccines need several doses, and why there must be at least **4 weeks** between doses of the same vaccine. Closer than that, the body has not finished responding to the last dose, so the extra dose is partly wasted.",
+    "A vaccine shows your immune system a harmless version of a pathogen so it can learn to recognise the pathogen before the real one arrives. The first dose primes the body: it makes antibodies and memory cells. Later doses boost that memory. That is why most vaccines need several doses, and why there must be at least **4 weeks** between doses of the same vaccine. Closer than that, the body has not finished responding to the last dose, so the extra dose is partly wasted.",
     "Newborns carry antibodies from their mother that crossed the placenta. These protect for the first weeks, but they also **neutralise some vaccines**, especially measles. That is why measles-rubella waits until 9 months, when the maternal antibodies have faded. BCG and OPV 0 are given at birth because TB meningitis and polio hit young infants hardest, and waiting would leave them unprotected.",
     "The 6, 10 and 14 week visits follow one idea: start as soon as the infant can respond well, then keep the minimum 4 week gap. Whooping cough, Hib and pneumococcus are most dangerous in the first months of life, so there is no benefit in waiting."
    ],
    "body": [
-    "**Live (weakened germ):** BCG, OPV, measles-rubella, rotavirus, yellow fever. One to three doses give strong protection. They are damaged by heat.",
-    "**Inactivated or part of the germ:** pentavalent, PCV, IPV. They need several doses. Many are damaged by freezing.",
+    "**Live (weakened pathogen):** BCG, OPV, measles-rubella, rotavirus, yellow fever. One to three doses give strong protection. They are damaged by heat.",
+    "**Inactivated or part of the pathogen:** pentavalent, PCV, IPV. They need several doses. Many are damaged by freezing.",
     "**Toxoid:** Td/TT and the diphtheria and tetanus parts of pentavalent. The toxin is made harmless, so the body learns to neutralise it."
    ],
    "trap": "Exam questions often ask which vaccines are LIVE: BCG, OPV, measles-rubella, rotavirus and yellow fever. IPV, pentavalent, PCV and Td are not live."
@@ -59,7 +59,7 @@
   {
    "h": "Cold chain: the science behind the rules",
    "why": [
-    "Vaccines are made of proteins or living, weakened germs. Heat slowly breaks these down, and **the damage is cumulative and permanent**. You cannot see it, and the vial still looks normal. **OPV is the most heat-sensitive.** BCG and MR (as powder) tolerate some heat but not after reconstitution.",
+    "Vaccines are made of proteins or living, weakened pathogens. Heat slowly breaks these down, and **the damage is cumulative and permanent**. You cannot see it, and the vial still looks normal. **OPV is the most heat-sensitive.** BCG and MR (as powder) tolerate some heat but not after reconstitution.",
     "Vaccines that contain an **aluminium adjuvant** (pentavalent, PCV, hepatitis B, Td/TT) are damaged by **freezing**. The ice crystals make the particles clump together permanently, so the vaccine loses potency and may cause local reactions. Frozen vaccine must be discarded.",
     "That is why we cannot rely on looks. We rely on instruments: a daily temperature log (+2 to +8 C), the vaccine vial monitor, and the **shake test**. In the shake test you deliberately freeze a vial of the same batch as a control, thaw it, then shake it together with the suspect vial and leave both standing. If the suspect vial settles as fast as the frozen control, it has been frozen and must be discarded."
    ],
@@ -596,7 +596,7 @@
     "Are stored at a lower temperature than other vaccines",
     "Are only ever given in hospital settings"
    ],
-   "e": "Without a preservative, germs can multiply in a reconstituted vial, so it is discarded after 6 hours."
+   "e": "Without a preservative, pathogens can multiply in a reconstituted vial, so it is discarded after 6 hours."
   },
   {
    "q": "According to the 2023 Kenya guidelines, BCG is given:",

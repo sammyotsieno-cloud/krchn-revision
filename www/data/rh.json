@@ -306,7 +306,7 @@
    "o": [
     "Reasonably exclude pregnancy",
     "Do a Pap smear",
-    "Take a blood sugar",
+    "Take a blood glucose",
     "Request an HIV test as a condition"
    ],
    "e": "Use the pregnancy checklist. HIV testing should be offered but never be a condition."
@@ -512,7 +512,7 @@
    "o": [
     "Missed period, abdominal pain and vaginal bleeding",
     "Fever, rash and joint pain",
-    "Headache, vomiting and fits",
+    "Headache, vomiting and convulsions",
     "Cough, weight loss and night sweats"
    ],
    "e": "A ruptured ectopic with shock is a surgical emergency."

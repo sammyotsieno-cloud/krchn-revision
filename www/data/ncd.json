@@ -27,7 +27,7 @@
    ],
    "body": [
     "**Hypertension:** 140/90 mmHg or more on repeated readings.",
-    "**Complications:** stroke, heart attack, heart failure, kidney failure, retinopathy.",
+    "**Complications:** stroke, myocardial infarction (heart attack), heart failure, kidney failure, retinopathy.",
     "**Technique:** rest 5 minutes, seated, arm at heart level, correct cuff size, no talking.",
     "**Drugs:** thiazide, ACE inhibitor or ARB, calcium channel blocker. Avoid ACE inhibitors and ARBs in pregnancy.",
     "**Urgent referral:** BP 180/120 or more with headache, chest pain, confusion or vision change."
@@ -41,7 +41,7 @@
     "Insulin is the key that lets glucose move from the blood into cells. In **type 1 diabetes** the body makes almost no insulin, usually in children and young people, so insulin injections are essential. In **type 2 diabetes** the body makes insulin but cells resist it, usually with overweight and inactivity. **Gestational diabetes** appears in pregnancy.",
     "High glucose spills into the urine and drags water with it (**osmotic diuresis**), which explains the classic **three Ps: polyuria, polydipsia and polyphagia**, plus weight loss and blurred vision. Diagnosis: **fasting plasma glucose of 7.0 mmol/L or more**, or a random glucose of 11.1 mmol/L or more with symptoms, or HbA1c of 6.5% or more.",
     "Two emergencies are opposite and easy to confuse. **Hypoglycaemia** (glucose below about 4 mmol/L) comes on fast with sweating, shaking, hunger and confusion because the brain is starved of glucose. Give **15 to 20 g of fast sugar** (sweet drink), recheck in 15 minutes, then a snack. If unconscious give IV dextrose. **Diabetic ketoacidosis (DKA)** comes on over hours to days in people with too little insulin: the body burns fat, makes ketones and becomes acidic, causing deep fast breathing (Kussmaul), fruity breath, vomiting, dehydration and drowsiness. Treat with IV fluids, insulin and potassium monitoring.",
-    "Long-term damage hits small vessels (**retinopathy, nephropathy, neuropathy**) and large vessels (**heart attack, stroke, poor leg circulation**). Teach **daily foot checks**, well-fitting shoes, no walking barefoot and prompt care for any wound."
+    "Long-term damage hits small vessels (**retinopathy, nephropathy, neuropathy**) and large vessels (**myocardial infarction (heart attack), stroke, poor leg circulation**). Teach **daily foot checks**, well-fitting shoes, no walking barefoot and prompt care for any wound."
    ],
    "body": [
     "**Diagnosis:** fasting plasma glucose 7.0 mmol/L or more. Random 11.1 or more with symptoms. HbA1c 6.5% or more.",
@@ -109,7 +109,7 @@
     "The first aid approach is **DRSABCD**: check for **Danger**, check **Response**, **Send for help**, open the **Airway**, check **Breathing**, start **CPR** if there is no normal breathing, and use a **Defibrillator** (AED) if available. Safety comes first: a second casualty helps no one.",
     "**CPR** gives blood flow when the heart has stopped. For adults give **30 chest compressions then 2 breaths**, pressing hard (about 5 to 6 cm) and fast (**100 to 120 per minute**) in the centre of the chest, and allowing full recoil. Compressions are the most important part. In children use one or two hands to press about one-third of the chest depth. In infants use two fingers or two thumbs and press about 4 cm. Health workers working in pairs on a child use 15 compressions to 2 breaths.",
     "**Choking:** if the person can cough, let them. If not, give up to 5 back blows, then 5 abdominal thrusts, and repeat. In **infants** use back blows and chest thrusts, never abdominal thrusts. **Bleeding:** press firmly with a clean pad and raise the limb. **Burns:** cool with running water for at least 10 minutes, ideally 20, remove rings, cover loosely, do not burst blisters and do not apply butter. **Fractures:** keep the limb still and support the joints above and below. **Snake bite:** keep the person calm and still, immobilise the limb and go to hospital. Do not cut, suck or tie tightly. **Seizure:** protect from injury, time it, place on the side after the seizure and call for help if it lasts more than 5 minutes. **Shock:** lie flat, keep warm and raise the legs unless there is an injury.",
-    "**Stroke** is recognised by **FAST**: Face drooping, Arm weakness, Speech difficulty, Time to call for help. For suspected **heart attack** (chest pain spreading to arm or jaw, sweating, breathlessness) keep the person at rest and give aspirin 300 mg chewed if there is no allergy, then refer urgently."
+    "**Stroke** is recognised by **FAST**: Face drooping, Arm weakness, Speech difficulty, Time to call for help. For suspected **myocardial infarction (heart attack)** (chest pain spreading to arm or jaw, sweating, breathlessness) keep the person at rest and give aspirin 300 mg chewed if there is no allergy, then refer urgently."
    ],
    "body": [
     "**DRSABCD:** Danger, Response, Send for help, Airway, Breathing, CPR, Defibrillator.",
@@ -118,7 +118,7 @@
     "**Choking:** back blows and abdominal thrusts for adults and children. Back blows and chest thrusts for infants.",
     "**Burns:** cool with running water 10 to 20 minutes. **Snake bite:** immobilise and transport. No cutting or tourniquet.",
     "**Seizure:** protect, time, recovery position. Call help if over 5 minutes.",
-    "**FAST:** Face, Arm, Speech, Time. **Suspected heart attack:** rest, chewed aspirin, refer."
+    "**FAST:** Face, Arm, Speech, Time. **Suspected myocardial infarction (heart attack):** rest, chewed aspirin, refer."
    ],
    "case": "You find a man collapsed in the market, unresponsive and not breathing normally. Check the scene is safe, shout for help, send someone to call emergency services and bring an AED, then start chest compressions at 100 to 120 per minute until help arrives.",
    "trap": "Do not give abdominal thrusts to an infant. Do not put anything in the mouth of a person who is having a seizure."
@@ -551,7 +551,7 @@
    "e": "A single rescuer uses 30 to 2."
   },
   {
-   "q": "A person with suspected heart attack and no allergy can be given:",
+   "q": "A person with suspected myocardial infarction (heart attack) and no allergy can be given:",
    "o": [
     "Aspirin 300 mg chewed",
     "Paracetamol only",
@@ -578,7 +578,7 @@
     "Give an antacid and ask him to return in the morning",
     "Give a large meal and plenty of cold water to drink"
    ],
-   "e": "Suspect a heart attack: rest, aspirin if no allergy, and urgent transfer."
+   "e": "Suspect a myocardial infarction (heart attack): rest, aspirin if no allergy, and urgent transfer."
   },
   {
    "q": "Which is a risk factor for suicide?",

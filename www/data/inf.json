@@ -6,7 +6,7 @@
   {
    "h": "How to think about communicable diseases",
    "why": [
-    "Every infection follows the **chain of infection**: an **agent** (germ), a **reservoir** (where it lives), a **portal of exit**, a **mode of transmission**, a **portal of entry** and a **susceptible host**. Your job as a nurse is to break any one link. Vaccines protect the host, isolation cuts the route, sanitation removes the reservoir, and treatment removes the agent.",
+    "Every infection follows the **chain of infection**: an **agent** (pathogen), a **reservoir** (where it lives), a **portal of exit**, a **mode of transmission**, a **portal of entry** and a **susceptible host**. Your job as a nurse is to break any one link. Vaccines protect the host, isolation cuts the route, sanitation removes the reservoir, and treatment removes the agent.",
     "Know the **incubation period** (time from infection to symptoms) because it tells you how long to follow contacts, and the **period of communicability** because it tells you how long to isolate. Many diseases are **notifiable** in Kenya, meaning you must report suspected cases to the sub-county disease surveillance coordinator without waiting for confirmation. Examples include cholera, measles, meningitis, acute flaccid paralysis (polio), plague, viral haemorrhagic fevers, anthrax and neonatal tetanus.",
     "When an outbreak is suspected: **confirm the diagnosis, notify, isolate and treat cases, trace contacts, collect specimens, and educate the community**."
    ],
@@ -638,7 +638,7 @@
   {
    "q": "A typhoid carrier is a danger in food handling because:",
    "o": [
-    "They can pass the germ without symptoms",
+    "They can pass the pathogen without symptoms",
     "They always have fever",
     "They are immune",
     "They cannot transmit it"

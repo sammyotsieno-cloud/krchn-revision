@@ -1,1 +1,647 @@
-{"id":"medsurg","title":"Adult medical-surgical nursing","paper":1,"verified":"Draft, December 2026","source":"Written from standard adult medical and surgical nursing teaching; check against your lecturers' notes. Diabetes, hypertension, asthma and COPD are in the NCD topic.","notes":[{"h":"Heart disease: angina, myocardial infarction and heart failure","why":["Heart disease is a growing cause of admission in Kenya. Chest pain and breathlessness are common exam cases, and quick nursing action changes outcomes."],"body":["**Angina** is chest pain from a temporary lack of oxygen to the heart muscle, usually on effort and relieved within minutes by rest or glyceryl trinitrate (GTN) under the tongue.","**Myocardial infarction (MI)** is death of heart muscle from a blocked coronary artery. The pain is crushing, central, spreads to the left arm, neck or jaw, lasts more than 20 minutes and is not relieved by rest. There is sweating, nausea, breathlessness and fear. Elderly and diabetic patients may have no pain (silent MI).","**Diagnosis:** ECG (ST elevation in STEMI), and blood tests for **troponin**, which rises within hours and stays raised for days.","**Immediate treatment (MONA):** **M**orphine for pain, **O**xygen if SpO2 is low, **N**itrates (GTN) and **A**spirin 300 mg chewed. Also give a second antiplatelet, an anticoagulant and, for STEMI, rapid reperfusion with thrombolysis (such as streptokinase) or primary angioplasty where available.","**Nursing care:** bed rest, continuous ECG monitoring, calm reassurance, regular vital signs, pain control, and watch for **arrhythmias** (the commonest cause of early death), cardiogenic shock and heart failure. Avoid intramuscular injections in patients on thrombolytics. Rehabilitation, stopping smoking, diet and drugs follow.","**Heart failure** is when the heart cannot pump enough blood. **Left-sided** failure causes breathlessness, orthopnoea (breathless lying flat), paroxysmal nocturnal dyspnoea, a cough with frothy sputum and crackles in the lungs. **Right-sided** failure causes raised jugular venous pressure, ankle and sacral oedema, an enlarged liver and ascites. Causes include hypertension, valve disease, MI and cardiomyopathy.","**Management of heart failure:** sit the patient upright, give oxygen, restrict salt and fluids, give diuretics (furosemide), ACE inhibitors, beta-blockers and spironolactone as prescribed, weigh daily and record intake and output. **Acute pulmonary oedema** is an emergency: sit up with legs down, high-flow oxygen, IV furosemide and, if prescribed, morphine and nitrates.","**Rheumatic heart disease** follows untreated streptococcal sore throat and rheumatic fever. It damages valves, especially the mitral valve. Prevent with prompt treatment of sore throats and monthly long-acting benzathine penicillin for secondary prevention.","**Deep vein thrombosis (DVT):** swollen, warm, painful calf. Do not massage the leg. Anticoagulate as prescribed and watch for pulmonary embolism."],"case":"A 58-year-old diabetic man arrives with crushing central chest pain and sweating for 40 minutes. The nurse sits him up, gives oxygen, chewable aspirin, connects the ECG monitor, takes blood for troponin, starts an IV line and calls the doctor, because the ECG may show a STEMI that needs rapid reperfusion.","trap":"A normal first ECG does not exclude a myocardial infarction. Repeat the ECG and check troponin, because early changes can be missed."},{"h":"Chest conditions: pneumonia, pleural disease and chest drains","why":["Respiratory problems are among the commonest reasons for admission. The nurse must recognise respiratory distress and manage a chest drain safely."],"body":["**Pneumonia** is infection of the lung tissue, commonly by *Streptococcus pneumoniae*. Signs: fever, cough with purulent or rusty sputum, fast breathing, chest pain on breathing in, crackles and bronchial breathing. Severe cases have low oxygen, confusion and fast respiratory rate. Treat with antibiotics (such as amoxicillin), oxygen, fluids, antipyretics, and positioning upright.","**Pleural effusion:** fluid in the pleural space with breathlessness, reduced breath movement and dull percussion. Causes include TB, heart failure and cancer.","**Pneumothorax:** air in the pleural space. Sudden one-sided chest pain and breathlessness with reduced breath sounds. A **tension pneumothorax** is an emergency, with severe distress, a shifted trachea and low blood pressure, treated at once with needle decompression and then a chest drain.","**Empyema:** pus in the pleural space. Requires drainage and antibiotics.","**Chest drain with an underwater seal:** the tube goes into the pleural space and the other end under water in a bottle, which allows air and fluid to leave but not return. **Nursing care:** keep the bottle **below the level of the chest** always, keep the tube end under water, check that the fluid **swings (tidals)** with breathing, note bubbling and the amount and colour of drainage, keep tubing free of kinks, and keep two clamps at the bedside. Do not clamp a chest drain when moving a patient unless air leaks. If the tube comes out, cover the site with a sterile occlusive dressing sealed on three sides and call the doctor. If the bottle breaks, submerge the tube end in sterile water.","**Pulmonary embolism:** sudden breathlessness, chest pain, fast pulse and sometimes coughing blood, often after surgery or long immobility. Give oxygen, start anticoagulation and call for help.","**Lung cancer** presents with persistent cough, haemoptysis and weight loss, and is strongly linked to smoking.","**General nursing care for breathing problems:** upright or semi-Fowler position, oxygen, humidified air, chest physiotherapy, adequate fluids, and teaching about deep breathing and coughing."],"case":"A man with a right chest drain is helped back to bed after a walk. The nurse notices that the drainage bottle has been placed on the bed beside him and that the water level is not swinging. She puts the bottle back on the floor, checks the tubing for kinks and clots, and finds the tidal swing returns. She records the drainage volume.","trap":"Never raise the drainage bottle above chest level. Fluid in the bottle can flow back into the pleural space."},{"h":"Stomach, liver and bowel: common surgical and medical problems","why":["Abdominal pain brings many patients to the hospital, and a few of them need surgery within hours. Know the red flags and the nursing care of the common conditions."],"body":["**Peptic ulcer disease:** ulcers in the stomach or duodenum caused by *Helicobacter pylori* or NSAIDs. Duodenal ulcer pain is relieved by food and wakes the patient at night. Gastric ulcer pain is made worse by food. Treat with a proton pump inhibitor and antibiotics to eradicate *H. pylori* (for example amoxicillin and clarithromycin), and stop NSAIDs.","**Complications:** bleeding (haematemesis or melaena, black tarry stool) and perforation (sudden severe abdominal pain, a rigid board-like abdomen and shock). Perforation needs urgent surgery. Manage bleeding with IV access, blood, nil by mouth and endoscopy.","**Appendicitis:** pain starts around the umbilicus, moves to the right iliac fossa, with nausea, fever and tenderness at McBurney's point. Keep the patient nil by mouth, give IV fluids and prepare for surgery. Do not give laxatives or heat to the abdomen, which may rupture the appendix.","**Intestinal obstruction:** colicky abdominal pain, vomiting, distension and absolute constipation (no stool or gas). Causes include adhesions, hernia, volvulus and tumours. Manage with nil by mouth, a nasogastric tube on free drainage ('drip and suck'), IV fluids and surgery if needed.","**Peritonitis:** inflammation of the peritoneum with severe pain, a rigid abdomen, fever and shock. Treat with fluids, antibiotics and surgery.","**Hernia:** protrusion of an organ through a weak wall. A **strangulated hernia** (painful, tense, irreducible with vomiting) is an emergency because the blood supply is cut off.","**Hepatitis:** viral hepatitis A and E spread by the faecal-oral route and cause acute illness. Hepatitis B and C spread by blood and body fluids and can become chronic. Signs: jaundice, dark urine, pale stools, fatigue and right upper abdominal pain.","**Cirrhosis** is scarring of the liver, often from alcohol or hepatitis B. Complications are ascites, oesophageal varices (which bleed heavily), hepatic encephalopathy (confusion and a flapping tremor) and clotting problems. Care includes a low-salt diet, diuretics, protein adjusted by the doctor, avoiding sedatives and alcohol, and watching for bleeding.","**Cholecystitis and gallstones:** right upper quadrant pain after fatty meals, with fever and jaundice if the duct is blocked. Treat with fluids, analgesia, antibiotics and cholecystectomy.","**Gastroenteritis and dehydration** are managed with oral rehydration solution and, if severe, IV fluids."],"case":"A 22-year-old has had abdominal pain for 12 hours. It began around his navel and is now sharp in the right lower abdomen, with vomiting and a temperature of 38 degrees C. He is tender at McBurney's point. The nurse keeps him nil by mouth, starts IV fluids and informs the surgeon. She does not give a laxative or apply a hot water bottle.","trap":"A sudden relief of severe abdominal pain can mean a perforation, not an improvement. Check for rigidity, a fast pulse and falling blood pressure."},{"h":"Kidney and urinary tract problems","why":["Kidney and urinary problems are common, and some, like retention and obstruction, are surgical emergencies. Careful monitoring of fluids and urine output is the key nursing skill."],"body":["**Urinary tract infection (UTI):** burning on passing urine, frequency, urgency and lower abdominal pain. **Pyelonephritis** adds fever, loin pain and vomiting. Collect a clean midstream urine specimen, give antibiotics as prescribed (for example nitrofurantoin or ciprofloxacin) and encourage fluids. Women are affected more because of a short urethra.","**Catheter care:** use aseptic technique for insertion, keep the closed drainage system closed, keep the bag below the bladder, clean the meatus daily, secure the catheter and remove it as soon as possible. Catheters are the commonest cause of hospital-acquired UTI.","**Renal calculi (stones):** severe colicky loin pain that spreads to the groin, with blood in the urine and vomiting. Give analgesia (NSAIDs or opioids), fluids, strain the urine to catch stones and prepare for removal if needed.","**Benign prostatic hyperplasia (BPH):** older men with hesitancy, weak stream, frequency, nocturia and incomplete emptying. **Acute urinary retention** (painful inability to pass urine) is relieved by urethral catheterisation, or suprapubic catheterisation if that fails. After prostate surgery (TURP), watch for bleeding, clots and bladder irrigation.","**Acute kidney injury (AKI):** sudden loss of kidney function. Watch urine output, fluids, potassium and creatinine. Stop nephrotoxic drugs.","**Chronic kidney disease (CKD):** gradual, irreversible loss of function, commonly from diabetes and hypertension. Signs: tiredness, swelling, anaemia, itching, high blood pressure and nausea. Care includes controlling blood pressure and sugar, a low-salt and restricted-protein diet and fluid restriction.","**Dialysis:** haemodialysis uses a machine and a vascular access (an arteriovenous fistula, usually on the forearm). **Protect the fistula arm:** no blood pressure measurement, injections or blood draws. Peritoneal dialysis uses the abdominal cavity, and peritonitis is its main risk.","**Nephrotic syndrome:** heavy protein loss in urine, low albumin, generalised oedema and puffy eyes in children. **Acute glomerulonephritis** follows a streptococcal infection, with smoky or cola-coloured urine, hypertension and oedema.","**Fluid balance charting:** record all intake and output accurately for patients with kidney, heart and critical illness."],"case":"A 70-year-old man cannot pass urine for 12 hours and has severe suprapubic pain with a palpable bladder. The nurse explains the procedure and inserts a catheter with aseptic technique, draining 900 ml of urine slowly as prescribed, and records the amount. She monitors for bleeding and blood pressure drop.","trap":"Never take blood pressure, give injections or draw blood from the arm with a dialysis fistula. It can damage the fistula and cut off the patient's only access."},{"h":"Brain and nerves: stroke, epilepsy, head injury and raised pressure","why":["Neurological emergencies cause death and disability that can be reduced by quick recognition and good basic care."],"body":["**Stroke (cerebrovascular accident)** is sudden loss of brain function from a blocked artery (**ischaemic**, about 80%) or a burst vessel (**haemorrhagic**). Use **FAST**: Face drooping, Arm weakness, Speech difficulty, Time to act. Risk factors are hypertension, diabetes, smoking, atrial fibrillation and high cholesterol.","**Nursing care in stroke:** maintain the airway, give oxygen only if SpO2 is low, check blood glucose, do not give food or drink until a swallow test is done (risk of aspiration), position to prevent contractures and shoulder injury, turn every 2 hours, start rehabilitation early, keep blood pressure as directed, and give aspirin only after a CT scan excludes bleeding. Communication difficulty (aphasia) needs patience, simple questions and gestures.","**Epilepsy:** recurrent seizures. **During a seizure:** note the time, protect from injury, clear the surroundings, loosen tight clothing, turn the patient onto the side after the jerking stops, and **do not put anything in the mouth or restrain**. Call for help if the seizure lasts more than 5 minutes (**status epilepticus**), when diazepam IV or rectal is given along with oxygen and airway care. Long-term drugs include carbamazepine, phenytoin, valproate and phenobarbital. Teach adherence, avoiding triggers and safety (no swimming alone, no driving until cleared).","**Head injury:** check GCS, pupils and limb movement. Signs of a serious injury are falling consciousness, vomiting, a lucid interval followed by drowsiness (typical of an **extradural haematoma**), clear fluid from the nose or ears (CSF leak), and unequal pupils. Keep the head raised 30 degrees, protect the neck until a spinal injury is excluded, and observe neurologically (GCS, pupils, vital signs) every 15 minutes at first.","**Raised intracranial pressure:** headache, vomiting, drowsiness and confusion, a slow pulse with rising blood pressure and irregular breathing (**Cushing's triad**), and a dilated pupil. Raise the head of the bed 30 degrees, keep the head and neck in line, avoid coughing and straining, keep the patient calm and restrict fluids as prescribed. Mannitol may be given.","**Bacterial meningitis:** fever, headache, neck stiffness, photophobia, vomiting and altered consciousness, sometimes with a non-blanching rash (meningococcal). Treat immediately with IV antibiotics, isolate and give prophylaxis to close contacts.","**Spinal cord injury:** immobilise the spine (log roll with at least three people), watch breathing, check for neurogenic shock, empty the bladder and bowel regularly and prevent pressure injury.","**Parkinson's disease** causes tremor at rest, rigidity and slow movement. Levodopa is the main drug."],"case":"A 62-year-old man with hypertension wakes with a drooping face, a weak right arm and slurred speech. The nurse notes the time symptoms began, checks his glucose, gives nothing by mouth, positions him with the weak arm supported, keeps the head slightly raised and calls the doctor for an urgent CT scan.","trap":"Do not give food, fluids or oral drugs to a stroke patient until the swallow is tested. Aspiration pneumonia is a leading cause of death after a stroke."},{"h":"Bones and joints: fractures, traction and cast care","why":["Fractures are common after road traffic accidents and falls. The big dangers are not the broken bone itself but bleeding, nerve and blood vessel injury, compartment syndrome and fat embolism."],"body":["**Types of fracture:** closed (skin intact), open or compound (bone breaks the skin, high infection risk), greenstick (children), comminuted (many pieces), spiral, transverse and pathological (weak bone from disease).","**Signs:** pain, swelling, deformity, abnormal movement, grating (crepitus) and loss of function.","**First aid:** stop bleeding, cover open wounds with a sterile dressing, immobilise the limb **in the position found** including the joints above and below the break with a splint, check circulation, sensation and movement below the injury, give analgesia, and transport. Do not try to straighten the limb.","**Treatment** is reduction (realigning bone), immobilisation (cast, splint, traction or internal fixation with plates, screws or nails) and rehabilitation. Open fractures need antibiotics, tetanus prophylaxis and surgical wound cleaning.","**Cast care:** keep the cast dry and uncovered while it dries (24 to 48 hours for plaster), handle it with the palms, not fingertips, raise the limb on pillows, check the **5 Ps** (pain, pallor, pulselessness, paraesthesia, paralysis), and never insert objects under the cast to scratch. Return at once for increasing pain, swelling, numbness, a blue or cold limb, or a smelly discharge.","**Traction** applies a pulling force to keep bone ends aligned. Keep weights hanging free, do not remove them, keep ropes and pulleys in line, check skin and pin sites daily, and keep the patient aligned in the bed.","**Compartment syndrome:** pressure rises inside a muscle compartment, cutting off blood. **Pain out of proportion to the injury and worse on passive stretching** is the key sign. It is an emergency needing release of the cast and, if needed, fasciotomy.","**Fat embolism** can follow long-bone fracture within 24 to 72 hours, with breathlessness, confusion and a petechial rash.","**Osteomyelitis:** bone infection (often *Staphylococcus aureus*) with fever, pain and swelling in the bone. Needs prolonged antibiotics and sometimes surgery.","**Fractured neck of femur** is typical in older women with osteoporosis: a shortened, externally rotated leg. Treat with surgery and early mobilisation, and prevent complications of bed rest.","**Crutch walking:** the crutch tips are about 15 cm to the side and in front of the foot, the hand grips support the weight (not the armpits, which can damage nerves), and the elbow is slightly bent."],"case":"A boy has a plaster cast on his forearm after a fracture. Six hours later he cries with severe pain that is not relieved by analgesia, his fingers are swollen, pale and cold and he cannot move them. The nurse raises the arm, loosens any tight bandage as allowed, and calls the doctor at once, because this suggests compartment syndrome.","trap":"Severe, increasing pain after a fracture or cast is a warning sign, not something to treat with more analgesia alone. Check the 5 Ps and call the doctor."},{"h":"Burns","why":["Burns kill through fluid loss, infection and airway injury. First aid in the first minutes decides how deep the burn becomes."],"body":["**First aid:** stop the burning process, remove clothing and jewellery that is not stuck, **cool the burn with cool running water for 20 minutes** (not ice), cover loosely with clean cling film or a clean dry cloth and keep the patient warm. Do not apply butter, toothpaste or oil. Check the airway for burns of the face, singed nasal hairs, a hoarse voice or soot in the mouth (inhalation injury), which can need early intubation.","**Depth:** **superficial** (first degree, red, painful, no blisters, like sunburn), **partial thickness** (second degree, blisters, very painful, moist and pink) and **full thickness** (third degree, white, brown or charred, leathery and painless because nerve endings are destroyed).","**Extent:** the **rule of nines** for adults: head and neck 9%, each arm 9%, front of trunk 18%, back of trunk 18%, each leg 18%, and perineum 1%. The patient's palm (including fingers) is about 1% of body surface area. Children have a larger head and smaller legs.","**Fluid resuscitation (Parkland formula):** 4 ml x body weight in kg x percentage burned over 24 hours of Ringer's lactate, with **half in the first 8 hours from the time of the burn** and half over the next 16 hours. Adjust to urine output (0.5 to 1 ml per kg per hour in adults).","**Phases:** the emergency phase (fluid shift and shock in the first 48 hours), the acute phase (healing and infection) and rehabilitation.","**Nursing care:** airway and oxygen, IV access and fluids, urinary catheter to monitor output, analgesia (usually IV morphine), tetanus prophylaxis, keep warm, aseptic dressings with silver sulfadiazine (not for sulfa allergy) or other topical agents, high-protein and high-calorie nutrition, positioning and splinting to prevent contractures, early physiotherapy and psychological support.","**Complications:** hypovolaemic shock, infection (the commonest cause of death after the first 48 hours), hypothermia, contractures, curling ulcers and anxiety or depression. In a circumferential burn of a limb, watch for circulation compromise.","**Special groups:** children, the elderly and people with burns of the face, hands, feet or genitalia, electrical burns or inhalation injuries need referral to a burns unit.","**Chemical burns:** irrigate with copious water for at least 20 minutes and remove contaminated clothes. **Electrical burns** can cause heart arrhythmias and deep hidden tissue damage, so make the scene safe and monitor the ECG."],"case":"A man has burns to his front trunk and both entire arms after a petrol explosion. The nurse estimates the extent with the rule of nines (18 plus 9 plus 9 = 36%), cools the burns, gives oxygen, starts two IV lines with Ringer's lactate according to the Parkland formula and inserts a catheter to monitor output. He weighs 70 kg, so the 24-hour fluid is 4 x 70 x 36 = 10,080 ml, with half in the first 8 hours.","trap":"Do not apply ice, butter or ointments to a fresh burn. Ice causes more tissue damage, and greasy products trap heat and add infection risk."},{"h":"Fluids, electrolytes, blood transfusion and the thyroid","why":["Almost every sick patient has a problem with fluids or electrolytes. Transfusion reactions are rare but fatal if missed. Know the checks that prevent errors."],"body":["**Hypovolaemia (dehydration)** shows as thirst, dry mouth, sunken eyes, low blood pressure, fast pulse and low urine output. **Overload** shows as oedema, breathlessness, a high jugular venous pressure and crackles. Replace with oral rehydration where the gut works and IV fluids if not.","**IV fluid types:** **isotonic** fluids (normal saline, Ringer's lactate) expand the circulating volume and are used for resuscitation. **Hypotonic** fluids (0.45% saline, 5% dextrose after metabolism) move water into cells. **Hypertonic** fluids (3% saline) draw water out of cells and are used rarely.","**Potassium:** **hypokalaemia** (low) causes weakness, cramps and arrhythmias, and occurs with diuretics, vomiting and diarrhoea. Never give IV potassium as a bolus because it can stop the heart. **Hyperkalaemia** (high) causes peaked T waves and arrhythmias, seen in kidney failure.","**Sodium:** **hyponatraemia** causes confusion, headache and seizures. **Hypernatraemia** causes thirst and confusion. **Calcium:** low calcium causes tingling, muscle spasms and tetany (Chvostek's and Trousseau's signs).","**Blood transfusion:** check the patient's identity, the blood group and compatibility label, the unit number and expiry **with a second nurse at the bedside**. Use a blood administration set with a filter and give only normal saline with blood. Record vital signs before, 15 minutes after starting, and regularly. Start slowly and complete the unit within 4 hours.","**Transfusion reactions:** **acute haemolytic reaction** (ABO mismatch) with fever, chills, back pain, flushing, low blood pressure and red or dark urine. **Stop the transfusion at once, keep the IV line open with saline, check the unit and patient identity, inform the doctor and send the blood bag and a fresh sample to the lab.** Mild allergic reactions cause itching and urticaria and are treated with an antihistamine. Circulatory overload causes breathlessness.","**Hyperthyroidism (thyrotoxicosis):** weight loss despite appetite, heat intolerance, sweating, tremor, palpitations, anxiety, a goitre and sometimes exophthalmos (Graves' disease). Treat with carbimazole or propylthiouracil, beta-blockers and sometimes radioactive iodine or surgery. **Thyroid storm** is an emergency with high fever and a fast pulse.","**Hypothyroidism:** tiredness, weight gain, cold intolerance, dry skin, slow pulse and constipation. Replace with levothyroxine for life.","**After thyroidectomy:** keep the head supported and raised, check for **haemorrhage and airway swelling** (keep a tracheostomy set at the bedside), and watch for **hypocalcaemia** (tingling around the mouth, spasm) if the parathyroids are damaged. Hoarseness may indicate damage to the recurrent laryngeal nerve."],"case":"Ten minutes after a blood transfusion is started, a woman develops a fever, chills, back pain and flushing and her blood pressure drops. The nurse stops the transfusion, keeps the IV line open with normal saline, rechecks the unit against the patient's identity, informs the doctor, monitors her vital signs and sends the blood bag and a new sample to the laboratory.","trap":"If a transfusion reaction is suspected, never just slow it down. Stop it, keep the line open with saline and report. Do not flush the blood in the tubing into the patient."}],"questions":[{"q":"The initial drug combination for a suspected myocardial infarction includes:","o":["Aspirin, oxygen if needed, nitrate, morphine","Paracetamol with oral antibiotic tablets","Insulin infusion with dextrose solution","Oral diuretics with potassium supplements"],"e":"MONA: morphine, oxygen, nitrates and aspirin, with antiplatelet, anticoagulant and reperfusion."},{"q":"Which blood test is most specific for myocardial damage?","o":["Troponin","Urea","Serum amylase","Haemoglobin"],"e":"Troponin rises within hours and stays raised for days."},{"q":"The commonest cause of early death after a myocardial infarction is:","o":["Arrhythmia","Wound infection","Kidney failure","Stroke"],"e":"Continuous ECG monitoring is therefore needed."},{"q":"Left-sided heart failure typically causes:","o":["Orthopnoea and frothy sputum","Ankle oedema and enlarged liver only","Headache and photophobia","Jaundice and itching"],"e":"Fluid backs up into the lungs."},{"q":"The best position for a patient with acute pulmonary oedema is:","o":["Sitting upright with the legs down","Lying flat on the back with a pillow","Head down with the legs raised high","Lying prone with the head turned aside"],"e":"This reduces venous return and eases breathing."},{"q":"Secondary prevention of rheumatic heart disease uses:","o":["Monthly benzathine penicillin injections","Daily aspirin tablets for the whole life","Weekly iron tablets taken by mouth","A yearly influenza vaccination alone"],"e":"It prevents repeated streptococcal infections and further valve damage."},{"q":"The bottle of an underwater-seal chest drain should be kept:","o":["Below the level of the chest","On the patient's bed","Above the shoulder","Clamped at all times"],"e":"This prevents fluid and air flowing back into the pleural space."},{"q":"A chest drain falls out. The nurse should immediately:","o":["Cover site, tape three sides, call doctor","Push the tube back in and tape it down","Leave the site open to the air to dry","Clamp the patient's chest with a bandage"],"e":"The three-sided dressing allows air to escape but not enter."},{"q":"Swinging of the water level in the tube of a chest drain shows that:","o":["The tube is patent and in the pleural space","The tube is blocked","The lung has fully re-expanded and the tube must be removed","The bottle is leaking"],"e":"The water moves with breathing."},{"q":"Tension pneumothorax is treated first with:","o":["Needle decompression","Antibiotics","Oral analgesia","A chest X-ray before anything else"],"e":"A shifted trachea and low blood pressure indicate urgent decompression."},{"q":"Pain that starts near the umbilicus and moves to the right lower abdomen suggests:","o":["Appendicitis","Peptic ulcer","Cholecystitis","Hepatitis"],"e":"Tenderness at McBurney's point confirms it."},{"q":"A patient with suspected appendicitis should be given:","o":["Nil by mouth and IV fluids; no laxatives","A strong laxative to clear the bowel","A hot water bottle on the abdomen","A large meal to keep his strength up"],"e":"Laxatives and heat can cause rupture."},{"q":"Sudden severe abdominal pain with a board-like rigid abdomen suggests:","o":["Perforated peptic ulcer","Simple constipation after a meal","Acute gastroenteritis with vomiting","Hepatitis A infection with jaundice"],"e":"Treat as a surgical emergency."},{"q":"Intestinal obstruction is characterised by:","o":["Colicky pain, vomiting, distension, no stool","Diarrhoea with fever and chills only","Pain that is relieved by eating food","Jaundice with dark urine and pale stool"],"e":"Management is 'drip and suck' with surgery if needed."},{"q":"Which condition is a complication of cirrhosis that causes a flapping tremor and confusion?","o":["Hepatic encephalopathy and confusion","Acute appendicitis with rebound pain","Acute pancreatitis with back pain","A hiatus hernia with reflux symptoms"],"e":"Ammonia builds up when the liver fails."},{"q":"Duodenal ulcer pain is typically:","o":["Relieved by food and worse at night","Made worse by eating a meal soon after","Constant and accompanied by high fever","Relieved by lying down flat in bed"],"e":"A gastric ulcer is worse with food."},{"q":"A urinary catheter should be removed:","o":["As soon as it is no longer needed","After 28 days of use, as a routine","Only when it becomes blocked completely","Each day, then put in a new one"],"e":"Catheters are the commonest cause of hospital-acquired urinary infection."},{"q":"A patient with a dialysis fistula in his left forearm should NOT have:","o":["Blood pressure taken on that arm","His right arm used for injections","A dressing on a different site","A cannula in the right hand"],"e":"Protect the fistula from pressure, injections and blood draws."},{"q":"Cola-coloured urine, hypertension and puffiness after a sore throat suggests:","o":["Acute post-streptococcal glomerulonephritis","A lower urinary tract infection (cystitis)","Nephrotic syndrome in a young child","Renal stones with ureteric colic"],"e":"It follows streptococcal infection by 1 to 3 weeks."},{"q":"A man cannot pass urine and has a tender, palpable bladder. The nurse should:","o":["Prepare to catheterise; inform doctor","Give a diuretic tablet and observe him","Restrict all of his oral fluids today","Apply a hot pack and wait for hours"],"e":"Acute retention needs prompt bladder drainage."},{"q":"The FAST stroke assessment stands for:","o":["Face, Arm, Speech, Time","Fever, Anaemia, Seizure, Thirst","Fluid, Airway, Sugar, Temperature","Fracture, Airway, Spine, Trauma"],"e":"It helps to recognise stroke quickly."},{"q":"Before giving a stroke patient food or drink, the nurse must first:","o":["Do a swallowing test","Give a milk drink to check swallowing","Wait 24 hours","Give an NG feed regardless"],"e":"Aspiration pneumonia is a leading cause of death after stroke."},{"q":"During a generalised seizure the nurse should:","o":["Protect from injury; turn on side afterwards","Put a spoon between the teeth to protect","Hold the limbs down firmly until it stops","Give sips of water during the seizure"],"e":"Nothing goes in the mouth and the patient is never restrained."},{"q":"A seizure that lasts more than 5 minutes is called:","o":["Status epilepticus","A simple partial seizure","A febrile seizure","An absence seizure"],"e":"It needs urgent diazepam and airway care."},{"q":"A slow pulse, rising blood pressure and irregular breathing indicate:","o":["Raised intracranial pressure","Hypovolaemic shock from bleeding","Anaphylaxis with wheeze","Hyperthyroidism with a fast pulse"],"e":"This is Cushing's triad, a late sign."},{"q":"For raised intracranial pressure the head of the bed is raised:","o":["30 degrees","90 degrees","Not at all","Below the feet"],"e":"This aids venous drainage from the brain."},{"q":"A 'lucid interval' after head injury followed by drowsiness is typical of:","o":["Extradural haematoma","A stroke in a young person","Epilepsy with a post-ictal state","Meningitis with neck stiffness"],"e":"Bleeding from a torn meningeal artery causes rapidly rising pressure."},{"q":"Which sign suggests compartment syndrome in a cast?","o":["Pain out of proportion, worse on stretch","Mild itching under the plaster edge","A warm cast that feels quite dry","Mild swelling that settles after a day"],"e":"It is an emergency needing release."},{"q":"A patient with a new plaster cast should:","o":["Keep it dry and raised; report numbness","Cover it with a plastic bag at night","Scratch under it with a ruler if itchy","Keep it flat and walk on it at once"],"e":"The 5 Ps are pain, pallor, pulselessness, paraesthesia and paralysis."},{"q":"Crutch weight should be taken on:","o":["The hands","The armpits","The elbows","The upper chest"],"e":"Pressure in the armpit can damage nerves (crutch palsy)."},{"q":"The first aid for a burn is to:","o":["Cool with running water for 20 minutes","Apply ice","Apply butter","Cover with a tight dressing at once"],"e":"Cooling reduces depth. Ice causes more injury."},{"q":"A burn that is white, leathery and painless is:","o":["Full thickness","Superficial","Partial thickness","Epidermal only"],"e":"Nerve endings are destroyed, so there is no pain."},{"q":"Using the rule of nines, one adult leg is about:","o":["18%","9%","27%","4.5%"],"e":"Head 9%, each arm 9%, front trunk 18%, back 18%, each leg 18%."},{"q":"In the Parkland formula, half of the 24-hour fluid is given:","o":["In the first 8 hours from the time of the burn","In the first 2 hours after reaching hospital","Evenly spread over the whole 24 hours","Only after the first 12 hours have passed"],"e":"The rest is given over the next 16 hours, adjusted to urine output."},{"q":"The commonest cause of death after the first 48 hours of a major burn is:","o":["Infection","Hypothermia","Contractures","Depression"],"e":"Burned skin loses its barrier."},{"q":"Potassium chloride must NEVER be given:","o":["As an undiluted IV bolus","In a dilute infusion","By mouth","With food"],"e":"A rapid rise in potassium can stop the heart."},{"q":"When transfusing blood, only which IV fluid may be used with it?","o":["Normal saline","Dextrose 5%","Ringer's lactate","Any fluid"],"e":"Dextrose can cause red cells to clump and Ringer's lactate can cause clotting."},{"q":"The first action when a transfusion reaction is suspected is to:","o":["Stop it and keep the line open with saline","Slow the drip and keep watching","Give paracetamol and continue the unit","Flush the line contents into the patient"],"e":"Then recheck identity, inform the doctor and return the unit to the laboratory."},{"q":"After a thyroidectomy, tingling around the mouth suggests:","o":["Hypocalcaemia","Haemorrhage","Infection","Hyperkalaemia"],"e":"The parathyroid glands may have been damaged."},{"q":"What is the most likely problem and the nurse's action?","o":["Compartment syndrome; elevate and call doctor","Itchy skin; give an antihistamine tablet","Normal healing; give more analgesia","Infection; start antibiotics and wait"],"e":"Severe pain, swelling and a pale, cold limb after casting is an emergency.","c":"A boy's forearm is in a cast. Six hours later he screams in pain, his fingers are swollen, pale and cold, and analgesia does not help."},{"q":"The nurse's best action is to:","o":["Nil by mouth, IV fluids, inform the surgeon","Give a laxative to clear the bowel first","Apply a hot water bottle to the abdomen","Allow normal meals and observe him overnight"],"e":"This is likely appendicitis. Do not give laxatives or heat.","c":"A 22-year-old has had pain moving from his umbilicus to the right lower abdomen for 12 hours, with vomiting and a temperature of 38 degrees C."},{"q":"The right action is to:","o":["Stop it, keep the line open, call the doctor","Slow the drip and observe for an hour","Give paracetamol and continue the unit","Flush the line contents into the patient"],"e":"These are signs of an acute haemolytic reaction.","c":"Ten minutes after starting a transfusion, a woman has chills, back pain, flushing and a drop in blood pressure."}],"pairs":[{"t":"Condition and key sign","items":[["Appendicitis","McBurney's point tenderness"],["Left heart failure","Orthopnoea and frothy sputum"],["Raised ICP","Cushing's triad"],["Compartment syndrome","Pain on passive stretch"],["Hypocalcaemia","Tingling and spasm"],["Cirrhosis complication","Bleeding varices"]]},{"t":"Care rules","items":[["Chest drain bottle","Below the chest"],["Dialysis fistula arm","No BP or injections"],["Seizure","Nothing in the mouth"],["Burn first aid","Cool water 20 minutes"],["Transfusion reaction","Stop and keep the line open"],["Stroke feeding","Swallow test first"]]}]}
+{
+ "id": "medsurg",
+ "title": "Adult medical-surgical nursing",
+ "paper": 1,
+ "verified": "Draft, December 2026",
+ "source": "Written from standard adult medical and surgical nursing teaching; check against your lecturers' notes. Diabetes, hypertension, asthma and COPD are in the NCD topic.",
+ "notes": [
+  {
+   "h": "Heart disease: angina, myocardial infarction and heart failure",
+   "why": [
+    "Heart disease is a growing cause of admission in Kenya. Chest pain and breathlessness are common exam cases, and quick nursing action changes outcomes."
+   ],
+   "body": [
+    "**Angina** is chest pain from a temporary lack of oxygen to the heart muscle, usually on effort and relieved within minutes by rest or glyceryl trinitrate (GTN) under the tongue.",
+    "**Myocardial infarction (MI)** is death of heart muscle from a blocked coronary artery. The pain is crushing, central, spreads to the left arm, neck or jaw, lasts more than 20 minutes and is not relieved by rest. There is sweating, nausea, breathlessness and fear. Elderly and diabetic patients may have no pain (silent MI).",
+    "**Diagnosis:** ECG (ST elevation in STEMI), and blood tests for **troponin**, which rises within hours and stays raised for days.",
+    "**Immediate treatment (MONA):** **M**orphine for pain, **O**xygen if SpO2 is low, **N**itrates (GTN) and **A**spirin 300 mg chewed. Also give a second antiplatelet, an anticoagulant and, for STEMI, rapid reperfusion with thrombolysis (such as streptokinase) or primary angioplasty where available.",
+    "**Nursing care:** bed rest, continuous ECG monitoring, calm reassurance, regular vital signs, pain control, and watch for **arrhythmias** (the commonest cause of early death), cardiogenic shock and heart failure. Avoid intramuscular injections in patients on thrombolytics. Rehabilitation, stopping smoking, diet and drugs follow.",
+    "**Heart failure** is when the heart cannot pump enough blood. **Left-sided** failure causes breathlessness, orthopnoea (breathless lying flat), paroxysmal nocturnal dyspnoea, a cough with frothy sputum and crackles in the lungs. **Right-sided** failure causes raised jugular venous pressure, ankle and sacral oedema, an enlarged liver and ascites. Causes include hypertension, valve disease, MI and cardiomyopathy.",
+    "**Management of heart failure:** sit the patient upright, give oxygen, restrict salt and fluids, give diuretics (furosemide), ACE inhibitors, beta-blockers and spironolactone as prescribed, weigh daily and record intake and output. **Acute pulmonary oedema** is an emergency: sit up with legs down, high-flow oxygen, IV furosemide and, if prescribed, morphine and nitrates.",
+    "**Rheumatic heart disease** follows untreated streptococcal sore throat and rheumatic fever. It damages valves, especially the mitral valve. Prevent with prompt treatment of sore throats and monthly long-acting benzathine penicillin for secondary prevention.",
+    "**Deep vein thrombosis (DVT):** swollen, warm, painful calf. Do not massage the leg. Anticoagulate as prescribed and watch for pulmonary embolism."
+   ],
+   "case": "A 58-year-old diabetic man arrives with crushing central chest pain and sweating for 40 minutes. The nurse sits him up, gives oxygen, chewable aspirin, connects the ECG monitor, takes blood for troponin, starts an IV line and calls the doctor, because the ECG may show a STEMI that needs rapid reperfusion.",
+   "trap": "A normal first ECG does not exclude a myocardial infarction. Repeat the ECG and check troponin, because early changes can be missed."
+  },
+  {
+   "h": "Chest conditions: pneumonia, pleural disease and chest drains",
+   "why": [
+    "Respiratory problems are among the commonest reasons for admission. The nurse must recognise respiratory distress and manage a chest drain safely."
+   ],
+   "body": [
+    "**Pneumonia** is infection of the lung tissue, commonly by *Streptococcus pneumoniae*. Signs: fever, cough with purulent or rusty sputum, fast breathing, chest pain on breathing in, crackles and bronchial breathing. Severe cases have low oxygen, confusion and fast respiratory rate. Treat with antibiotics (such as amoxicillin), oxygen, fluids, antipyretics, and positioning upright.",
+    "**Pleural effusion:** fluid in the pleural space with breathlessness, reduced breath movement and dull percussion. Causes include TB, heart failure and cancer.",
+    "**Pneumothorax:** air in the pleural space. Sudden one-sided chest pain and breathlessness with reduced breath sounds. A **tension pneumothorax** is an emergency, with severe distress, a shifted trachea and low blood pressure, treated at once with needle decompression and then a chest drain.",
+    "**Empyema:** pus in the pleural space. Requires drainage and antibiotics.",
+    "**Chest drain with an underwater seal:** the tube goes into the pleural space and the other end under water in a bottle, which allows air and fluid to leave but not return. **Nursing care:** keep the bottle **below the level of the chest** always, keep the tube end under water, check that the fluid **swings (tidals)** with breathing, note bubbling and the amount and colour of drainage, keep tubing free of kinks, and keep two clamps at the bedside. Do not clamp a chest drain when moving a patient unless air leaks. If the tube comes out, cover the site with a sterile occlusive dressing sealed on three sides and call the doctor. If the bottle breaks, submerge the tube end in sterile water.",
+    "**Pulmonary embolism:** sudden breathlessness, chest pain, fast pulse and sometimes coughing blood, often after surgery or long immobility. Give oxygen, start anticoagulation and call for help.",
+    "**Lung cancer** presents with persistent cough, haemoptysis and weight loss, and is strongly linked to smoking.",
+    "**General nursing care for breathing problems:** upright or semi-Fowler position, oxygen, humidified air, chest physiotherapy, adequate fluids, and teaching about deep breathing and coughing."
+   ],
+   "case": "A man with a right chest drain is helped back to bed after a walk. The nurse notices that the drainage bottle has been placed on the bed beside him and that the water level is not swinging. She puts the bottle back on the floor, checks the tubing for kinks and clots, and finds the tidal swing returns. She records the drainage volume.",
+   "trap": "Never raise the drainage bottle above chest level. Fluid in the bottle can flow back into the pleural space."
+  },
+  {
+   "h": "Stomach, liver and bowel: common surgical and medical problems",
+   "why": [
+    "Abdominal pain brings many patients to the hospital, and a few of them need surgery within hours. Know the red flags and the nursing care of the common conditions."
+   ],
+   "body": [
+    "**Peptic ulcer disease:** ulcers in the stomach or duodenum caused by *Helicobacter pylori* or NSAIDs. Duodenal ulcer pain is relieved by food and wakes the patient at night. Gastric ulcer pain is made worse by food. Treat with a proton pump inhibitor and antibiotics to eradicate *H. pylori* (for example amoxicillin and clarithromycin), and stop NSAIDs.",
+    "**Complications:** bleeding (haematemesis or melaena, black tarry stool) and perforation (sudden severe abdominal pain, a rigid board-like abdomen and shock). Perforation needs urgent surgery. Manage bleeding with IV access, blood, nil by mouth and endoscopy.",
+    "**Appendicitis:** pain starts around the umbilicus, moves to the right iliac fossa, with nausea, fever and tenderness at McBurney's point. Keep the patient nil by mouth, give IV fluids and prepare for surgery. Do not give laxatives or heat to the abdomen, which may rupture the appendix.",
+    "**Intestinal obstruction:** colicky abdominal pain, vomiting, distension and absolute constipation (no stool or gas). Causes include adhesions, hernia, volvulus and tumours. Manage with nil by mouth, a nasogastric tube on free drainage ('intravenous infusion and suck'), IV fluids and surgery if needed.",
+    "**Peritonitis:** inflammation of the peritoneum with severe pain, a rigid abdomen, fever and shock. Treat with fluids, antibiotics and surgery.",
+    "**Hernia:** protrusion of an organ through a weak wall. A **strangulated hernia** (painful, tense, irreducible with vomiting) is an emergency because the blood supply is cut off.",
+    "**Hepatitis:** viral hepatitis A and E spread by the faecal-oral route and cause acute illness. Hepatitis B and C spread by blood and body fluids and can become chronic. Signs: jaundice, dark urine, pale stools, fatigue and right upper abdominal pain.",
+    "**Cirrhosis** is scarring of the liver, often from alcohol or hepatitis B. Complications are ascites, oesophageal varices (which bleed heavily), hepatic encephalopathy (confusion and a flapping tremor) and clotting problems. Care includes a low-salt diet, diuretics, protein adjusted by the doctor, avoiding sedatives and alcohol, and watching for bleeding.",
+    "**Cholecystitis and gallstones:** right upper quadrant pain after fatty meals, with fever and jaundice if the duct is blocked. Treat with fluids, analgesia, antibiotics and cholecystectomy.",
+    "**Gastroenteritis and dehydration** are managed with oral rehydration solution and, if severe, IV fluids."
+   ],
+   "case": "A 22-year-old has had abdominal pain for 12 hours. It began around his navel and is now sharp in the right lower abdomen, with vomiting and a temperature of 38 degrees C. He is tender at McBurney's point. The nurse keeps him nil by mouth, starts IV fluids and informs the surgeon. She does not give a laxative or apply a hot water bottle.",
+   "trap": "A sudden relief of severe abdominal pain can mean a perforation, not an improvement. Check for rigidity, a fast pulse and falling blood pressure."
+  },
+  {
+   "h": "Kidney and urinary tract problems",
+   "why": [
+    "Kidney and urinary problems are common, and some, like retention and obstruction, are surgical emergencies. Careful monitoring of fluids and urine output is the key nursing skill."
+   ],
+   "body": [
+    "**Urinary tract infection (UTI):** burning on passing urine, frequency, urgency and lower abdominal pain. **Pyelonephritis** adds fever, loin pain and vomiting. Collect a clean midstream urine specimen, give antibiotics as prescribed (for example nitrofurantoin or ciprofloxacin) and encourage fluids. Women are affected more because of a short urethra.",
+    "**Catheter care:** use aseptic technique for insertion, keep the closed drainage system closed, keep the bag below the bladder, clean the meatus daily, secure the catheter and remove it as soon as possible. Catheters are the commonest cause of hospital-acquired UTI.",
+    "**Renal calculi (stones):** severe colicky loin pain that spreads to the groin, with blood in the urine and vomiting. Give analgesia (NSAIDs or opioids), fluids, strain the urine to catch stones and prepare for removal if needed.",
+    "**Benign prostatic hyperplasia (BPH):** older men with hesitancy, weak stream, frequency, nocturia and incomplete emptying. **Acute urinary retention** (painful inability to pass urine) is relieved by urethral catheterisation, or suprapubic catheterisation if that fails. After prostate surgery (TURP), watch for bleeding, clots and bladder irrigation.",
+    "**Acute kidney injury (AKI):** sudden loss of kidney function. Watch urine output, fluids, potassium and creatinine. Stop nephrotoxic drugs.",
+    "**Chronic kidney disease (CKD):** gradual, irreversible loss of function, commonly from diabetes and hypertension. Signs: tiredness, swelling, anaemia, itching, high blood pressure and nausea. Care includes controlling blood pressure and sugar, a low-salt and restricted-protein diet and fluid restriction.",
+    "**Dialysis:** haemodialysis uses a machine and a vascular access (an arteriovenous fistula, usually on the forearm). **Protect the fistula arm:** no blood pressure measurement, injections or blood draws. Peritoneal dialysis uses the abdominal cavity, and peritonitis is its main risk.",
+    "**Nephrotic syndrome:** heavy protein loss in urine, low albumin, generalised oedema and puffy eyes in children. **Acute glomerulonephritis** follows a streptococcal infection, with smoky or cola-coloured urine, hypertension and oedema.",
+    "**Fluid balance charting:** record all intake and output accurately for patients with kidney, heart and critical illness."
+   ],
+   "case": "A 70-year-old man cannot pass urine for 12 hours and has severe suprapubic pain with a palpable bladder. The nurse explains the procedure and inserts a catheter with aseptic technique, draining 900 ml of urine slowly as prescribed, and records the amount. She monitors for bleeding and blood pressure drop.",
+   "trap": "Never take blood pressure, give injections or draw blood from the arm with a dialysis fistula. It can damage the fistula and cut off the patient's only access."
+  },
+  {
+   "h": "Brain and nerves: stroke, epilepsy, head injury and raised pressure",
+   "why": [
+    "Neurological emergencies cause death and disability that can be reduced by quick recognition and good basic care."
+   ],
+   "body": [
+    "**Stroke (cerebrovascular accident)** is sudden loss of brain function from a blocked artery (**ischaemic**, about 80%) or a burst vessel (**haemorrhagic**). Use **FAST**: Face drooping, Arm weakness, Speech difficulty, Time to act. Risk factors are hypertension, diabetes, smoking, atrial fibrillation and high cholesterol.",
+    "**Nursing care in stroke:** maintain the airway, give oxygen only if SpO2 is low, check blood glucose, do not give food or drink until a swallow test is done (risk of aspiration), position to prevent contractures and shoulder injury, turn every 2 hours, start rehabilitation early, keep blood pressure as directed, and give aspirin only after a CT scan excludes bleeding. Communication difficulty (aphasia) needs patience, simple questions and gestures.",
+    "**Epilepsy:** recurrent seizures. **During a seizure:** note the time, protect from injury, clear the surroundings, loosen tight clothing, turn the patient onto the side after the jerking stops, and **do not put anything in the mouth or restrain**. Call for help if the seizure lasts more than 5 minutes (**status epilepticus**), when diazepam IV or rectal is given along with oxygen and airway care. Long-term drugs include carbamazepine, phenytoin, valproate and phenobarbital. Teach adherence, avoiding triggers and safety (no swimming alone, no driving until cleared).",
+    "**Head injury:** check GCS, pupils and limb movement. Signs of a serious injury are falling consciousness, vomiting, a lucid interval followed by drowsiness (typical of an **extradural haematoma**), clear fluid from the nose or ears (CSF leak), and unequal pupils. Keep the head raised 30 degrees, protect the neck until a spinal injury is excluded, and observe neurologically (GCS, pupils, vital signs) every 15 minutes at first.",
+    "**Raised intracranial pressure:** headache, vomiting, drowsiness and confusion, a slow pulse with rising blood pressure and irregular breathing (**Cushing's triad**), and a dilated pupil. Raise the head of the bed 30 degrees, keep the head and neck in line, avoid coughing and straining, keep the patient calm and restrict fluids as prescribed. Mannitol may be given.",
+    "**Bacterial meningitis:** fever, headache, neck stiffness, photophobia, vomiting and altered consciousness, sometimes with a non-blanching rash (meningococcal). Treat immediately with IV antibiotics, isolate and give prophylaxis to close contacts.",
+    "**Spinal cord injury:** immobilise the spine (log roll with at least three people), watch breathing, check for neurogenic shock, empty the bladder and bowel regularly and prevent pressure injury.",
+    "**Parkinson's disease** causes tremor at rest, rigidity and slow movement. Levodopa is the main drug."
+   ],
+   "case": "A 62-year-old man with hypertension wakes with a drooping face, a weak right arm and slurred speech. The nurse notes the time symptoms began, checks his glucose, gives nothing by mouth, positions him with the weak arm supported, keeps the head slightly raised and calls the doctor for an urgent CT scan.",
+   "trap": "Do not give food, fluids or oral drugs to a stroke patient until the swallow is tested. Aspiration pneumonia is a leading cause of death after a stroke."
+  },
+  {
+   "h": "Bones and joints: fractures, traction and cast care",
+   "why": [
+    "Fractures are common after road traffic accidents and falls. The big dangers are not the broken bone itself but bleeding, nerve and blood vessel injury, compartment syndrome and fat embolism."
+   ],
+   "body": [
+    "**Types of fracture:** closed (skin intact), open or compound (bone breaks the skin, high infection risk), greenstick (children), comminuted (many pieces), spiral, transverse and pathological (weak bone from disease).",
+    "**Signs:** pain, swelling, deformity, abnormal movement, grating (crepitus) and loss of function.",
+    "**First aid:** stop bleeding, cover open wounds with a sterile dressing, immobilise the limb **in the position found** including the joints above and below the break with a splint, check circulation, sensation and movement below the injury, give analgesia, and transport. Do not try to straighten the limb.",
+    "**Treatment** is reduction (realigning bone), immobilisation (cast, splint, traction or internal fixation with plates, screws or nails) and rehabilitation. Open fractures need antibiotics, tetanus prophylaxis and surgical wound cleaning.",
+    "**Cast care:** keep the cast dry and uncovered while it dries (24 to 48 hours for plaster), handle it with the palms, not fingertips, raise the limb on pillows, check the **5 Ps** (pain, pallor, pulselessness, paraesthesia, paralysis), and never insert objects under the cast to scratch. Return at once for increasing pain, swelling, numbness, a blue or cold limb, or a smelly discharge.",
+    "**Traction** applies a pulling force to keep bone ends aligned. Keep weights hanging free, do not remove them, keep ropes and pulleys in line, check skin and pin sites daily, and keep the patient aligned in the bed.",
+    "**Compartment syndrome:** pressure rises inside a muscle compartment, cutting off blood. **Pain out of proportion to the injury and worse on passive stretching** is the key sign. It is an emergency needing release of the cast and, if needed, fasciotomy.",
+    "**Fat embolism** can follow long-bone fracture within 24 to 72 hours, with breathlessness, confusion and a petechial rash.",
+    "**Osteomyelitis:** bone infection (often *Staphylococcus aureus*) with fever, pain and swelling in the bone. Needs prolonged antibiotics and sometimes surgery.",
+    "**Fractured neck of femur** is typical in older women with osteoporosis: a shortened, externally rotated leg. Treat with surgery and early mobilisation, and prevent complications of bed rest.",
+    "**Crutch walking:** the crutch tips are about 15 cm to the side and in front of the foot, the hand grips support the weight (not the armpits, which can damage nerves), and the elbow is slightly bent."
+   ],
+   "case": "A boy has a plaster cast on his forearm after a fracture. Six hours later he cries with severe pain that is not relieved by analgesia, his fingers are swollen, pale and cold and he cannot move them. The nurse raises the arm, loosens any tight bandage as allowed, and calls the doctor at once, because this suggests compartment syndrome.",
+   "trap": "Severe, increasing pain after a fracture or cast is a warning sign, not something to treat with more analgesia alone. Check the 5 Ps and call the doctor."
+  },
+  {
+   "h": "Burns",
+   "why": [
+    "Burns kill through fluid loss, infection and airway injury. First aid in the first minutes decides how deep the burn becomes."
+   ],
+   "body": [
+    "**First aid:** stop the burning process, remove clothing and jewellery that is not stuck, **cool the burn with cool running water for 20 minutes** (not ice), cover loosely with clean cling film or a clean dry cloth and keep the patient warm. Do not apply butter, toothpaste or oil. Check the airway for burns of the face, singed nasal hairs, a hoarse voice or soot in the mouth (inhalation injury), which can need early intubation.",
+    "**Depth:** **superficial** (first degree, red, painful, no blisters, like sunburn), **partial thickness** (second degree, blisters, very painful, moist and pink) and **full thickness** (third degree, white, brown or charred, leathery and painless because nerve endings are destroyed).",
+    "**Extent:** the **rule of nines** for adults: head and neck 9%, each arm 9%, front of trunk 18%, back of trunk 18%, each leg 18%, and perineum 1%. The patient's palm (including fingers) is about 1% of body surface area. Children have a larger head and smaller legs.",
+    "**Fluid resuscitation (Parkland formula):** 4 ml x body weight in kg x percentage burned over 24 hours of Ringer's lactate, with **half in the first 8 hours from the time of the burn** and half over the next 16 hours. Adjust to urine output (0.5 to 1 ml per kg per hour in adults).",
+    "**Phases:** the emergency phase (fluid shift and shock in the first 48 hours), the acute phase (healing and infection) and rehabilitation.",
+    "**Nursing care:** airway and oxygen, IV access and fluids, urinary catheter to monitor output, analgesia (usually IV morphine), tetanus prophylaxis, keep warm, aseptic dressings with silver sulfadiazine (not for sulfa allergy) or other topical agents, high-protein and high-calorie nutrition, positioning and splinting to prevent contractures, early physiotherapy and psychological support.",
+    "**Complications:** hypovolaemic shock, infection (the commonest cause of death after the first 48 hours), hypothermia, contractures, curling ulcers and anxiety or depression. In a circumferential burn of a limb, watch for circulation compromise.",
+    "**Special groups:** children, the elderly and people with burns of the face, hands, feet or genitalia, electrical burns or inhalation injuries need referral to a burns unit.",
+    "**Chemical burns:** irrigate with copious water for at least 20 minutes and remove contaminated clothes. **Electrical burns** can cause heart arrhythmias and deep hidden tissue damage, so make the scene safe and monitor the ECG."
+   ],
+   "case": "A man has burns to his front trunk and both entire arms after a petrol explosion. The nurse estimates the extent with the rule of nines (18 plus 9 plus 9 = 36%), cools the burns, gives oxygen, starts two IV lines with Ringer's lactate according to the Parkland formula and inserts a catheter to monitor output. He weighs 70 kg, so the 24-hour fluid is 4 x 70 x 36 = 10,080 ml, with half in the first 8 hours.",
+   "trap": "Do not apply ice, butter or ointments to a fresh burn. Ice causes more tissue damage, and greasy products trap heat and add infection risk."
+  },
+  {
+   "h": "Fluids, electrolytes, blood transfusion and the thyroid",
+   "why": [
+    "Almost every sick patient has a problem with fluids or electrolytes. Transfusion reactions are rare but fatal if missed. Know the checks that prevent errors."
+   ],
+   "body": [
+    "**Hypovolaemia (dehydration)** shows as thirst, dry mouth, sunken eyes, low blood pressure, fast pulse and low urine output. **Overload** shows as oedema, breathlessness, a high jugular venous pressure and crackles. Replace with oral rehydration where the gut works and IV fluids if not.",
+    "**IV fluid types:** **isotonic** fluids (normal saline, Ringer's lactate) expand the circulating volume and are used for resuscitation. **Hypotonic** fluids (0.45% saline, 5% dextrose after metabolism) move water into cells. **Hypertonic** fluids (3% saline) draw water out of cells and are used rarely.",
+    "**Potassium:** **hypokalaemia** (low) causes weakness, cramps and arrhythmias, and occurs with diuretics, vomiting and diarrhoea. Never give IV potassium as a bolus because it can stop the heart. **Hyperkalaemia** (high) causes peaked T waves and arrhythmias, seen in kidney failure.",
+    "**Sodium:** **hyponatraemia** causes confusion, headache and seizures. **Hypernatraemia** causes thirst and confusion. **Calcium:** low calcium causes tingling, muscle spasms and tetany (Chvostek's and Trousseau's signs).",
+    "**Blood transfusion:** check the patient's identity, the blood group and compatibility label, the unit number and expiry **with a second nurse at the bedside**. Use a blood administration set with a filter and give only normal saline with blood. Record vital signs before, 15 minutes after starting, and regularly. Start slowly and complete the unit within 4 hours.",
+    "**Transfusion reactions:** **acute haemolytic reaction** (ABO mismatch) with fever, chills, back pain, flushing, low blood pressure and red or dark urine. **Stop the transfusion at once, keep the IV line open with saline, check the unit and patient identity, inform the doctor and send the blood bag and a fresh sample to the lab.** Mild allergic reactions cause itching and urticaria and are treated with an antihistamine. Circulatory overload causes breathlessness.",
+    "**Hyperthyroidism (thyrotoxicosis):** weight loss despite appetite, heat intolerance, sweating, tremor, palpitations, anxiety, a goitre and sometimes exophthalmos (Graves' disease). Treat with carbimazole or propylthiouracil, beta-blockers and sometimes radioactive iodine or surgery. **Thyroid storm** is an emergency with high fever and a fast pulse.",
+    "**Hypothyroidism:** tiredness, weight gain, cold intolerance, dry skin, slow pulse and constipation. Replace with levothyroxine for life.",
+    "**After thyroidectomy:** keep the head supported and raised, check for **haemorrhage and airway swelling** (keep a tracheostomy set at the bedside), and watch for **hypocalcaemia** (tingling around the mouth, spasm) if the parathyroids are damaged. Hoarseness may indicate damage to the recurrent laryngeal nerve."
+   ],
+   "case": "Ten minutes after a blood transfusion is started, a woman develops a fever, chills, back pain and flushing and her blood pressure drops. The nurse stops the transfusion, keeps the IV line open with normal saline, rechecks the unit against the patient's identity, informs the doctor, monitors her vital signs and sends the blood bag and a new sample to the laboratory.",
+   "trap": "If a transfusion reaction is suspected, never just slow it down. Stop it, keep the line open with saline and report. Do not flush the blood in the tubing into the patient."
+  }
+ ],
+ "questions": [
+  {
+   "q": "The initial drug combination for a suspected myocardial infarction includes:",
+   "o": [
+    "Aspirin, oxygen if needed, nitrate, morphine",
+    "Paracetamol with oral antibiotic tablets",
+    "Insulin infusion with dextrose solution",
+    "Oral diuretics with potassium supplements"
+   ],
+   "e": "MONA: morphine, oxygen, nitrates and aspirin, with antiplatelet, anticoagulant and reperfusion."
+  },
+  {
+   "q": "Which blood test is most specific for myocardial damage?",
+   "o": [
+    "Troponin",
+    "Urea",
+    "Serum amylase",
+    "Haemoglobin"
+   ],
+   "e": "Troponin rises within hours and stays raised for days."
+  },
+  {
+   "q": "The commonest cause of early death after a myocardial infarction is:",
+   "o": [
+    "Arrhythmia",
+    "Wound infection",
+    "Kidney failure",
+    "Stroke"
+   ],
+   "e": "Continuous ECG monitoring is therefore needed."
+  },
+  {
+   "q": "Left-sided heart failure typically causes:",
+   "o": [
+    "Orthopnoea and frothy sputum",
+    "Ankle oedema and enlarged liver only",
+    "Headache and photophobia",
+    "Jaundice and itching"
+   ],
+   "e": "Fluid backs up into the lungs."
+  },
+  {
+   "q": "The best position for a patient with acute pulmonary oedema is:",
+   "o": [
+    "Sitting upright with the legs down",
+    "Lying flat on the back with a pillow",
+    "Head down with the legs raised high",
+    "Lying prone with the head turned aside"
+   ],
+   "e": "This reduces venous return and eases breathing."
+  },
+  {
+   "q": "Secondary prevention of rheumatic heart disease uses:",
+   "o": [
+    "Monthly benzathine penicillin injections",
+    "Daily aspirin tablets for the whole life",
+    "Weekly iron tablets taken by mouth",
+    "A yearly influenza vaccination alone"
+   ],
+   "e": "It prevents repeated streptococcal infections and further valve damage."
+  },
+  {
+   "q": "The bottle of an underwater-seal chest drain should be kept:",
+   "o": [
+    "Below the level of the chest",
+    "On the patient's bed",
+    "Above the shoulder",
+    "Clamped at all times"
+   ],
+   "e": "This prevents fluid and air flowing back into the pleural space."
+  },
+  {
+   "q": "A chest drain falls out. The nurse should immediately:",
+   "o": [
+    "Cover site, tape three sides, call doctor",
+    "Push the tube back in and tape it down",
+    "Leave the site open to the air to dry",
+    "Clamp the patient's chest with a bandage"
+   ],
+   "e": "The three-sided dressing allows air to escape but not enter."
+  },
+  {
+   "q": "Swinging of the water level in the tube of a chest drain shows that:",
+   "o": [
+    "The tube is patent and in the pleural space",
+    "The tube is blocked",
+    "The lung has fully re-expanded and the tube must be removed",
+    "The bottle is leaking"
+   ],
+   "e": "The water moves with breathing."
+  },
+  {
+   "q": "Tension pneumothorax is treated first with:",
+   "o": [
+    "Needle decompression",
+    "Antibiotics",
+    "Oral analgesia",
+    "A chest X-ray before anything else"
+   ],
+   "e": "A shifted trachea and low blood pressure indicate urgent decompression."
+  },
+  {
+   "q": "Pain that starts near the umbilicus and moves to the right lower abdomen suggests:",
+   "o": [
+    "Appendicitis",
+    "Peptic ulcer",
+    "Cholecystitis",
+    "Hepatitis"
+   ],
+   "e": "Tenderness at McBurney's point confirms it."
+  },
+  {
+   "q": "A patient with suspected appendicitis should be given:",
+   "o": [
+    "Nil by mouth and IV fluids; no laxatives",
+    "A strong laxative to clear the bowel",
+    "A hot water bottle on the abdomen",
+    "A large meal to keep his strength up"
+   ],
+   "e": "Laxatives and heat can cause rupture."
+  },
+  {
+   "q": "Sudden severe abdominal pain with a board-like rigid abdomen suggests:",
+   "o": [
+    "Perforated peptic ulcer",
+    "Simple constipation after a meal",
+    "Acute gastroenteritis with vomiting",
+    "Hepatitis A infection with jaundice"
+   ],
+   "e": "Treat as a surgical emergency."
+  },
+  {
+   "q": "Intestinal obstruction is characterised by:",
+   "o": [
+    "Colicky pain, vomiting, distension, no stool",
+    "Diarrhoea with fever and chills only",
+    "Pain that is relieved by eating food",
+    "Jaundice with dark urine and pale stool"
+   ],
+   "e": "Management is 'intravenous infusion and suck' with surgery if needed."
+  },
+  {
+   "q": "Which condition is a complication of cirrhosis that causes a flapping tremor and confusion?",
+   "o": [
+    "Hepatic encephalopathy and confusion",
+    "Acute appendicitis with rebound pain",
+    "Acute pancreatitis with back pain",
+    "A hiatus hernia with reflux symptoms"
+   ],
+   "e": "Ammonia builds up when the liver fails."
+  },
+  {
+   "q": "Duodenal ulcer pain is typically:",
+   "o": [
+    "Relieved by food and worse at night",
+    "Made worse by eating a meal soon after",
+    "Constant and accompanied by high fever",
+    "Relieved by lying down flat in bed"
+   ],
+   "e": "A gastric ulcer is worse with food."
+  },
+  {
+   "q": "A urinary catheter should be removed:",
+   "o": [
+    "As soon as it is no longer needed",
+    "After 28 days of use, as a routine",
+    "Only when it becomes blocked completely",
+    "Each day, then put in a new one"
+   ],
+   "e": "Catheters are the commonest cause of hospital-acquired urinary infection."
+  },
+  {
+   "q": "A patient with a dialysis fistula in his left forearm should NOT have:",
+   "o": [
+    "Blood pressure taken on that arm",
+    "His right arm used for injections",
+    "A dressing on a different site",
+    "A cannula in the right hand"
+   ],
+   "e": "Protect the fistula from pressure, injections and blood draws."
+  },
+  {
+   "q": "Cola-coloured urine, hypertension and puffiness after a sore throat suggests:",
+   "o": [
+    "Acute post-streptococcal glomerulonephritis",
+    "A lower urinary tract infection (cystitis)",
+    "Nephrotic syndrome in a young child",
+    "Renal stones with ureteric colic"
+   ],
+   "e": "It follows streptococcal infection by 1 to 3 weeks."
+  },
+  {
+   "q": "A man cannot pass urine and has a tender, palpable bladder. The nurse should:",
+   "o": [
+    "Prepare to catheterise; inform doctor",
+    "Give a diuretic tablet and observe him",
+    "Restrict all of his oral fluids today",
+    "Apply a hot pack and wait for hours"
+   ],
+   "e": "Acute retention needs prompt bladder drainage."
+  },
+  {
+   "q": "The FAST stroke assessment stands for:",
+   "o": [
+    "Face, Arm, Speech, Time",
+    "Fever, Anaemia, Seizure, Thirst",
+    "Fluid, Airway, Sugar, Temperature",
+    "Fracture, Airway, Spine, Trauma"
+   ],
+   "e": "It helps to recognise stroke quickly."
+  },
+  {
+   "q": "Before giving a stroke patient food or drink, the nurse must first:",
+   "o": [
+    "Do a swallowing test",
+    "Give a milk drink to check swallowing",
+    "Wait 24 hours",
+    "Give an NG feed regardless"
+   ],
+   "e": "Aspiration pneumonia is a leading cause of death after stroke."
+  },
+  {
+   "q": "During a generalised seizure the nurse should:",
+   "o": [
+    "Protect from injury; turn on side afterwards",
+    "Put a spoon between the teeth to protect",
+    "Hold the limbs down firmly until it stops",
+    "Give sips of water during the seizure"
+   ],
+   "e": "Nothing goes in the mouth and the patient is never restrained."
+  },
+  {
+   "q": "A seizure that lasts more than 5 minutes is called:",
+   "o": [
+    "Status epilepticus",
+    "A simple partial seizure",
+    "A febrile seizure",
+    "An absence seizure"
+   ],
+   "e": "It needs urgent diazepam and airway care."
+  },
+  {
+   "q": "A slow pulse, rising blood pressure and irregular breathing indicate:",
+   "o": [
+    "Raised intracranial pressure",
+    "Hypovolaemic shock from bleeding",
+    "Anaphylaxis with wheeze",
+    "Hyperthyroidism with a fast pulse"
+   ],
+   "e": "This is Cushing's triad, a late sign."
+  },
+  {
+   "q": "For raised intracranial pressure the head of the bed is raised:",
+   "o": [
+    "30 degrees",
+    "90 degrees",
+    "Not at all",
+    "Below the feet"
+   ],
+   "e": "This aids venous drainage from the brain."
+  },
+  {
+   "q": "A 'lucid interval' after head injury followed by drowsiness is typical of:",
+   "o": [
+    "Extradural haematoma",
+    "A stroke in a young person",
+    "Epilepsy with a post-ictal state",
+    "Meningitis with neck stiffness"
+   ],
+   "e": "Bleeding from a torn meningeal artery causes rapidly rising pressure."
+  },
+  {
+   "q": "Which sign suggests compartment syndrome in a cast?",
+   "o": [
+    "Pain out of proportion, worse on stretch",
+    "Mild itching under the plaster edge",
+    "A warm cast that feels quite dry",
+    "Mild swelling that settles after a day"
+   ],
+   "e": "It is an emergency needing release."
+  },
+  {
+   "q": "A patient with a new plaster cast should:",
+   "o": [
+    "Keep it dry and raised; report numbness",
+    "Cover it with a plastic bag at night",
+    "Scratch under it with a ruler if itchy",
+    "Keep it flat and walk on it at once"
+   ],
+   "e": "The 5 Ps are pain, pallor, pulselessness, paraesthesia and paralysis."
+  },
+  {
+   "q": "Crutch weight should be taken on:",
+   "o": [
+    "The hands",
+    "The armpits",
+    "The elbows",
+    "The upper chest"
+   ],
+   "e": "Pressure in the armpit can damage nerves (crutch palsy)."
+  },
+  {
+   "q": "The first aid for a burn is to:",
+   "o": [
+    "Cool with running water for 20 minutes",
+    "Apply ice",
+    "Apply butter",
+    "Cover with a tight dressing at once"
+   ],
+   "e": "Cooling reduces depth. Ice causes more injury."
+  },
+  {
+   "q": "A burn that is white, leathery and painless is:",
+   "o": [
+    "Full thickness",
+    "Superficial",
+    "Partial thickness",
+    "Epidermal only"
+   ],
+   "e": "Nerve endings are destroyed, so there is no pain."
+  },
+  {
+   "q": "Using the rule of nines, one adult leg is about:",
+   "o": [
+    "18%",
+    "9%",
+    "27%",
+    "4.5%"
+   ],
+   "e": "Head 9%, each arm 9%, front trunk 18%, back 18%, each leg 18%."
+  },
+  {
+   "q": "In the Parkland formula, half of the 24-hour fluid is given:",
+   "o": [
+    "In the first 8 hours from the time of the burn",
+    "In the first 2 hours after reaching hospital",
+    "Evenly spread over the whole 24 hours",
+    "Only after the first 12 hours have passed"
+   ],
+   "e": "The rest is given over the next 16 hours, adjusted to urine output."
+  },
+  {
+   "q": "The commonest cause of death after the first 48 hours of a major burn is:",
+   "o": [
+    "Infection",
+    "Hypothermia",
+    "Contractures",
+    "Depression"
+   ],
+   "e": "Burned skin loses its barrier."
+  },
+  {
+   "q": "Potassium chloride must NEVER be given:",
+   "o": [
+    "As an undiluted IV bolus",
+    "In a dilute infusion",
+    "By mouth",
+    "With food"
+   ],
+   "e": "A rapid rise in potassium can stop the heart."
+  },
+  {
+   "q": "When transfusing blood, only which IV fluid may be used with it?",
+   "o": [
+    "Normal saline",
+    "Dextrose 5%",
+    "Ringer's lactate",
+    "Any fluid"
+   ],
+   "e": "Dextrose can cause red cells to clump and Ringer's lactate can cause clotting."
+  },
+  {
+   "q": "The first action when a transfusion reaction is suspected is to:",
+   "o": [
+    "Stop it and keep the line open with saline",
+    "Slow the infusion and keep watching",
+    "Give paracetamol and continue the unit",
+    "Flush the line contents into the patient"
+   ],
+   "e": "Then recheck identity, inform the doctor and return the unit to the laboratory."
+  },
+  {
+   "q": "After a thyroidectomy, tingling around the mouth suggests:",
+   "o": [
+    "Hypocalcaemia",
+    "Haemorrhage",
+    "Infection",
+    "Hyperkalaemia"
+   ],
+   "e": "The parathyroid glands may have been damaged."
+  },
+  {
+   "q": "What is the most likely problem and the nurse's action?",
+   "o": [
+    "Compartment syndrome; elevate and call doctor",
+    "Itchy skin; give an antihistamine tablet",
+    "Normal healing; give more analgesia",
+    "Infection; start antibiotics and wait"
+   ],
+   "e": "Severe pain, swelling and a pale, cold limb after casting is an emergency.",
+   "c": "A boy's forearm is in a cast. Six hours later he screams in pain, his fingers are swollen, pale and cold, and analgesia does not help."
+  },
+  {
+   "q": "The nurse's best action is to:",
+   "o": [
+    "Nil by mouth, IV fluids, inform the surgeon",
+    "Give a laxative to clear the bowel first",
+    "Apply a hot water bottle to the abdomen",
+    "Allow normal meals and observe him overnight"
+   ],
+   "e": "This is likely appendicitis. Do not give laxatives or heat.",
+   "c": "A 22-year-old has had pain moving from his umbilicus to the right lower abdomen for 12 hours, with vomiting and a temperature of 38 degrees C."
+  },
+  {
+   "q": "The right action is to:",
+   "o": [
+    "Stop it, keep the line open, call the doctor",
+    "Slow the infusion and observe for an hour",
+    "Give paracetamol and continue the unit",
+    "Flush the line contents into the patient"
+   ],
+   "e": "These are signs of an acute haemolytic reaction.",
+   "c": "Ten minutes after starting a transfusion, a woman has chills, back pain, flushing and a drop in blood pressure."
+  }
+ ],
+ "pairs": [
+  {
+   "t": "Condition and key sign",
+   "items": [
+    [
+     "Appendicitis",
+     "McBurney's point tenderness"
+    ],
+    [
+     "Left heart failure",
+     "Orthopnoea and frothy sputum"
+    ],
+    [
+     "Raised ICP",
+     "Cushing's triad"
+    ],
+    [
+     "Compartment syndrome",
+     "Pain on passive stretch"
+    ],
+    [
+     "Hypocalcaemia",
+     "Tingling and spasm"
+    ],
+    [
+     "Cirrhosis complication",
+     "Bleeding varices"
+    ]
+   ]
+  },
+  {
+   "t": "Care rules",
+   "items": [
+    [
+     "Chest drain bottle",
+     "Below the chest"
+    ],
+    [
+     "Dialysis fistula arm",
+     "No BP or injections"
+    ],
+    [
+     "Seizure",
+     "Nothing in the mouth"
+    ],
+    [
+     "Burn first aid",
+     "Cool water 20 minutes"
+    ],
+    [
+     "Transfusion reaction",
+     "Stop and keep the line open"
+    ],
+    [
+     "Stroke feeding",
+     "Swallow test first"
+    ]
+   ]
+  }
+ ]
+}

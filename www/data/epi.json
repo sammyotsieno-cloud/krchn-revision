@@ -86,7 +86,7 @@
    "h": "Prevention levels, herd immunity and population",
    "why": [
     "Prevention happens at four levels. **Primordial** prevention stops risk factors from appearing at all (for example healthy public policy and safe housing). **Primary** prevention prevents disease in healthy people (immunisation, health education, safe water). **Secondary** prevention finds disease early and treats it (screening, early diagnosis). **Tertiary** prevention limits disability and helps rehabilitation in people who already have disease (physiotherapy after stroke, foot care in diabetes).",
-    "**Herd immunity** protects the unvaccinated when enough people are immune that the germ cannot find new hosts. The threshold depends on how infectious the disease is, measured by the basic reproduction number **R0**: for measles (R0 around 12 to 18) about 95% coverage is needed, so even small drops in coverage cause outbreaks.",
+    "**Herd immunity** protects the unvaccinated when enough people are immune that the pathogen cannot find new hosts. The threshold depends on how infectious the disease is, measured by the basic reproduction number **R0**: for measles (R0 around 12 to 18) about 95% coverage is needed, so even small drops in coverage cause outbreaks.",
     "A country's population structure matters for planning. Kenya has a **young population with a wide base on the population pyramid**, so child health, schools and maternal services are priorities. The **dependency ratio** compares dependants (under 15 and over 64) with the working-age group."
    ],
    "body": [

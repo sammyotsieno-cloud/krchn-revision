@@ -60,20 +60,20 @@
    "h": "Hypertensive disorders: from the mechanism to the treatment",
    "why": [
     "In pre-eclampsia the placenta does not attach properly and becomes short of blood. It releases substances that **damage the lining of the mother's blood vessels**. The vessels clamp down (high BP), leak protein into the urine (proteinuria) and leak fluid into the tissues (swelling). The brain, liver and kidneys all suffer, which is why the symptoms are headache, epigastric pain and low urine output. **The only cure is delivery of the placenta**, so everything else buys time safely.",
-    "**Magnesium sulphate** does not lower BP. It relaxes the brain's small blood vessels and calms nerve irritability, and so **prevents or stops seizures**. The loading dose is 4 g IV slowly plus 10 g IM (5 g in each buttock). Maintenance is 5 g IM every 4 hours, alternating buttocks, for 24 hours after birth or the last fit.",
+    "**Magnesium sulphate** does not lower BP. It relaxes the brain's small blood vessels and calms nerve irritability, and so **prevents or stops seizures**. The loading dose is 4 g IV slowly plus 10 g IM (5 g in each buttock). Maintenance is 5 g IM every 4 hours, alternating buttocks, for 24 hours after birth or the last convulsion.",
     "Magnesium is cleared by the **kidneys**, so low urine output lets it build up. That is why we check before every dose: **respiratory rate at least 16, patellar reflexes present and urine at least 30 ml per hour**. As magnesium rises, the knee reflex disappears first, then breathing slows, then the heart can stop. The antidote is **10% calcium gluconate 1 g IV slowly**.",
     "**Antihypertensives** (labetalol, hydralazine or nifedipine) are for severe pressures (160/110 or more) to prevent stroke. Aim for a gradual reduction, not a crash, so the placenta keeps its blood supply."
    ],
    "body": [
     "**Pre-eclampsia:** BP 140/90 or more after 20 weeks with proteinuria. **Severe:** BP 160/110 or more, severe headache, visual disturbance, epigastric pain or oliguria.",
     "**Eclampsia:** convulsions in a woman with pre-eclampsia.",
-    "**MgSO4:** 4 g IV (20% solution) slowly plus 10 g IM. Maintenance 5 g IM every 4 hours for 24 hours after birth or the last fit.",
+    "**MgSO4:** 4 g IV (20% solution) slowly plus 10 g IM. Maintenance 5 g IM every 4 hours for 24 hours after birth or the last convulsion.",
     "**Check before each dose:** RR at least 16, reflexes present, urine at least 30 ml per hour.",
     "**Earliest sign of toxicity:** loss of patellar reflexes.",
     "**Antidote:** calcium gluconate 10% 1 g IV slowly."
    ],
    "case": "A woman at 36 weeks has BP 168/112, a severe headache and blurred vision. Place her on her left side, secure IV access, give the MgSO4 loading dose, give an antihypertensive, insert a catheter to monitor urine, monitor the fetal heart and refer or deliver. Keep calcium gluconate ready.",
-   "trap": "MgSO4 prevents fits. It does not treat blood pressure. Giving an antihypertensive does not replace it."
+   "trap": "MgSO4 prevents convulsions (fits). It does not treat blood pressure. Giving an antihypertensive does not replace it."
   },
   {
    "h": "Bleeding in late pregnancy: telling praevia and abruption apart",
@@ -183,7 +183,7 @@
    ],
    "body": [
     "**Dilution to 20%:** draw 12 ml sterile water, add 8 ml of 50% MgSO4. This gives 4 g in 20 ml.",
-    "**Pritchard (IV and IM):** 4 g IV over 5 minutes, then 10 g of 50% solution IM (5 g in each buttock with 1 ml of 2% lidocaine). If fits recur after 15 minutes, give 2 g IV over 5 minutes. Maintenance: 5 g IM into alternate buttocks every 4 hours.",
+    "**Pritchard (IV and IM):** 4 g IV over 5 minutes, then 10 g of 50% solution IM (5 g in each buttock with 1 ml of 2% lidocaine). If convulsions recur after 15 minutes, give 2 g IV over 5 minutes. Maintenance: 5 g IM into alternate buttocks every 4 hours.",
     "**Zuspan (IV only):** 4 g IV loading, then 1 g per hour by infusion.",
     "**Duration:** continue for 24 hours after birth or after the last convulsion, whichever is later.",
     "**Monitor every hour:** respiratory rate (at least 16 a minute), patellar reflexes present, urine output at least 30 ml an hour. **Loss of the patellar reflex is the first sign of toxicity.**",
@@ -298,7 +298,7 @@
    "q": "Before giving a repeat dose of magnesium sulphate, the nurse must confirm:",
    "o": [
     "Respirations of 16 or more, reflexes present, urine 30 ml/hour",
-    "Pulse above 100, temperature below 37 C and blood sugar above 7",
+    "Pulse above 100, temperature below 37 C and blood glucose above 7",
     "Respiratory rate below 12 and a urine output of 10 ml per hour",
     "Fundal height measured and the fetal heart rate above 160"
    ],
@@ -424,7 +424,7 @@
     "Malaria: give artemether-lumefantrine",
     "Chronic hypertension: start a diuretic and send her home"
    ],
-   "e": "Headache and visual disturbance with high BP and proteinuria are warning signs of imminent eclampsia. Magnesium sulphate prevents fits."
+   "e": "Headache and visual disturbance with high BP and proteinuria are warning signs of imminent eclampsia. Magnesium sulphate prevents convulsions (fits)."
   },
   {
    "q": "Using Naegele's rule, the expected date of delivery is calculated as:",
@@ -512,7 +512,7 @@
    "q": "Magnesium sulphate in pre-eclampsia is given to:",
    "o": [
     "Prevent and treat convulsions",
-    "Lower blood sugar",
+    "Lower blood glucose",
     "Stop labour",
     "Treat anaemia"
    ],
