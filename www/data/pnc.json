@@ -141,6 +141,36 @@
    ],
    "case": "A term baby is limp and not breathing after drying. The nurse clears the mouth, positions the head and starts bag-and-mask ventilation at 40 breaths a minute, and the chest rises. After 30 seconds the heart rate is 50, so she begins compressions at 3 to 1 and asks for help.",
    "trap": "Do not suction every baby routinely, and do not start compressions before effective ventilation. Most babies who need help recover with good ventilation alone."
+  },
+  {
+   "h": "Essential newborn care and resuscitation (MOH Basic Paediatric Protocols 2022)",
+   "why": [
+    "Newborn care has fixed numbers that examiners like: temperature range, vitamin K doses and the ventilation rate. Learn them as a checklist."
+   ],
+   "body": [
+    "**Warmth:** keep the baby at 36.5 to 37.5 C.",
+    "**Cord care:** term babies get chlorhexidine digluconate 7.1% on the cord straight after cutting and then once daily until day 7. Preterm babies get a single application.",
+    "**Vitamin K:** 1 mg IM if weight above 1.5 kg; 0.5 mg IM if below 1.5 kg. **Eye care:** tetracycline eye ointment for all newborns.",
+    "**Weight gain:** term babies gain 20 to 30 g a day; preterm babies 10 to 15 g per kg a day after the first week.",
+    "**Resuscitation:** dry, stimulate and clear the airway. If not breathing, call for help and start ventilation within 60 seconds (the golden minute) at 40 to 60 breaths a minute, using room air. If the heart rate stays under 60, connect 100% oxygen and give 1 breath for every 3 chest compressions.",
+    "**Cord clamping:** delay for 1 to 3 minutes if the baby is breathing well; clamp at once if the baby needs resuscitation."
+   ],
+   "case": "A baby is not breathing after drying. Call for help, open the airway, and give 40 to 60 breaths a minute with a bag and mask in the first minute.",
+   "trap": "Compressions start only when the heart rate stays below 60 after effective ventilation."
+  },
+  {
+   "h": "Neonatal sepsis and antibiotic prophylaxis (MOH 2022)",
+   "why": [
+    "Neonatal sepsis is a major cause of death. The protocol links risk factors to prophylaxis and gives clear durations."
+   ],
+   "body": [
+    "**Prophylaxis** (crystalline penicillin and gentamicin for 48 to 72 hours) is given to newborns whose mother had PROM longer than 18 hours, fever above 38 C, suspected chorioamnionitis, or sepsis around birth.",
+    "**Severe neonatal sepsis:** admit, give oxygen if SpO2 is under 90%, and give IV penicillin and gentamicin for at least 7 days.",
+    "**Neonatal sepsis (non-severe):** IV penicillin and gentamicin for 2 days, then oral amoxicillin to complete 5 days if the baby is improving and feeding well.",
+    "**Meningitis without an LP, or confirmed:** at least 14 days. Gram-negative meningitis needs 3 weeks."
+   ],
+   "case": "A baby born after 20 hours of ruptured membranes is well. Give penicillin and gentamicin prophylaxis for 48 to 72 hours.",
+   "trap": "No risk factors means no prophylaxis, even for a well preterm baby."
   }
  ],
  "questions": [
@@ -715,6 +745,87 @@
    ],
    "e": "After drying and stimulation without response, ventilate. Compressions are added only if the heart rate stays below 60.",
    "c": "A term baby born at home is limp and not breathing. The nurse has dried and stimulated the baby for 30 seconds with no response."
+  },
+  {
+   "q": "What is the normal temperature range to maintain in a newborn?",
+   "o": [
+    "36.5 to 37.5 C",
+    "35.0 to 36.0 C",
+    "37.5 to 38.5 C",
+    "34.0 to 35.5 C"
+   ],
+   "e": "Hypothermia in newborns is a major cause of death. Below 36.5 C is cold stress."
+  },
+  {
+   "q": "What dose of vitamin K is given to a newborn weighing over 1.5 kg?",
+   "o": [
+    "1 mg IM",
+    "0.5 mg IM",
+    "2 mg IM",
+    "5 mg IM"
+   ],
+   "e": "1 mg IM above 1.5 kg and 0.5 mg IM below 1.5 kg."
+  },
+  {
+   "q": "How is chlorhexidine 7.1% used for cord care in a term baby?",
+   "o": [
+    "Daily until day 7",
+    "Once only at birth",
+    "Twice daily for 14 days",
+    "Only when infected"
+   ],
+   "e": "Term babies: after cutting and then daily to the 7th day. Preterm babies get it once."
+  },
+  {
+   "q": "Within what time should ventilation start in a non-breathing newborn?",
+   "o": [
+    "60 seconds",
+    "5 minutes",
+    "10 minutes",
+    "3 minutes"
+   ],
+   "e": "Dry, stimulate and start ventilation within the first minute at 40 to 60 breaths a minute."
+  },
+  {
+   "q": "What is the ratio of breaths to chest compressions in newborn resuscitation?",
+   "o": [
+    "1 breath to 3 compressions",
+    "1 breath to 5 compressions",
+    "2 breaths to 15 compressions",
+    "1 breath to 15 compressions"
+   ],
+   "e": "Start compressions only if the heart rate stays under 60 after effective ventilation."
+  },
+  {
+   "q": "Which risk factor calls for antibiotic prophylaxis in a newborn?",
+   "o": [
+    "Ruptured membranes over 18 hours",
+    "Birth weight 2.8 kg",
+    "Normal vaginal birth at 39 weeks",
+    "Maternal malaria in pregnancy"
+   ],
+   "e": "Other triggers are maternal fever above 38 C and suspected chorioamnionitis."
+  },
+  {
+   "q": "How long is IV treatment for severe neonatal sepsis with a clear LP?",
+   "o": [
+    "At least 7 days",
+    "At least 2 days",
+    "At least 3 days",
+    "At least 21 days"
+   ],
+   "e": "Meningitis is at least 14 days, and 3 weeks if Gram-negative is suspected."
+  },
+  {
+   "q": "A baby is born to a mother with fever of 38.8 C in labour. The baby is well. What is the best action?",
+   "o": [
+    "Give penicillin and gentamicin, 48-72 hours",
+    "Observe only and send home after review",
+    "Give oral amoxicillin for 5 days at home",
+    "Give vitamin K and discharge in 6 hours"
+   ],
+   "e": "Maternal fever above 38 C is a risk factor, so give prophylaxis and stop if the baby stays well.",
+   "c": "A baby is born at term to a mother who had a temperature of 38.8 C during labour. The baby cries well and feeds."
   }
  ],
  "pairs": [

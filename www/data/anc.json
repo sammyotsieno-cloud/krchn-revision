@@ -158,6 +158,69 @@
    ],
    "case": "A woman at 37 weeks has a hard, round, ballotable mass at the fundus and a soft, broad mass over the pelvic brim. This is a breech presentation. She should be referred to a facility that has a skilled provider, to consider version or plan the delivery.",
    "trap": "A transverse lie at term is never delivered vaginally. Also, folic acid prevents neural tube defects, while iron prevents and treats iron-deficiency anaemia. Do not swap them."
+  },
+  {
+   "h": "Pre-eclampsia: definitions, thresholds and first-line drugs (MOH 2026)",
+   "why": [
+    "Pre-eclampsia and eclampsia are among the most examined obstetric emergencies. The 2026 Kenya Basic Obstetric Protocols give exact numbers, so learn the thresholds and the doses as a set."
+   ],
+   "body": [
+    "**Pre-eclampsia:** BP of 140/90 mmHg or more after 20 weeks in a woman who was normotensive before. **Gestational hypertension** has no proteinuria or systemic features. **Chronic hypertension** is present before 20 weeks.",
+    "**Severe features:** systolic 160 or more, or diastolic 110 or more, or organ dysfunction (creatinine, raised liver enzymes, severe headache, visual disturbance, low platelets, pulmonary oedema, oliguria). Proteinuria is not required to call it severe.",
+    "**Eclampsia:** one or more generalised tonic-clonic seizures on top of pre-eclampsia. It can occur in pregnancy and up to **12 weeks after birth**.",
+    "**HELLP:** haemolysis, elevated liver enzymes (AST and ALT more than twice normal) and low platelets (below 100,000).",
+    "**Prevention:** aspirin 150 mg daily, started at 11 to 14 weeks and continued to 36 weeks; calcium 1 g daily from 12 weeks.",
+    "**Treat chronic or mild hypertension from 150/90:** labetalol 100 mg twice daily (maximum 2,400 mg a day), nifedipine 20 mg twice daily (maximum 80 mg a day) or methyldopa 500 mg three times daily. Avoid atenolol, ACE inhibitors, ARBs and diuretics. Target 130 to 150 over 80 to 100.",
+    "**Severe acute BP:** IV labetalol 20 mg over 2 minutes, then 40, 80 and 80 mg at 10-minute intervals (cumulative maximum 300 mg; hold if pulse is under 60), or IV hydralazine 5 mg repeated every 20 minutes (maximum 30 mg)."
+   ],
+   "case": "A woman at 34 weeks has BP 165/112 and a severe headache. She has no protein in her urine. This is still pre-eclampsia with severe features: proteinuria is not mandatory. She needs BP control, magnesium sulphate and referral.",
+   "trap": "Do not wait for proteinuria before treating a severe BP. Also note that methyldopa is avoided after delivery because of the risk of postnatal depression."
+  },
+  {
+   "h": "Magnesium sulphate: preparation, regimens and toxicity (MOH 2026)",
+   "why": [
+    "Magnesium sulphate is the drug of choice to stop and prevent eclamptic seizures. Examiners ask for the doses, the monitoring signs and the antidote."
+   ],
+   "body": [
+    "**Dilution to 20%:** draw 12 ml sterile water, add 8 ml of 50% MgSO4. This gives 4 g in 20 ml.",
+    "**Pritchard (IV and IM):** 4 g IV over 5 minutes, then 10 g of 50% solution IM (5 g in each buttock with 1 ml of 2% lidocaine). If fits recur after 15 minutes, give 2 g IV over 5 minutes. Maintenance: 5 g IM into alternate buttocks every 4 hours.",
+    "**Zuspan (IV only):** 4 g IV loading, then 1 g per hour by infusion.",
+    "**Duration:** continue for 24 hours after birth or after the last convulsion, whichever is later.",
+    "**Monitor every hour:** respiratory rate (at least 16 a minute), patellar reflexes present, urine output at least 30 ml an hour. **Loss of the patellar reflex is the first sign of toxicity.**",
+    "**Antidote:** calcium gluconate 1 g (10 ml of 10%) IV slowly over 3 minutes. For respiratory arrest, ventilate first."
+   ],
+   "case": "Two hours into the infusion the patellar reflex is absent and the respiratory rate is 12. Stop the magnesium, call for help, support breathing and give calcium gluconate.",
+   "trap": "The first sign of magnesium toxicity is the absent knee jerk, not respiratory depression. Check reflexes hourly."
+  },
+  {
+   "h": "Postpartum haemorrhage: definition, prevention and treatment (MOH 2026)",
+   "why": [
+    "PPH is the leading direct cause of maternal death in Kenya. The protocol gives a clear bundle that you can memorise as a sequence."
+   ],
+   "body": [
+    "**Definition:** blood loss of 500 ml or more after vaginal birth (or 300 ml or more with abnormal signs), and 1,000 ml or more after caesarean. **Primary** PPH is within 24 hours; **secondary** is from 24 hours to 6 weeks.",
+    "**The 4 Ts:** Tone (about 70%), Trauma (20%), Tissue (10%), Thrombin or coagulopathy (under 1%).",
+    "**Prevention (active management):** within 1 minute of birth give heat-stable carbetocin 100 micrograms IM or IV, or oxytocin 10 IU IM. Alternatives are ergometrine 0.2 mg IM or misoprostol 600 micrograms orally. Delay cord clamping 2 to 3 minutes if the baby is well, then controlled cord traction with counter-traction.",
+    "**Treatment (EMOTIVE):** Early detection, Massage, Oxytocic, TXA, IV fluids, Examination and escalation.",
+    "**Atony drugs in order:** oxytocin 10 IU IM, or IV in 500 ml over 10 minutes, then 20 IU in 1 litre over 4 hours, with misoprostol 800 micrograms sublingual or rectal; second line ergometrine 0.2 mg (contraindicated in hypertension); third line carboprost 0.25 mg IM every 15 minutes (maximum 2 mg).",
+    "**Tranexamic acid:** 1 g IV over 10 minutes within 3 hours of birth, repeat once if bleeding continues after 30 minutes.",
+    "**Fourth stage:** palpate the uterus every 15 minutes for the first 2 hours."
+   ],
+   "case": "A woman bleeds 700 ml after a vaginal birth and the uterus is soft. Massage the fundus, empty the bladder, give oxytocin and TXA, and escalate early.",
+   "trap": "Ergometrine is not given to a hypertensive woman. Use oxytocin and misoprostol instead."
+  },
+  {
+   "h": "Antepartum haemorrhage and anaemia in pregnancy (MOH 2026)",
+   "why": [
+    "Distinguishing placenta praevia from abruption is a classic question. Remember the pain and the examination rule."
+   ],
+   "body": [
+    "**Placenta praevia:** painless, bright red bleeding after 28 weeks, no uterine tenderness. Do not do a digital vaginal examination. Give dexamethasone 6 mg IM twice daily for 2 days if under 34 weeks.",
+    "**Abruption:** painful bleeding, tender uterus, abnormal fetal heart rate. Bleeding may be concealed. Delivery is by ARM plus oxytocin if stable, caesarean if the fetal heart is abnormal.",
+    "**Anaemia prevention:** daily iron 30 to 60 mg elemental iron with 400 micrograms folic acid from confirmation of pregnancy."
+   ],
+   "case": "A woman at 32 weeks has sudden painless fresh bleeding. Rule out praevia with ultrasound before any vaginal examination.",
+   "trap": "Painless means praevia; painful with a hard tender uterus means abruption."
   }
  ],
  "questions": [
@@ -619,6 +682,127 @@
    ],
    "e": "A transverse lie cannot deliver vaginally, so plan caesarean section in a facility with theatre.",
    "c": "A woman at 38 weeks is found to have a transverse lie. She is not in labour and the fetal heart rate is normal."
+  },
+  {
+   "q": "Which BP defines pre-eclampsia with severe features?",
+   "o": [
+    "Systolic 160 or more, or diastolic 110 or more",
+    "Systolic 140 or more, or diastolic 90 or more",
+    "Systolic 150 or more, or diastolic 100 or more",
+    "Systolic 180 or more, or diastolic 120 or more"
+   ],
+   "e": "Severe range is 160/110 or above. 140/90 defines hypertension, not severe disease."
+  },
+  {
+   "q": "Eclampsia can occur up to how long after delivery?",
+   "o": [
+    "12 weeks",
+    "48 hours",
+    "6 weeks",
+    "7 days"
+   ],
+   "e": "The 2026 protocol states that seizures can occur up to 12 weeks postpartum."
+  },
+  {
+   "q": "When should low-dose aspirin for pre-eclampsia prevention be started?",
+   "o": [
+    "11 to 14 weeks",
+    "24 to 28 weeks",
+    "At 32 weeks",
+    "At labour onset"
+   ],
+   "e": "Aspirin 150 mg daily from 11 to 14 weeks to 36 weeks, together with calcium 1 g daily from 12 weeks."
+  },
+  {
+   "q": "Which antihypertensive should be avoided in pregnancy?",
+   "o": [
+    "Atenolol",
+    "Labetalol",
+    "Nifedipine",
+    "Methyldopa"
+   ],
+   "e": "Atenolol, ACE inhibitors, ARBs and diuretics are avoided in pregnancy."
+  },
+  {
+   "q": "What is the first clinical sign of magnesium sulphate toxicity?",
+   "o": [
+    "Loss of the patellar reflex",
+    "Respiratory arrest",
+    "Urine over 30 ml an hour",
+    "A feeling of warmth"
+   ],
+   "e": "Check patellar reflexes hourly; loss of the reflex comes before respiratory depression."
+  },
+  {
+   "q": "What is the antidote for magnesium sulphate toxicity?",
+   "o": [
+    "Calcium gluconate IV",
+    "Naloxone 0.4 mg IV",
+    "Atropine 0.6 mg IV",
+    "Vitamin K 1 mg IM"
+   ],
+   "e": "Give 10 ml of 10% calcium gluconate over 3 minutes and support breathing."
+  },
+  {
+   "q": "How long is magnesium sulphate continued after delivery?",
+   "o": [
+    "24 hours after birth",
+    "6 hours after birth",
+    "12 hours after birth",
+    "72 hours after birth"
+   ],
+   "e": "Continue for 24 hours after birth or the last convulsion, whichever is later."
+  },
+  {
+   "q": "What is the definition of PPH after vaginal birth in the 2026 protocol?",
+   "o": [
+    "500 ml or more",
+    "250 ml or more",
+    "1,000 ml or more",
+    "1,500 ml or more"
+   ],
+   "e": "500 ml, or 300 ml plus abnormal signs. After caesarean the figure is 1,000 ml."
+  },
+  {
+   "q": "Which is the most common cause of PPH?",
+   "o": [
+    "Uterine atony (tone)",
+    "Retained tissue",
+    "Genital tract trauma",
+    "Coagulopathy"
+   ],
+   "e": "Tone accounts for about 70% of cases."
+  },
+  {
+   "q": "Which drug is contraindicated in a woman with hypertension and atonic PPH?",
+   "o": [
+    "Ergometrine",
+    "Oxytocin",
+    "Misoprostol",
+    "Tranexamic acid"
+   ],
+   "e": "Ergometrine causes vasoconstriction and is avoided in hypertension."
+  },
+  {
+   "q": "What dose of tranexamic acid is given for PPH?",
+   "o": [
+    "1 g IV over 10 minutes",
+    "500 mg IV over 1 minute",
+    "2 g IV over 30 minutes",
+    "250 mg IM"
+   ],
+   "e": "Give within 3 hours of birth; repeat 1 g after 30 minutes if bleeding continues."
+  },
+  {
+   "q": "A woman has painless bright red bleeding at 33 weeks. What is the likely diagnosis?",
+   "o": [
+    "Placenta praevia",
+    "Placental abruption",
+    "Uterine rupture",
+    "Vasa praevia"
+   ],
+   "e": "Painless bleeding with a soft non-tender uterus suggests praevia. Do not do a digital examination.",
+   "c": "A 33-week woman is brought in with sudden painless fresh bleeding. The uterus is soft and the fetus is moving."
   }
  ],
  "pairs": [

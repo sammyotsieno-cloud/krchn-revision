@@ -121,6 +121,51 @@
    ],
    "case": "A mother brings a 3-year-old who drank kerosene from a soda bottle 20 minutes ago. He is coughing but alert. The nurse does not induce vomiting, keeps him upright and calm, checks his breathing rate and refers him for observation.",
    "trap": "Never induce vomiting for kerosene, acids or alkalis. And a swelling behind the ear means mastoiditis, an emergency, not an ordinary ear infection."
+  },
+  {
+   "h": "Diarrhoea and dehydration: Plans A, B and C (MOH 2022)",
+   "why": [
+    "Dehydration treatment is tested with numbers. The 2022 protocol gives the volumes and times for each plan."
+   ],
+   "body": [
+    "**Plan A (no dehydration):** ORS 10 ml per kg after each loose stool, continue breastfeeding, and give **zinc to all children**.",
+    "**Plan B (some dehydration):** ORS by mouth **75 ml per kg over 4 hours**, then reassess.",
+    "**Plan C (severe dehydration):** IV Ringer's lactate **30 ml per kg** (over 30 minutes if 12 months or older, over 1 hour if younger), then **70 ml per kg** (over 2.5 hours if 12 months or older, over 5 hours if younger). If IV fails, give ORS 120 ml per kg by NG tube over 6 hours.",
+    "**Shock from dehydration:** Ringer's lactate 20 ml per kg bolus over 15 minutes. If Hb is under 5 g/dl, transfuse and do not bolus.",
+    "Antibiotics are not indicated unless there is dysentery, amoebiasis or giardiasis."
+   ],
+   "case": "A 10 kg child aged 2 years has sunken eyes, is lethargic and cannot drink. Give Ringer's lactate 300 ml over 30 minutes, then 700 ml over 2.5 hours.",
+   "trap": "Infants under 12 months get the same volumes but over a longer time."
+  },
+  {
+   "h": "Severe acute malnutrition and pneumonia (MOH 2022)",
+   "why": [
+    "These two conditions appear in almost every child health paper. Learn the admission criteria and the treatment steps."
+   ],
+   "body": [
+    "**Complicated SAM (6 to 59 months):** MUAC under 11.5 cm, or bilateral pitting oedema, with an acute illness or danger signs.",
+    "**Hypoglycaemia:** treat if glucose is under 3 mmol/l with 5 ml per kg of 10% dextrose. **Never use frusemide for oedema.** Do not give iron until the child is gaining weight.",
+    "**Rehydration:** use ReSoMal (not standard ORS) if not in shock. Shock: Ringer's lactate with 5% dextrose 20 ml per kg over 2 hours.",
+    "**Feeding:** F-75 in the acute phase, a transition with F-100 or RUTF, then RUTF (500 kcal in a 92 g packet) for rehabilitation.",
+    "**Antibiotics:** all ill children with SAM get IV penicillin or ampicillin plus gentamicin.",
+    "**Pneumonia (2 to 59 months):** fast breathing is 50 or more per minute at 2 to 11 months and 40 or more at 12 to 59 months. Chest indrawing is treated at home with high-dose dispersible amoxicillin 40 to 45 mg per kg twice daily. Danger signs mean severe pneumonia: oxygen, IV penicillin and gentamicin. Review within 48 hours."
+   ],
+   "case": "A 14-month-old has a cough, RR of 46 and no chest indrawing. This is pneumonia without danger signs: dispersible amoxicillin and a review in 48 hours.",
+   "trap": "Plain ORS is not used in SAM because of its high sodium. Use ReSoMal."
+  },
+  {
+   "h": "Convulsions and severe malaria in children (MOH 2022)",
+   "why": [
+    "Seizure treatment follows a ladder. Know the dose, the repeat time and what to do next."
+   ],
+   "body": [
+    "**Convulsions:** check ABCD and glucose. Treat if the seizure lasts more than 5 minutes: IV diazepam 0.3 mg per kg slowly over 1 minute, or rectal diazepam 0.5 mg per kg. Repeat once if still fitting after 5 minutes. Then IM phenobarbitone 15 mg per kg.",
+    "**Severe malaria:** IV artesunate (quinine if unavailable). Treat hypoglycaemia. **Do not give bolus IV fluids** unless there is diarrhoea with shock.",
+    "**Uncomplicated malaria:** artemether-lumefantrine (AL).",
+    "**Triage:** emergency signs include obstructed breathing, central cyanosis, severe respiratory distress, shock and coma or convulsions."
+   ],
+   "case": "A child fits for 6 minutes. After airway and glucose check, give diazepam 0.5 mg per kg rectally.",
+   "trap": "Do not give more than 2 doses of diazepam in 24 hours once phenobarbitone has been given."
   }
  ],
  "questions": [
@@ -706,6 +751,127 @@
     "Any bottle as long as it is closed tightly"
    ],
    "e": "Never store poisons in drink containers. Children drink from them by mistake."
+  },
+  {
+   "q": "What volume of ORS is given in Plan B?",
+   "o": [
+    "75 ml per kg over 4 hours",
+    "10 ml per kg over 1 hour",
+    "120 ml per kg over 2 hours",
+    "50 ml per kg over 8 hours"
+   ],
+   "e": "Plan B treats some dehydration. Reassess after 4 hours."
+  },
+  {
+   "q": "How much IV Ringer's lactate is given first in Plan C?",
+   "o": [
+    "30 ml per kg",
+    "20 ml per kg",
+    "70 ml per kg",
+    "100 ml per kg"
+   ],
+   "e": "30 ml per kg first, then 70 ml per kg. A shock bolus is 20 ml per kg."
+  },
+  {
+   "q": "Which supplement should be given to all children with diarrhoea?",
+   "o": [
+    "Zinc",
+    "Iron",
+    "Vitamin K",
+    "Folic acid"
+   ],
+   "e": "Zinc reduces the duration and severity of diarrhoea."
+  },
+  {
+   "q": "When are antibiotics indicated in childhood diarrhoea?",
+   "o": [
+    "Dysentery or proven amoebiasis or giardiasis",
+    "Every case of watery diarrhoea in infants",
+    "Any child with fever above 38 degrees",
+    "All children under two years of age"
+   ],
+   "e": "Most diarrhoea is viral. Antimicrobials are for dysentery and proven parasitic causes."
+  },
+  {
+   "q": "What MUAC defines severe acute malnutrition?",
+   "o": [
+    "Under 11.5 cm",
+    "Under 13.5 cm",
+    "Under 12.5 cm",
+    "Under 14.5 cm"
+   ],
+   "e": "MUAC under 11.5 cm or bilateral oedema defines SAM."
+  },
+  {
+   "q": "Which fluid is used for oral rehydration in a malnourished child who is not in shock?",
+   "o": [
+    "ReSoMal",
+    "Standard ORS",
+    "Normal saline",
+    "Plain water"
+   ],
+   "e": "ReSoMal has less sodium and more potassium than standard ORS."
+  },
+  {
+   "q": "Which drug should never be used for oedema in SAM?",
+   "o": [
+    "Frusemide",
+    "Amoxicillin",
+    "Gentamicin",
+    "Albendazole"
+   ],
+   "e": "Oedema in kwashiorkor is not fluid overload and diuretics cause harm."
+  },
+  {
+   "q": "What is the fast breathing rate for a child aged 12 to 59 months?",
+   "o": [
+    "40 or more per minute",
+    "50 or more per minute",
+    "30 or more per minute",
+    "60 or more per minute"
+   ],
+   "e": "It is 50 or more for infants aged 2 to 11 months."
+  },
+  {
+   "q": "What is the treatment for pneumonia with chest indrawing and no danger signs?",
+   "o": [
+    "High-dose oral amoxicillin",
+    "IV penicillin and gentamicin",
+    "Oral cotrimoxazole",
+    "Oxygen and admission"
+   ],
+   "e": "Dispersible amoxicillin 40 to 45 mg per kg twice daily with review in 48 hours."
+  },
+  {
+   "q": "What is the dose of rectal diazepam for a convulsing child?",
+   "o": [
+    "0.5 mg per kg",
+    "0.1 mg per kg",
+    "1.5 mg per kg",
+    "2 mg per kg"
+   ],
+   "e": "IV diazepam is 0.3 mg per kg. Phenobarbitone loading is 15 mg per kg."
+  },
+  {
+   "q": "Which drug is first line for severe malaria in children?",
+   "o": [
+    "IV artesunate",
+    "Oral artemether-lumefantrine",
+    "IV quinine",
+    "Oral amodiaquine"
+   ],
+   "e": "Quinine is used only if artesunate is not available."
+  },
+  {
+   "q": "A 9-month-old weighing 8 kg is in severe dehydration. How long should the first 30 ml per kg take?",
+   "o": [
+    "1 hour",
+    "30 minutes",
+    "5 hours",
+    "15 minutes"
+   ],
+   "e": "Under 12 months it takes 1 hour for the first part and 5 hours for the 70 ml per kg.",
+   "c": "A 9-month-old weighing 8 kg has sunken eyes, a slow skin pinch and cannot drink. IV Ringer's lactate is started."
   }
  ],
  "pairs": [

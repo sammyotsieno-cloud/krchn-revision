@@ -116,6 +116,38 @@
     "**Hepatitis B:** blood, sex, mother-to-child. Vaccinate infants and health workers."
    ],
    "trap": "Treat the partner. Treating only the patient leads to reinfection."
+  },
+  {
+   "h": "HIV, STI and viral hepatitis: what changed in the 2026 integrated guideline (NASCOP)",
+   "why": [
+    "The 2026 edition replaces the 2022 HIV guideline and now covers STIs and viral hepatitis too. Some answers in older notes will be out of date."
+   ],
+   "body": [
+    "**STIs:** the guideline stops syndromic management and moves to clinical and **etiological (lab-confirmed) diagnosis**. Clinical diagnosis is used only where there is no laboratory.",
+    "**PEP:** start within **72 hours**. Preferred adult regimen TDF + 3TC (or FTC) + DTG. Retest at 28 days and 12 weeks.",
+    "**PrEP:** oral PrEP and the dapivirine ring, plus long-acting cabotegravir (CAB-LA) and lenacapavir.",
+    "**Infants exposed to HIV:** DNA PCR at birth or first contact (within 2 weeks), then 6 weeks, 6 months and 12 months; antibody test at 18 months. Low-risk prophylaxis: AZT + NVP to 6 weeks, then NVP until 6 weeks after breastfeeding stops. High-risk: ABC/3TC/DTG for 14 weeks, then NVP.",
+    "**Viral load:** goal below 50 copies/ml; suppression below 200. Persistent low-level viraemia is 200 to 999 on two measures. Above 200 needs enhanced adherence counselling within 2 weeks. Routine VL: age 0 to 24 years at month 3 then 6-monthly; over 25 years at month 6, month 12 then yearly.",
+    "**Pregnant and breastfeeding women:** preferred ART is TDF + 3TC + DTG. Advanced HIV disease means CD4 under 200 or WHO stage 3 or 4, or any child under 5."
+   ],
+   "case": "A nurse has a needle-stick injury from an HIV-positive source 48 hours ago. She is within the 72-hour window and should start TLD-based PEP now.",
+   "trap": "Check whether your lecturers still teach syndromic STI management. The 2026 guideline has moved away from it."
+  },
+  {
+   "h": "STI treatment regimens in the 2026 guideline",
+   "why": [
+    "Even with the move to lab diagnosis, you still need the drugs and doses."
+   ],
+   "body": [
+    "**Chlamydia:** azithromycin 1 g single dose, or doxycycline 100 mg twice daily for 7 days.",
+    "**Gonorrhoea:** ceftriaxone 1 g IM, or cefixime 800 mg orally, each with azithromycin 2 g orally as a single dose.",
+    "**Bacterial vaginosis:** tinidazole 2 g (not in pregnancy), metronidazole 2 g or secnidazole 2 g as a single dose.",
+    "**Trichomoniasis:** tinidazole 2 g daily for 2 days (not in pregnancy) or metronidazole 400 mg three times daily for 7 days.",
+    "**Candidiasis:** fluconazole 150 to 200 mg single dose.",
+    "**Primary syphilis:** benzathine penicillin 2.4 MU IM as a single dose; doxycycline 100 mg twice daily for 14 days if not pregnant. Latent syphilis: benzathine penicillin 2.4 MU weekly for 3 weeks."
+   ],
+   "case": "A pregnant woman has primary syphilis. Doxycycline is not recommended, so use benzathine penicillin 2.4 MU IM.",
+   "trap": "Doxycycline and tinidazole are avoided in pregnancy."
   }
  ],
  "questions": [
@@ -690,6 +722,127 @@
     "It replaces condoms for preventing other STIs"
    ],
    "e": "PrEP is for HIV-negative people at substantial risk. It does not protect against other STIs."
+  },
+  {
+   "q": "What is the change in STI management in the 2026 Kenya guideline?",
+   "o": [
+    "It moves from syndromic to etiological diagnosis",
+    "It makes syndromic management compulsory",
+    "It bans testing for STIs",
+    "It removes treatment for partners"
+   ],
+   "e": "The guideline discontinues syndromic management where laboratory testing is available."
+  },
+  {
+   "q": "Within what time must PEP be started?",
+   "o": [
+    "72 hours",
+    "24 hours",
+    "1 week",
+    "14 days"
+   ],
+   "e": "PEP is given within 72 hours of a high-risk exposure."
+  },
+  {
+   "q": "Which regimen is preferred for pregnant and breastfeeding women starting ART?",
+   "o": [
+    "TDF + 3TC + DTG",
+    "AZT + 3TC + NVP",
+    "ABC + 3TC + LPV/r",
+    "TDF + 3TC + EFV"
+   ],
+   "e": "TLD is the preferred initial regimen."
+  },
+  {
+   "q": "At what ages is DNA PCR done for HIV-exposed infants?",
+   "o": [
+    "Birth, 6 weeks, 6 months, 12 months",
+    "Birth and 18 months only after breastfeeding",
+    "6 weeks and 9 months only after birth",
+    "At 9 months and 18 months of age only"
+   ],
+   "e": "An antibody test follows at 18 months."
+  },
+  {
+   "q": "What does viral suppression mean?",
+   "o": [
+    "Below 200 copies/ml",
+    "Below 1,000 copies/ml",
+    "Below 5,000 copies/ml",
+    "Undetectable CD4"
+   ],
+   "e": "The treatment goal is below 50 copies/ml (below the lower detection limit)."
+  },
+  {
+   "q": "Within what time should enhanced adherence counselling start after a viral load above 200?",
+   "o": [
+    "2 weeks",
+    "6 months",
+    "3 days",
+    "12 months"
+   ],
+   "e": "EAC begins as soon as a detectable VL is received, preferably within 2 weeks."
+  },
+  {
+   "q": "Which infants get triple prophylaxis for 14 weeks?",
+   "o": [
+    "High-risk HIV-exposed infants",
+    "All HIV-negative babies",
+    "Low-risk infants",
+    "Infants over 12 months"
+   ],
+   "e": "High-risk infants receive ABC/3TC/DTG, then NVP."
+  },
+  {
+   "q": "What is the treatment of chlamydia?",
+   "o": [
+    "Azithromycin 1 g single dose",
+    "Ceftriaxone 1 g IM",
+    "Fluconazole 150 mg",
+    "Metronidazole 400 mg for 7 days"
+   ],
+   "e": "Alternative: doxycycline 100 mg twice daily for 7 days."
+  },
+  {
+   "q": "Which drug combination treats gonorrhoea?",
+   "o": [
+    "Ceftriaxone 1 g IM plus azithromycin 2 g",
+    "Doxycycline 100 mg twice daily for 7 days",
+    "Metronidazole 2 g as a single dose orally",
+    "Benzathine penicillin 2.4 MU IM stat only"
+   ],
+   "e": "Cefixime 800 mg can replace ceftriaxone."
+  },
+  {
+   "q": "Which drug is used for primary syphilis in pregnancy?",
+   "o": [
+    "Benzathine penicillin 2.4 MU IM",
+    "Doxycycline 100 mg twice daily",
+    "Azithromycin 1 g",
+    "Fluconazole 150 mg"
+   ],
+   "e": "Doxycycline is not recommended in pregnancy."
+  },
+  {
+   "q": "Advanced HIV disease in an adult is defined as:",
+   "o": [
+    "CD4 under 200 or WHO stage 3 or 4",
+    "CD4 under 500 in any adult",
+    "Any viral load above 50 copies/ml",
+    "CD4 under 350 cells per mm cubed"
+   ],
+   "e": "Any child under 5 also counts, with exceptions for those suppressed on ART for over a year."
+  },
+  {
+   "q": "A nurse is pricked 48 hours ago by a needle from an HIV-positive patient. What should she do?",
+   "o": [
+    "Start PEP now and test her HIV status",
+    "Wait for a week then test",
+    "Take no action after 48 hours",
+    "Start PrEP injections"
+   ],
+   "e": "She is within 72 hours, so start TLD-based PEP and retest at 28 days and 12 weeks.",
+   "c": "A nurse sustains a needle-stick injury from a known HIV-positive patient and reports 48 hours later."
   }
  ],
  "pairs": [

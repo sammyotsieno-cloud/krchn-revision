@@ -118,6 +118,35 @@
     "**Adolescent:** 10 to 19 years. Youth-friendly services: private, confidential, non-judgemental."
    ],
    "trap": "A survivor of sexual violence should receive treatment even if she has not decided whether to report to the police."
+  },
+  {
+   "h": "Long-acting methods: duration, insertion and timing (National FP Guidelines, 7th edition, 2025)",
+   "why": [
+    "The 2025 guideline updated several durations. Examiners favour these numbers, so check them against your lecturers' notes."
+   ],
+   "body": [
+    "**Implants (99.9% effective, working 24 hours after insertion):** Jadelle (2 rods, levonorgestrel) **5 years**; Implanon and Implanon NXT (1 rod, etonogestrel) **3 years**; Levoplant (2 rods) **3 years**.",
+    "**Copper IUCD:** Copper T 380A for as long as **12 years**; TCu380S, Copper T200 and Gynefix 8 years; Nova T and MLCu-375 5 years; MLCu-250 and Copper T 220 3 years.",
+    "**Hormonal IUCD:** Mirena and Lingus (LNG-IUD) **5 years**; Liletta 3 years.",
+    "**Postpartum IUCD:** trans-caesarean (before the uterus is sutured); post-placental within **10 minutes** of the placenta; immediate postpartum within **48 hours**. If missed, wait **4 weeks**.",
+    "**Vasectomy:** effective **3 months** after the procedure, so use a back-up method until then."
+   ],
+   "case": "A woman had Jadelle inserted 4 years ago and wants to continue. It is still effective, as Jadelle lasts 5 years.",
+   "trap": "Do not mix up Jadelle (5 years) with Implanon NXT (3 years)."
+  },
+  {
+   "h": "Injectables, emergency contraception, LAM and SDM (7th edition, 2025)",
+   "why": [
+    "These short methods carry exact windows and criteria. Learn them as pairs of method and number."
+   ],
+   "body": [
+    "**DMPA-IM 150 mg and DMPA-SC 104 mg:** every **13 weeks**. Can be given up to 2 weeks early or 4 weeks late. **NET-EN 200 mg:** every 2 months, 2 weeks early or late.",
+    "**Emergency contraception window is 120 hours (5 days).** Levonorgestrel 1.5 mg (two 750 microgram tablets) as a single dose, or ulipristal acetate 30 mg single dose. A copper IUCD within 5 days is also recommended. Combined pills (Yuzpe) are less effective.",
+    "**LAM needs all three:** periods have not returned, baby is exclusively breastfed, baby is under 6 months. Effective up to 98%.",
+    "**Standard Days Method:** cycles of 26 to 32 days; avoid unprotected sex on days 8 to 19 (12 fertile days, white CycleBeads)."
+   ],
+   "case": "A woman had unprotected sex 4 days ago. She can still use emergency contraception, and a copper IUCD is the most effective choice.",
+   "trap": "The old 72-hour rule is outdated. The current window is 120 hours."
   }
  ],
  "questions": [
@@ -571,6 +600,137 @@
     "Making the uterus lining thicker each month"
    ],
    "e": "Copper is toxic to sperm and prevents fertilisation."
+  },
+  {
+   "q": "How long does Jadelle remain effective?",
+   "o": [
+    "5 years",
+    "3 years",
+    "7 years",
+    "10 years"
+   ],
+   "e": "Jadelle is two levonorgestrel rods. Implanon NXT and Levoplant last 3 years."
+  },
+  {
+   "q": "How long does a single-rod Implanon NXT work?",
+   "o": [
+    "3 years",
+    "5 years",
+    "1 year",
+    "7 years"
+   ],
+   "e": "Etonogestrel rod: 3 years in the 2025 guideline."
+  },
+  {
+   "q": "How long is Copper T 380A effective?",
+   "o": [
+    "Up to 12 years",
+    "Up to 5 years",
+    "Up to 3 years",
+    "Up to 20 years"
+   ],
+   "e": "Copper T 380A lasts as long as 12 years."
+  },
+  {
+   "q": "How long does Mirena (LNG-IUD) last?",
+   "o": [
+    "5 years",
+    "12 years",
+    "3 years",
+    "10 years"
+   ],
+   "e": "Mirena and Lingus 5 years; Liletta 3 years."
+  },
+  {
+   "q": "When is an IUCD inserted post-placentally?",
+   "o": [
+    "Within 10 minutes of placenta",
+    "Within 24 hours of delivery",
+    "After six weeks at the PNC visit",
+    "At the first PNC visit only"
+   ],
+   "e": "Immediate postpartum insertion is within 48 hours; otherwise wait 4 weeks."
+  },
+  {
+   "q": "How soon after vasectomy is the method considered effective?",
+   "o": [
+    "3 months",
+    "Immediately",
+    "1 week",
+    "12 months"
+   ],
+   "e": "Sperm remain in the tract, so a back-up method is needed for 3 months."
+  },
+  {
+   "q": "How often is DMPA-SC 104 mg given?",
+   "o": [
+    "Every 13 weeks",
+    "Every 8 weeks",
+    "Every 6 months",
+    "Every 4 weeks"
+   ],
+   "e": "The window is 2 weeks early to 4 weeks late."
+  },
+  {
+   "q": "How often is NET-EN given?",
+   "o": [
+    "Every 2 months",
+    "Every 3 months",
+    "Every 6 months",
+    "Monthly"
+   ],
+   "e": "NET-EN 200 mg is given every 2 months, 2 weeks early or late."
+  },
+  {
+   "q": "What is the maximum time after unprotected sex for emergency contraception pills?",
+   "o": [
+    "120 hours",
+    "72 hours",
+    "24 hours",
+    "7 days"
+   ],
+   "e": "The 7th edition uses 120 hours (5 days)."
+  },
+  {
+   "q": "What dose of ulipristal acetate is used as emergency contraception?",
+   "o": [
+    "30 mg single dose",
+    "1.5 mg single dose",
+    "10 mg twice",
+    "150 mg single dose"
+   ],
+   "e": "Ulipristal 30 mg single dose; levonorgestrel 1.5 mg."
+  },
+  {
+   "q": "Which criterion is NOT required for LAM?",
+   "o": [
+    "Mother is taking contraceptive pills",
+    "Baby is under 6 months of age",
+    "Baby is exclusively breastfed",
+    "Periods have not yet returned"
+   ],
+   "e": "LAM needs all three: amenorrhoea, exclusive breastfeeding, baby under 6 months."
+  },
+  {
+   "q": "On which days should a couple avoid unprotected sex when using the Standard Days Method?",
+   "o": [
+    "Days 8 to 19",
+    "Days 1 to 7",
+    "Days 20 to 28",
+    "Days 10 to 14"
+   ],
+   "e": "SDM works for cycles of 26 to 32 days."
+  },
+  {
+   "q": "What is the correct advice for a woman 4 days after unprotected sex?",
+   "o": [
+    "Emergency contraception can still be given",
+    "It is too late, so wait for her next period",
+    "Only the 72-hour pills still work for her",
+    "Only a surgical method can help her now"
+   ],
+   "e": "The window is 120 hours, so options are still available at 4 days.",
+   "c": "A woman comes to the clinic 4 days after unprotected sex and wants emergency contraception."
   }
  ],
  "pairs": [
