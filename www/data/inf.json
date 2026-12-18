@@ -40,14 +40,14 @@
    "h": "HIV and AIDS",
    "why": [
     "HIV attacks CD4 T-cells, the coordinators of the immune system. As CD4 cells fall, the body can no longer control infections that are harmless in healthy people (opportunistic infections such as TB, cryptococcal meningitis and candidiasis). Antiretroviral therapy (ART) stops the virus multiplying, so CD4 recovers and the person stays well. Kenya follows **test and treat**: start ART for everyone diagnosed, regardless of CD4 count. The usual first-line regimen is **TLD** (tenofovir, lamivudine, dolutegravir) once daily.",
-    "**Adherence** is the key to success. Skipped doses let the virus grow and become resistant. Success is checked with the **viral load**, and in Kenya a result below **200 copies/ml** is viral suppression (check the current guideline). People with a suppressed viral load **do not transmit HIV sexually (U=U, undetectable equals untransmittable)**.",
-    "**Prevention of mother-to-child transmission (PMTCT):** test every pregnant woman, start ART immediately if positive, deliver safely, give the baby **nevirapine from birth** (for at least 6 weeks, and longer in high-risk situations), do an **HIV DNA PCR test at 6 weeks**, give **cotrimoxazole prophylaxis from 6 weeks** until HIV is excluded, and support exclusive breastfeeding for 6 months. **Post-exposure prophylaxis (PEP)** after needle-stick or sexual exposure should start **within 72 hours (the sooner the better)** and last **28 days**. **Pre-exposure prophylaxis (PrEP)** is offered to people at substantial risk of infection."
+    "**Adherence** is the key to success. Skipped doses let the virus grow and become resistant. Success is checked with the **viral load**, and in Kenya a result below **200 copies/ml** is viral suppression (the 2026 treatment goal is below 50 copies/ml). People with a suppressed viral load **do not transmit HIV sexually (U=U, undetectable equals untransmittable)**.",
+    "**Prevention of mother-to-child transmission (PMTCT):** test every pregnant woman, start ART immediately if positive, deliver safely, give the baby **nevirapine from birth** (2026 guideline: AZT + NVP for 6 weeks, then NVP until 6 weeks after breastfeeding stops; high-risk infants get ABC/3TC/DTG for 14 weeks first), do an **HIV DNA PCR test at birth or first contact (within 2 weeks), then at 6 weeks, 6 months and 12 months**, give **cotrimoxazole prophylaxis from 6 weeks** until HIV is excluded, and support exclusive breastfeeding for 6 months. **Post-exposure prophylaxis (PEP)** after needle-stick or sexual exposure should start **within 72 hours (the sooner the better)** and last **28 days**. **Pre-exposure prophylaxis (PrEP)** is offered to people at substantial risk of infection."
    ],
    "body": [
     "**Test and treat:** ART for all who test positive.",
     "**First line:** TLD once daily (tenofovir, lamivudine, dolutegravir).",
     "**Viral suppression:** below 200 copies/ml. U=U.",
-    "**PMTCT:** maternal ART, infant nevirapine from birth, PCR at 6 weeks, cotrimoxazole from 6 weeks.",
+    "**PMTCT:** maternal ART, infant prophylaxis from birth, PCR at birth, 6 weeks, 6 months and 12 months, cotrimoxazole from 6 weeks.",
     "**PEP:** start within 72 hours, 28 days. **PrEP:** for people at substantial risk.",
     "**Cotrimoxazole prophylaxis** prevents pneumonia and other infections in HIV-exposed infants and people with low CD4."
    ],
@@ -259,7 +259,8 @@
     "CD4 count",
     "ELISA at 3 months"
    ],
-   "e": "Antibody tests are unreliable before 18 months because of maternal antibodies."
+   "e": "Antibody tests are unreliable before 18 months because of maternal antibodies.",
+   "x": 1
   },
   {
    "q": "HIV-exposed infants should start cotrimoxazole prophylaxis from:",
@@ -289,7 +290,8 @@
     "Nothing",
     "Isoniazid for 6 months"
    ],
-   "e": "High-risk infants get longer, dual prophylaxis according to national guidelines."
+   "e": "High-risk infants get longer, dual prophylaxis according to national guidelines.",
+   "x": 1
   },
   {
    "q": "Which advice is correct for an HIV-positive mother on ART with good adherence?",
@@ -516,7 +518,7 @@
     "Trichomonas only",
     "Candida only"
    ],
-   "e": "Genital ulcers are treated for syphilis and herpes."
+   "e": "Genital ulcers are treated for syphilis and herpes. The 2026 guideline moves to lab-confirmed diagnosis where a laboratory exists."
   },
   {
    "q": "After a needle-stick, the infection with the highest risk of transmission is:",
@@ -570,7 +572,7 @@
     "Wait for the culture result before any treatment",
     "Treat only if a genital rash is also present on examination"
    ],
-   "e": "Syndromic management treats the likely causes at the first visit."
+   "e": "Syndromic management treats the likely causes at the first visit. The 2026 guideline now prefers lab-confirmed diagnosis where a laboratory exists."
   },
   {
    "c": "A 4-year-old has fever, neck stiffness, vomiting and a purple non-blanching rash. The nearest hospital is 2 hours away.",
@@ -681,7 +683,8 @@
     "1 day",
     "5 years"
    ],
-   "e": "Then at about 12 months and yearly if suppressed. Check your current MOH guideline."
+   "e": "Then at about 12 months and yearly if suppressed. Check your current MOH guideline.",
+   "x": 1
   },
   {
    "q": "Isoniazid preventive therapy is recommended for:",
@@ -741,7 +744,8 @@
     "1 week",
     "14 days"
    ],
-   "e": "PEP is given within 72 hours of a high-risk exposure."
+   "e": "PEP is given within 72 hours of a high-risk exposure.",
+   "x": 1
   },
   {
    "q": "Which regimen is preferred for pregnant and breastfeeding women starting ART?",

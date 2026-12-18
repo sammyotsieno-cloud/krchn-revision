@@ -12,7 +12,7 @@
    ],
    "body": [
     "**Implant:** Jadelle lasts 5 years, Implanon NXT 3 years (check the current product label). Fertility returns soon after removal.",
-    "**Copper IUCD (T380A):** up to 10 years. No hormones. May cause heavier, more painful periods at first.",
+    "**Copper IUCD (T380A):** up to 12 years (7th edition, 2025). No hormones. May cause heavier, more painful periods at first.",
     "**DMPA injectable:** every 3 months (13 weeks), with up to 4 weeks grace for a late dose. DMPA-SC can be self-injected. Fertility may take several months to return. Irregular bleeding and weight gain are common.",
     "**Combined pill:** daily. **Progestogen-only pill:** daily at the same time (within 3 hours).",
     "**Condoms:** the only method that also protects against STIs and HIV.",
@@ -27,12 +27,12 @@
    "why": [
     "The combined oral contraceptive contains **oestrogen and progestogen**. Oestrogen raises blood pressure and makes the blood clot more easily, so it is avoided in some women: **breastfeeding under 6 months, smokers aged 35 or over, hypertension, past DVT, stroke or heart disease, migraine with aura, breast cancer and active liver disease**. These women can usually use progestogen-only methods or a copper IUCD instead.",
     "**Missed pills.** If one pill is late or missed, take it as soon as you remember, even if that means two in one day, and continue as usual. If two or more are missed, take the most recent missed pill, continue the pack and use condoms or avoid sex for the next 7 days. If sex occurred in the days before and the pill-free gap is near, consider emergency contraception.",
-    "**Emergency contraception (EC)** is for unprotected sex or a contraceptive failure. **Levonorgestrel 1.5 mg as a single dose** works best within **72 hours** and has some effect up to **120 hours**. A **copper IUCD inserted within 5 days** is the most effective EC. EC works mainly by delaying ovulation. It **does not end an existing pregnancy**."
+    "**Emergency contraception (EC)** is for unprotected sex or a contraceptive failure. **Levonorgestrel 1.5 mg as a single dose** can be taken up to **120 hours (5 days)** after unprotected sex, and the sooner the better. A **copper IUCD inserted within 5 days** is the most effective EC. EC works mainly by delaying ovulation. It **does not end an existing pregnancy**."
    ],
    "body": [
     "**Avoid combined pills:** breastfeeding under 6 months, smokers 35 or over, hypertension, history of DVT or stroke, migraine with aura, breast cancer, liver disease.",
     "**Missed 1 pill:** take now, carry on. **Missed 2 or more:** take latest, backup method for 7 days.",
-    "**EC pill:** levonorgestrel 1.5 mg, best within 72 hours, still some effect to 120 hours.",
+    "**EC pill:** levonorgestrel 1.5 mg, as soon as possible and within 120 hours (5 days).",
     "**Copper IUCD as EC:** within 5 days, the most effective.",
     "**EC does not cause abortion** and does not harm an existing pregnancy."
    ],
@@ -158,7 +158,7 @@
     "10 years",
     "1 year"
    ],
-   "e": "Implanon NXT lasts 3 years. The copper IUD lasts up to 10 years."
+   "e": "Implanon NXT lasts 3 years. The copper IUD (T380A) lasts up to 12 years."
   },
   {
    "q": "The Cu-T380A intrauterine device is effective for up to:",
@@ -208,7 +208,8 @@
     "7 days of unprotected sex",
     "14 days of unprotected sex"
    ],
-   "e": "The dose is 1.5 mg once. It may work up to 120 hours but is less effective with delay."
+   "e": "The dose is 1.5 mg once. It may work up to 120 hours but is less effective with delay.",
+   "x": 1
   },
   {
    "q": "The most effective method of emergency contraception is:",
@@ -609,7 +610,8 @@
     "7 years",
     "10 years"
    ],
-   "e": "Jadelle is two levonorgestrel rods. Implanon NXT and Levoplant last 3 years."
+   "e": "Jadelle is two levonorgestrel rods. Implanon NXT and Levoplant last 3 years.",
+   "x": 1
   },
   {
    "q": "How long does a single-rod Implanon NXT work?",
@@ -719,7 +721,8 @@
     "Days 20 to 28",
     "Days 10 to 14"
    ],
-   "e": "SDM works for cycles of 26 to 32 days."
+   "e": "SDM works for cycles of 26 to 32 days.",
+   "x": 1
   },
   {
    "q": "What is the correct advice for a woman 4 days after unprotected sex?",

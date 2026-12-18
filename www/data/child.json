@@ -41,7 +41,7 @@
    "h": "Diarrhoea and dehydration",
    "why": [
     "Diarrhoea kills by **dehydration**, the loss of water and salts. The key is to replace fluids early and keep feeding. To judge the level, examine the child: **no dehydration** (alert, drinks normally, eyes not sunken, skin pinch returns quickly), **some dehydration** (restless or irritable, **sunken eyes**, **drinks eagerly**, skin pinch goes back slowly), **severe dehydration** (lethargic or unconscious, sunken eyes, **not able to drink or drinks poorly**, skin pinch goes back **very slowly**, over 2 seconds).",
-    "Treatment follows three plans. **Plan A (no dehydration):** give extra fluids at home after each loose stool (under 2 years 50 to 100 ml; 2 to 10 years 100 to 200 ml), continue feeding and give **zinc**. **Plan B (some dehydration):** give **ORS 75 ml per kg over 4 hours** in the clinic, then reassess. **Plan C (severe dehydration):** give **IV Ringer's lactate 100 ml per kg**: for infants under 12 months, 30 ml/kg in the first hour then 70 ml/kg over 5 hours; for older children, 30 ml/kg in 30 minutes then 70 ml/kg over 2.5 hours. Reassess often, and if the child can drink, add ORS.",
+    "Treatment follows three plans. **Plan A (no dehydration):** give **ORS 10 ml per kg after each loose stool** (Kenya Basic Paediatric Protocols 2022), continue feeding and give **zinc**. **Plan B (some dehydration):** give **ORS 75 ml per kg over 4 hours** in the clinic, then reassess. **Plan C (severe dehydration):** give **IV Ringer's lactate 100 ml per kg**: for infants under 12 months, 30 ml/kg in the first hour then 70 ml/kg over 5 hours; for older children, 30 ml/kg in 30 minutes then 70 ml/kg over 2.5 hours. Reassess often, and if the child can drink, add ORS.",
     "**Zinc** shortens the illness and prevents the next episode: **10 mg daily for 10 to 14 days if under 6 months, 20 mg daily if 6 months or older**. Antibiotics are not needed for watery diarrhoea. They are given only for **dysentery (blood in the stool)**, suspected cholera or other specific causes. **Persistent diarrhoea** (14 days or more) needs nutrition support and referral if the child is dehydrated or malnourished."
    ],
    "body": [
@@ -760,7 +760,8 @@
     "120 ml per kg over 2 hours",
     "50 ml per kg over 8 hours"
    ],
-   "e": "Plan B treats some dehydration. Reassess after 4 hours."
+   "e": "Plan B treats some dehydration. Reassess after 4 hours.",
+   "x": 1
   },
   {
    "q": "How much IV Ringer's lactate is given first in Plan C?",
@@ -800,7 +801,8 @@
     "Under 12.5 cm",
     "Under 14.5 cm"
    ],
-   "e": "MUAC under 11.5 cm or bilateral oedema defines SAM."
+   "e": "MUAC under 11.5 cm or bilateral oedema defines SAM.",
+   "x": 1
   },
   {
    "q": "Which fluid is used for oral rehydration in a malnourished child who is not in shock?",

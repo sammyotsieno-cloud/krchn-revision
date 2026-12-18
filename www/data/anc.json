@@ -731,7 +731,8 @@
     "Urine over 30 ml an hour",
     "A feeling of warmth"
    ],
-   "e": "Check patellar reflexes hourly; loss of the reflex comes before respiratory depression."
+   "e": "Check patellar reflexes hourly; loss of the reflex comes before respiratory depression.",
+   "x": 1
   },
   {
    "q": "What is the antidote for magnesium sulphate toxicity?",
@@ -741,7 +742,8 @@
     "Atropine 0.6 mg IV",
     "Vitamin K 1 mg IM"
    ],
-   "e": "Give 10 ml of 10% calcium gluconate over 3 minutes and support breathing."
+   "e": "Give 10 ml of 10% calcium gluconate over 3 minutes and support breathing.",
+   "x": 1
   },
   {
    "q": "How long is magnesium sulphate continued after delivery?",
@@ -761,7 +763,8 @@
     "1,000 ml or more",
     "1,500 ml or more"
    ],
-   "e": "500 ml, or 300 ml plus abnormal signs. After caesarean the figure is 1,000 ml."
+   "e": "500 ml, or 300 ml plus abnormal signs. After caesarean the figure is 1,000 ml.",
+   "x": 1
   },
   {
    "q": "Which is the most common cause of PPH?",
@@ -771,7 +774,8 @@
     "Genital tract trauma",
     "Coagulopathy"
    ],
-   "e": "Tone accounts for about 70% of cases."
+   "e": "Tone accounts for about 70% of cases.",
+   "x": 1
   },
   {
    "q": "Which drug is contraindicated in a woman with hypertension and atonic PPH?",
