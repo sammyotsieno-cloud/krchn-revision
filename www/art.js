@@ -66,6 +66,14 @@ function icon(id,size){
     soc:'<circle cx="17" cy="18" r="5" fill="#fff"/><circle cx="31" cy="18" r="5" fill="#fff"/><path d="M8 38c0-8 4-11 9-11s9 3 9 11zM22 38c0-8 4-11 9-11s9 3 9 11z" fill="#fff"/>',
     res:'<circle cx="21" cy="21" r="9" fill="none" stroke="#fff" stroke-width="4"/><path d="M28 28l10 10" stroke="#fff" stroke-width="5" stroke-linecap="round"/>',
     law:'<path d="M24 9v30M14 39h20M24 14H12M24 14h12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M8 26l4-12 4 12a4.500 4.500 0 0 1-8 0zM32 26l4-12 4 12a4.500 4.500 0 0 1-8 0z" fill="#fff"/>',
+    theatre:'<circle cx="24" cy="16" r="9" fill="#fff"/><path d="M24 25v9M15 41h18M24 34l-9 7" stroke="#fff" stroke-width="3.5" stroke-linecap="round" fill="none"/>',
+    icu:'<path d="M6 26h10l4-11 6 21 5-15 3 5h8" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+    medsurg:'<rect x="8" y="26" width="32" height="8" rx="2" fill="#fff"/><path d="M8 20v18M40 30v8" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><circle cx="17" cy="20" r="4.5" fill="#fff"/>',
+    gyn:'<circle cx="24" cy="18" r="9" fill="none" stroke="#fff" stroke-width="4"/><path d="M24 27v15M17 35h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/>',
+    couns:'<path d="M10 11h28a3 3 0 0 1 3 3v15a3 3 0 0 1-3 3H26l-8 7v-7h-8a3 3 0 0 1-3-3V14a3 3 0 0 1 3-3z" fill="#fff"/>',
+    chn:'<path d="M24 8 6 24h5v16h26V24h5z" fill="#fff"/><rect x="20" y="28" width="8" height="12" fill="#15803D"/>',
+    hbc:'<path d="M24 8 6 24h5v16h26V24h5z" fill="#fff"/><path d="M24 25v10M19 30h10" stroke="#9A3412" stroke-width="3.5" stroke-linecap="round"/>',
+    tl:'<rect x="8" y="9" width="32" height="22" rx="3" fill="#fff"/><path d="M14 17h20M14 24h12" stroke="#4338CA" stroke-width="3" stroke-linecap="round"/><path d="M16 39h16" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>',
     mgt:'<rect x="12" y="11" width="24" height="29" rx="4" fill="#fff"/><rect x="18" y="8" width="12" height="7" rx="3" fill="rgba(0,0,0,.25)"/><path d="M17 23h14M17 29h14M17 35h8" stroke="'+c+'" stroke-width="2.500" stroke-linecap="round"/>'
   };
   return '<svg class="ticon" width="'+size+'" height="'+size+'" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="'+c+'"/>'+(g[id]||heart)+'</svg>';

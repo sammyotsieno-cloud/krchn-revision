@@ -1,7 +1,7 @@
 'use strict';
 const app=document.getElementById('app');
 const KEY='krchn-v2',DAY=864e5,GAP=[0,1,3,7,14,30],NEW_MAX=10,SESSION_MAX=20,GOAL=10,LET=['A','B','C','D','E'];
-const TCOL={imm:'#0F8FA0',anc:'#E5484D',pnc:'#E8940C',child:'#7C5CFF',inf:'#178A52',rh:'#D6408A',epi:'#3B82F6',phc:'#0E9F8E',env:'#1E88D8',ncd:'#F06A1D',mgt:'#5B6B7B',ment:'#8B5CF6',nut:'#65A30D',soc:'#0891B2',res:'#B45309',law:'#334155'};
+const TCOL={imm:'#0F8FA0',anc:'#E5484D',pnc:'#E8940C',child:'#7C5CFF',inf:'#178A52',rh:'#D6408A',epi:'#3B82F6',phc:'#0E9F8E',env:'#1E88D8',ncd:'#F06A1D',mgt:'#5B6B7B',ment:'#8B5CF6',nut:'#65A30D',soc:'#0891B2',res:'#B45309',law:'#334155',theatre:'#0D9488',icu:'#1D4ED8',medsurg:'#C2410C',gyn:'#BE185D',couns:'#CA8A04',chn:'#15803D',hbc:'#9A3412',tl:'#4338CA'};
 const col=id=>TCOL[id]||'#0F8FA0';
 let db={cards:{},xp:0,streak:0,last:'',today:{d:'',n:0},badges:{},answered:0,sound:true,best:{speed:0}};
 try{const r=JSON.parse(localStorage.getItem(KEY)||'{}');db=Object.assign(db,r);db.badges=db.badges||{};db.best=db.best||{speed:0};db.exams=db.exams||[];db.today=db.today||{d:'',n:0}}catch(e){}
