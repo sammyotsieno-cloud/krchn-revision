@@ -90,6 +90,20 @@
    ],
    "case": "A shouting patient in the ward is waving a chair and threatening staff. The nurse stays at a distance, speaks slowly, asks others to move away, offers him water and a quiet room, and calls for help.",
    "trap": "Restraint is a last resort, never a punishment. And 'don't worry, everything will be fine' is false reassurance and blocks communication."
+  },
+  {
+   "h": "Mental health law and policy in Kenya (policy 2015-2030, action plan 2021-2025)",
+   "why": [
+    "Examiners ask which Act and policy guide mental health care. Learn the Acts and the main policy commitments together."
+   ],
+   "body": [
+    "**Mental Health Act, 1989:** repealed the **Mental Treatment Act of 1948**. The Health Act 2017, **section 73**, provides for mental health legislation.",
+    "**Kenya Mental Health Policy 2015-2030** (August 2015), titled *Towards Attaining the Highest Standard of Mental Health*. The **Kenya Mental Health Action Plan 2021-2025** is the implementing framework for national and county governments.",
+    "The action plan proposes reviewing the 1989 Act to set up **county mental health councils**, and strengthening **Mathari Hospital** as a national specialised referral hospital and institute of mental health.",
+    "The plan estimates that about **half of all mental disorders begin by 14 years of age**, and that the probable prevalence of psychosis in Kenya is about **1%** of the population."
+   ],
+   "case": "A nurse asked which law repealed the 1948 Mental Treatment Act should answer: the Mental Health Act of 1989.",
+   "trap": "Check with your lecturers how they present later amendments to the Act; these documents describe the 1989 Act and recommend its review."
   }
  ],
  "questions": [
@@ -376,6 +390,46 @@
    ],
    "e": "Acute onset in an older patient with infection points to delirium.",
    "c": "An 80-year-old with a urinary tract infection becomes suddenly confused and agitated in the evening. She was normal on admission."
+  },
+  {
+   "q": "Which Act did the Mental Health Act 1989 repeal?",
+   "o": [
+    "Mental Treatment Act of 1948",
+    "Public Health Act Cap 242",
+    "Lunacy Act of 1960",
+    "Nurses Act Cap 257"
+   ],
+   "e": "The Health Act 2017 section 73 also provides for mental health legislation."
+  },
+  {
+   "q": "Which section of the Health Act 2017 provides for mental health?",
+   "o": [
+    "Section 73",
+    "Section 12",
+    "Section 120",
+    "Section 5"
+   ],
+   "e": "It states the provisions for enacting mental health legislation."
+  },
+  {
+   "q": "Which hospital is to be strengthened as the national specialised mental health referral institute?",
+   "o": [
+    "Mathari Hospital",
+    "Kenyatta National Hospital",
+    "Moi Teaching and Referral Hospital",
+    "Kisumu County Hospital"
+   ],
+   "e": "The Action Plan 2021-2025 proposes this."
+  },
+  {
+   "q": "The Kenya Mental Health Policy covers which period?",
+   "o": [
+    "2015 to 2030",
+    "2021 to 2025",
+    "2010 to 2020",
+    "2018 to 2022"
+   ],
+   "e": "The Action Plan 2021-2025 implements it."
   }
  ],
  "pairs": [

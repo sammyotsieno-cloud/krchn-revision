@@ -221,6 +221,21 @@
    ],
    "case": "A woman at 32 weeks has sudden painless fresh bleeding. Rule out praevia with ultrasound before any vaginal examination.",
    "trap": "Painless means praevia; painful with a hard tender uterus means abruption."
+  },
+  {
+   "h": "Maternal and perinatal death surveillance and response, MPDSR (MOH 2024)",
+   "why": [
+    "Every maternal or perinatal death is treated as a lesson in what the system missed. MPDSR turns each death into notification, review and action, and it is a standard part of quality improvement in maternity care."
+   ],
+   "body": [
+    "**Notification:** every maternal and perinatal death is notified within **24 hours** of occurrence using the death notification form, which the health records information officer uploads to KHIS. Community deaths are also notified within 24 hours, and a **verbal autopsy is done within 14 days**.",
+    "**Sources of information:** patient case notes for facility reviews; relatives for verbal autopsy.",
+    "**Principle:** a **\"no name, no blame\"** approach. Proceedings are confidential and cannot be used for disciplinary or litigation purposes.",
+    "**Maternal death:** death of a woman while pregnant or within **42 days** of termination of pregnancy, from any cause related to or aggravated by the pregnancy or its management, but not from accidental or incidental causes. **Pregnancy-related death** includes accidental and incidental causes. **Late maternal death:** more than 42 days but less than one year after termination of pregnancy.",
+    "**Stillbirth:** death before birth of a fetus of at least **28 weeks** gestation or at least **1,000 g**. **Neonatal death:** within the first 28 days; **early neonatal** is days 0 to 7 and **late neonatal** is days 8 to 28."
+   ],
+   "case": "A woman dies at home on day 5 after delivery. The community health volunteer informs the community health assistant. The death is notified within 24 hours and relatives are interviewed for a verbal autopsy within 14 days.",
+   "trap": "A woman killed in a road accident while pregnant is a pregnancy-related death, not a maternal death."
   }
  ],
  "questions": [
@@ -807,6 +822,86 @@
    ],
    "e": "Painless bleeding with a soft non-tender uterus suggests praevia. Do not do a digital examination.",
    "c": "A 33-week woman is brought in with sudden painless fresh bleeding. The uterus is soft and the fetus is moving."
+  },
+  {
+   "q": "Within what time must a maternal or perinatal death be notified?",
+   "o": [
+    "Within 24 hours of the death",
+    "Within 72 hours of the death",
+    "Within 7 days of the death",
+    "Within 14 days of the death"
+   ],
+   "e": "The notification form is uploaded to KHIS by the health records information officer."
+  },
+  {
+   "q": "Within what time is a verbal autopsy done for a community maternal death?",
+   "o": [
+    "Within 14 days",
+    "Within 24 hours",
+    "Within 6 weeks",
+    "Within 3 months"
+   ],
+   "e": "Relatives are the main source of information for verbal autopsy."
+  },
+  {
+   "q": "A maternal death occurs within how many days of the end of pregnancy?",
+   "o": [
+    "42 days",
+    "28 days",
+    "7 days",
+    "90 days"
+   ],
+   "e": "A late maternal death is after 42 days and before one year."
+  },
+  {
+   "q": "A woman dies in a road accident at 30 weeks of pregnancy. How is this classified?",
+   "o": [
+    "Pregnancy-related death",
+    "Direct maternal death",
+    "Indirect maternal death",
+    "Late maternal death"
+   ],
+   "e": "Accidental and incidental causes are included in pregnancy-related death but not in maternal death."
+  },
+  {
+   "q": "What is the stillbirth definition used in the Kenya MPDSR guideline?",
+   "o": [
+    "At least 28 weeks or at least 1,000 g",
+    "At least 20 weeks or at least 500 g",
+    "At least 24 weeks or at least 750 g",
+    "At least 32 weeks or at least 1,500 g"
+   ],
+   "e": "It is the internationally comparable WHO definition."
+  },
+  {
+   "q": "The early neonatal period covers which days of life?",
+   "o": [
+    "Days 0 to 7",
+    "Days 0 to 28",
+    "Days 8 to 28",
+    "Days 1 to 3"
+   ],
+   "e": "The late neonatal period is days 8 to 28."
+  },
+  {
+   "q": "Which principle governs MPDSR reviews?",
+   "o": [
+    "No name, no blame",
+    "Naming the staff involved",
+    "Disciplinary action for errors",
+    "Public release of findings"
+   ],
+   "e": "Proceedings are confidential and not used for discipline or litigation."
+  },
+  {
+   "q": "What is the main source of information for a facility-based maternal death review?",
+   "o": [
+    "Patient case notes",
+    "Relatives of the woman",
+    "Community leaders",
+    "Media reports"
+   ],
+   "e": "Relatives are the main source for verbal autopsy in community deaths."
   }
  ],
  "pairs": [
