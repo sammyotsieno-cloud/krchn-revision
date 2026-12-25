@@ -1,7 +1,7 @@
 {
  "title": "Child health, IMCI and nutrition",
  "verified": "Draft, December 2026. Confirm doses and cut-offs against the current Kenya IMCI chart booklet and your class notes.",
- "source": "WHO and Kenya MOH Integrated Management of Childhood Illness (IMCI) guidance and national nutrition guidance, from memory of published material. Guidelines checked: Ministry of Health, Kenya. Basic Paediatric Protocols, 5th edition. Nairobi: MOH; November 2022. Ministry of Health, Kenya. Kenya National Immunization Policy Guidelines, 2023. Nairobi: MOH; 2023.",
+ "source": "WHO and Kenya MOH Integrated Management of Childhood Illness (IMCI) guidance and national nutrition guidance, from memory of published material. Guidelines checked: Ministry of Health, Kenya. Basic Paediatric Protocols, 5th edition. Nairobi: MOH; November 2022. Ministry of Health, Kenya. Kenya National Immunization Policy Guidelines, 2023. Nairobi: MOH; 2023. Ministry of Health, Kenya. National Guideline for Integrated Management of Acute Malnutrition. Nairobi: MOH; December 2019.",
  "notes": [
   {
    "h": "Assessing the sick child: the IMCI approach",
@@ -75,12 +75,12 @@
   {
    "h": "Malnutrition",
    "why": [
-    "A child becomes malnourished when intake does not meet needs, often with repeated infection. Malnutrition lowers immunity, so infections get worse and in turn worsen malnutrition, a vicious circle. **Measure to classify**: **MUAC** (mid-upper arm circumference) in children 6 to 59 months: **below 11.5 cm = severe acute malnutrition (SAM)**, **11.5 to 12.5 cm = moderate acute malnutrition (MAM)**, above 12.5 cm normal. Other signs of SAM are **weight-for-height below -3 standard deviations** and **bilateral pitting oedema**.",
+    "A child becomes malnourished when intake does not meet needs, often with repeated infection. Malnutrition lowers immunity, so infections get worse and in turn worsen malnutrition, a vicious circle. **Measure to classify**: **MUAC** (mid-upper arm circumference) in children 6 to 59 months: **below 11.5 cm = severe acute malnutrition (SAM)**, **11.5 to 12.4 cm = moderate acute malnutrition (MAM)**, above 12.5 cm normal. Other signs of SAM are **weight-for-height below -3 standard deviations** and **bilateral pitting oedema**.",
     "**Marasmus** is severe wasting with visible ribs and a wizened face (mainly energy deficiency). **Kwashiorkor** shows **pitting oedema**, thin hair, skin changes, an enlarged fatty liver and an apathetic child (the combination of protein deficiency and infection).",
     "A child with SAM who has appetite and no complications is treated at home with **ready-to-use therapeutic food (RUTF)**, an antibiotic (amoxicillin) and follow-up. A child with **complications** (no appetite, danger signs, severe oedema, severe anaemia, dehydration) is admitted for **stabilisation with F-75**, then **rehabilitation with F-100 or RUTF**. In the first hours, treat the **hypoglycaemia** (feed or give glucose), **hypothermia** (warm the child), **dehydration** (careful oral rehydration with ReSoMal, avoid IV fluids unless shocked) and infection."
    ],
    "body": [
-    "**MUAC (6 to 59 months):** below 11.5 cm SAM, 11.5 to 12.5 cm MAM, above 12.5 cm normal.",
+    "**MUAC (6 to 59 months):** below 11.5 cm SAM, 11.5 to 12.4 cm MAM, above 12.5 cm normal.",
     "**SAM also:** weight-for-height below -3 SD, or bilateral pitting oedema.",
     "**Kwashiorkor:** pitting oedema. **Marasmus:** severe wasting.",
     "**Without complications:** RUTF and amoxicillin at home. **With complications:** admit, F-75 then F-100.",
@@ -247,7 +247,7 @@
     "13.5",
     "10.0"
    ],
-   "e": "Red below 11.5, yellow 11.5 to 12.5, green above 12.5. Also look for bilateral pitting oedema."
+   "e": "Red below 11.5, yellow 11.5 to 12.4, green above 12.5. Also look for bilateral pitting oedema."
   },
   {
    "q": "Which sign defines kwashiorkor?",
@@ -461,7 +461,7 @@
     "Normal nutrition",
     "Overweight"
    ],
-   "e": "11.5 to 12.5 cm is moderate acute malnutrition.",
+   "e": "11.5 to 12.4 cm is moderate acute malnutrition.",
    "x": 1
   },
   {

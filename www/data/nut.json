@@ -1,7 +1,7 @@
 {
  "title": "Nutrition and community nutrition",
  "verified": "Draft, December 2026",
- "source": "Written from WHO and Kenya nutrition teaching; check numbers against your lecturers' notes.",
+ "source": "Written from WHO and Kenya nutrition teaching; check numbers against your lecturers' notes. Guidelines checked: Ministry of Health, Kenya. National Guideline for Integrated Management of Acute Malnutrition. Nairobi: MOH; December 2019.",
  "notes": [
   {
    "h": "Nutrients, energy and the balanced diet",
@@ -91,6 +91,25 @@
    ],
    "case": "A breastfeeding mother of a 4-month-old asks if she should eat less to regain her figure. The nurse explains that she needs more food, not less, with extra energy, protein, fruit and vegetables, and plenty of fluids.",
    "trap": "Breastfeeding women need more energy than pregnant women do in the second trimester. And older adults need fewer calories but not less protein."
+  },
+  {
+   "h": "Kenya IMAM guideline: classification, inpatient care and discharge (MOH, December 2019)",
+   "why": [
+    "This is the national guideline that Kenyan nurses follow in nutrition units, so its cut-offs and routines are the ones to know for the licensing exam."
+   ],
+   "body": [
+    "**Classification, children 6 to 59 months:** SAM is weight-for-height below -3 z-score, or MUAC below 11.5 cm, or bilateral pitting oedema. MAM is -3 to below -2 z-score, or MUAC **11.5 to 12.4 cm**. At risk is MUAC 12.5 to 13.4 cm.",
+    "**Other age groups (MUAC):** children 5 to 9 years: SAM below 13.5 cm, MAM 13.5 to 14.5 cm. Adolescents 10 to 17 years: SAM below 16 cm, MAM 16 to 18.5 cm. Adults 18 to 65 years: SAM below 17 cm, MAM 17 to 18.4 cm. Pregnant women with a visible pregnancy, and lactating women with an infant under 6 months: MUAC below **21.0 cm**; recovery is a MUAC above 23 cm.",
+    "**Inpatient (stabilisation centre) admission:** bilateral pitting oedema grade ++ or +++; any oedema with severe wasting; SAM with a medical complication or danger sign (shock, convulsions, lethargy, dehydration, pneumonia, hypoglycaemia, hypothermia, severe anaemia, vomiting everything, eye signs of vitamin A deficiency); a failed appetite test; or referral from outpatient care.",
+    "**Outpatient therapeutic programme (OTP):** SAM with good appetite and no complications. The caregiver receives a week of RUTF at each weekly visit.",
+    "**Phase 1 (stabilisation):** F-75 at about 100 kcal/kg/day. Give **10% sugar water** (5 g sugar in 50 ml of water) to all admissions if milk cannot be given at once. Hypoglycaemia: **50 ml (5 to 10 ml per kg) of 10% sugar water** orally or by NG tube. Use **ReSoMal**: 5 ml/kg every 30 minutes for 2 hours, then 5 to 10 ml/kg every hour until the child improves. NG feeding is only for Phase 1 and not beyond **3 days**.",
+    "**Routine medicines:** every SAM child gets an antibiotic on admission even without signs of infection: amoxicillin twice daily (125 mg under 5 kg, 250 mg for 5 to 10 kg, 500 mg for 10 to 20 kg) plus gentamicin 5 mg/kg IM once daily. Vitamin A on day 1: 100,000 IU for 6 to 11 months, 200,000 IU from 12 months. Measles vaccine for children 6 months and older once stabilised, and again a month later at discharge.",
+    "**Severe anaemia:** haemoglobin below 40 g/l or PCV below 12% in the first 24 hours. Give 10 ml/kg of packed cells or whole blood slowly over 3 hours and keep the child nil by mouth during and for 3 hours after.",
+    "**Transition and rehabilitation:** the transition phase raises energy to about 130 kcal/kg/day; rehabilitation (F-100 or RUTF) supports catch-up growth, up to about 200 kcal/kg/day. Return to Phase 1 for liver enlargement, fluid overload, tense abdominal distension, or weight gain above 10 g/kg/day with fast breathing.",
+    "**Discharge from OTP:** cured when MUAC is at least 11.5 cm, there is no oedema for two consecutive visits (14 days) and WHZ is above -3. Defaulter: absent for three consecutive visits. Non-recovered: not meeting the criteria within four months. A last ration of 7 sachets is given."
+   ],
+   "case": "A 16-month-old has MUAC 11.2 cm, no oedema, a good appetite on the appetite test and no danger signs. She is admitted to OTP, given RUTF for the week, amoxicillin and vitamin A, and reviewed weekly.",
+   "trap": "MAM is 11.5 to 12.4 cm; 12.5 cm is already outside MAM. A child with SAM and any danger sign or a failed appetite test is treated as an inpatient even if outpatient care exists."
   }
  ],
  "questions": [
@@ -347,6 +366,136 @@
    ],
    "e": "Oedema, skin and hair changes and poor appetite point to complicated kwashiorkor.",
    "c": "A 2-year-old has swollen feet, sores on the legs, thin hair, no appetite and vomiting."
+  },
+  {
+   "q": "What MUAC range defines moderate acute malnutrition in a child aged 6 to 59 months?",
+   "o": [
+    "11.5 to 12.4 cm",
+    "Below 11.5 cm",
+    "12.5 to 13.4 cm",
+    "13.5 to 14.5 cm"
+   ],
+   "e": "MUAC below 11.5 cm is SAM. 12.5 to 13.4 cm is the at-risk group."
+  },
+  {
+   "q": "Which MUAC defines severe acute malnutrition in an adult aged 18 to 65 years?",
+   "o": [
+    "Below 17 cm",
+    "Below 21 cm",
+    "Below 19 cm",
+    "Below 15 cm"
+   ],
+   "e": "Adults with MUAC 17 to 18.4 cm have MAM."
+  },
+  {
+   "q": "A pregnant woman with a visible pregnancy is admitted for malnutrition when MUAC is:",
+   "o": [
+    "Below 21.0 cm",
+    "Below 23.0 cm",
+    "Below 19.0 cm",
+    "Below 25.0 cm"
+   ],
+   "e": "She recovers when MUAC is above 23 cm."
+  },
+  {
+   "q": "Which child with SAM is admitted to the inpatient stabilisation centre?",
+   "o": [
+    "A child with grade ++ bilateral oedema",
+    "A child with MUAC 11.2 cm and good appetite",
+    "A child with MUAC 11.4 cm and no oedema",
+    "A child who passed the appetite test"
+   ],
+   "e": "Grade ++ or +++ oedema, danger signs or a failed appetite test mean inpatient care."
+  },
+  {
+   "q": "How strong is the sugar water given to malnourished children?",
+   "o": [
+    "10% (5 g in 50 ml of water)",
+    "2% (1 g in 50 ml of water)",
+    "25% (12.5 g in 50 ml of water)",
+    "50% (25 g in 50 ml of water)"
+   ],
+   "e": "One level teaspoon of sugar in 50 ml of safe water."
+  },
+  {
+   "q": "What volume of ReSoMal is given in the first 2 hours of rehydration?",
+   "o": [
+    "5 ml/kg every 30 minutes",
+    "20 ml/kg every 30 minutes",
+    "10 ml/kg every 2 hours",
+    "5 ml/kg once only"
+   ],
+   "e": "Then 5 to 10 ml/kg hourly until the child improves."
+  },
+  {
+   "q": "Antibiotics in severe acute malnutrition are given to:",
+   "o": [
+    "Every child on admission, even without signs of infection",
+    "Only children with a fever above 38.5 degrees C",
+    "Only children with an abnormal chest examination",
+    "Only children who fail the appetite test at admission"
+   ],
+   "e": "Nearly all children with SAM have an infection even when they show no signs."
+  },
+  {
+   "q": "What is the gentamicin dose for a child with SAM?",
+   "o": [
+    "5 mg/kg IM once daily",
+    "2.5 mg/kg IM every 6 hours",
+    "10 mg/kg IV twice daily",
+    "1 mg/kg IM once weekly"
+   ],
+   "e": "It is given together with oral amoxicillin twice daily."
+  },
+  {
+   "q": "What dose of vitamin A is given on day 1 to a malnourished child aged 12 months or more?",
+   "o": [
+    "200,000 IU",
+    "100,000 IU",
+    "50,000 IU",
+    "400,000 IU"
+   ],
+   "e": "Children aged 6 to 11 months receive 100,000 IU."
+  },
+  {
+   "q": "What volume of blood is given for severe anaemia in a child with SAM?",
+   "o": [
+    "10 ml/kg slowly over 3 hours",
+    "20 ml/kg over 1 hour",
+    "5 ml/kg over 30 minutes",
+    "10 ml/kg over 10 minutes"
+   ],
+   "e": "Severe anaemia is haemoglobin below 40 g/l or PCV below 12%. The child is nil by mouth during the transfusion."
+  },
+  {
+   "q": "How long may NG tube feeding be used for a child in the stabilisation phase?",
+   "o": [
+    "Not beyond 3 days",
+    "Up to 14 days",
+    "Until discharge",
+    "Up to 4 weeks"
+   ],
+   "e": "NG feeding is used in Phase 1 only."
+  },
+  {
+   "q": "When is a child cured and discharged from the outpatient therapeutic programme?",
+   "o": [
+    "MUAC 11.5 cm or more and no oedema for 14 days",
+    "MUAC 11.0 cm or more and no oedema for 2 days",
+    "Weight gain of 1 kg in the first week",
+    "Completion of 3 weekly visits only"
+   ],
+   "e": "WHZ must also be above -3."
+  },
+  {
+   "q": "A child is recorded as a defaulter in OTP when absent for:",
+   "o": [
+    "Three consecutive visits",
+    "One visit",
+    "Two consecutive visits",
+    "Four consecutive visits"
+   ],
+   "e": "Non-recovered means criteria not met within four months."
   }
  ],
  "pairs": [
